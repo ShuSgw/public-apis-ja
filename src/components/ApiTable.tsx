@@ -1,5 +1,6 @@
 import { memo } from 'react';
 import type { ApiEntry } from '../types';
+import { EditLink } from './EditLink';
 
 type Props = {
   apis: ApiEntry[];
@@ -50,7 +51,10 @@ const ApiRow = memo(function ApiRow({ api, categoryName }: RowProps) {
           {api.name}
         </a>
       </td>
-      <td className="px-4 py-3">{api.descJa ?? api.desc}</td>
+      <td className="px-4 py-3">
+        {api.descJa ?? api.desc}{' '}
+        <EditLink en={api.desc} ja={api.descJa} />
+      </td>
       <td className={`px-4 py-3 ${HIDE_ON_MOBILE}`}>{api.auth}</td>
       <td className={`px-4 py-3 ${HIDE_ON_MOBILE}`}>{api.https}</td>
       <td className={`px-4 py-3 ${HIDE_ON_MOBILE}`}>{api.cors}</td>

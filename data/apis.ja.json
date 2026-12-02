@@ -19,7 +19,7 @@
     },
     {
       "en": "Authentication & Authorization",
-      "ja": "認証と認証"
+      "ja": "認証と認可"
     },
     {
       "en": "Blockchain",
@@ -27,7 +27,7 @@
     },
     {
       "en": "Books",
-      "ja": "著書"
+      "ja": "書籍"
     },
     {
       "en": "Business",
@@ -87,7 +87,7 @@
     },
     {
       "en": "Finance",
-      "ja": "財務"
+      "ja": "金融"
     },
     {
       "en": "Food & Drink",
@@ -1575,7 +1575,7 @@
       "https": "No",
       "cors": "Unknown",
       "cat": "Books",
-      "descJa": "著書"
+      "descJa": "書籍"
     },
     {
       "name": "Buku Indonesia",
@@ -1615,7 +1615,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Books",
-      "descJa": "著書"
+      "descJa": "書籍"
     },
     {
       "name": "Greek Mythology",

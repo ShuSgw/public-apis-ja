@@ -3,6 +3,11 @@ name: Update data
 on:
   schedule:
     - cron: '0 18 * * *' # 毎日 03:00 JST
+  # 訳の訂正(PR)が main に入ったら、翌日を待たずに、データを作り直す
+  push:
+    branches: [main]
+    paths:
+      - 'data/overrides/**'
   workflow_dispatch:
 
 permissions:

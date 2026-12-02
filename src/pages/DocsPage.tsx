@@ -95,6 +95,23 @@ export function DocsPage() {
       </section>
 
       <section>
+        <h2 className="mb-2 text-lg font-bold text-slate-900">訳を直したいとき</h2>
+        <p className="text-sm text-slate-600">
+          おかしな訳を見つけたら、直す提案ができます。<a href="#/">トップ</a>の一覧で、説明文の横の「✎ 日本語訳を直す」を押してください。カテゴリ名は、カテゴリを選ぶと出る「✎ ○○の日本語を直す」(○○は選んだカテゴリ名)から直せます。
+        </p>
+        <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm text-slate-600">
+          <li>GitHub の画面が開きます。英語の原文と今の訳が、入力済みです(GitHub のアカウントが必要です)。</li>
+          <li>
+            <code className="rounded bg-slate-100 px-1">ja</code> の部分を、よい訳に書き換えます。
+          </li>
+          <li>画面の指示に従って、変更を提案(プルリクエスト)します。確認のうえ、反映されます。</li>
+        </ol>
+        <p className="mt-3 text-sm text-slate-600">
+          反映された訳は、機械翻訳より優先されます。元の英語の説明が変わった場合は、新しい説明として、あらためて翻訳されます。
+        </p>
+      </section>
+
+      <section>
         <h2 className="mb-2 text-lg font-bold text-slate-900">注意点</h2>
         <ul className="list-disc space-y-1 pl-5 text-sm text-slate-600">
           <li>

@@ -17,7 +17,7 @@ export function Header({ path }: Props) {
   return (
     <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-        <a href="#/" className="flex items-center gap-2 !text-slate-900 !no-underline">
+        <a href="#/" className="flex items-center gap-2 text-slate-900! no-underline!">
           <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" className="h-8 w-8" />
           <span className="font-bold">Public APIs 日本語版</span>
         </a>
@@ -27,8 +27,8 @@ export function Header({ path }: Props) {
             <a
               key={item.path}
               href={`#${item.path}`}
-              className={`rounded-md px-3 py-1.5 !no-underline ${
-                path === item.path ? '!bg-indigo-50 !text-indigo-700 font-semibold' : '!text-slate-600 hover:!bg-slate-100'
+              className={`rounded-md px-3 py-1.5 no-underline! ${
+                path === item.path ? 'bg-indigo-50! text-indigo-700! font-semibold' : 'text-slate-600! hover:bg-slate-100!'
               }`}
             >
               {item.label}
@@ -40,7 +40,7 @@ export function Header({ path }: Props) {
           href={REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="ml-auto flex items-center gap-2 rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium !text-white !no-underline hover:bg-slate-700"
+          className="ml-auto flex items-center gap-2 rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium text-white! no-underline! hover:bg-slate-700"
         >
           <GitHubIcon />
           GitHub
