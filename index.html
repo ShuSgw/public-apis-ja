@@ -4,33 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Public APIs 日本語版（非公式）</title>
-  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Public APIs 日本語版</h1>
-    <p><a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener">public-apis/public-apis</a> の非公式な日本語訳(機械翻訳を含む)</p>
-  </header>
-  <section class="filters">
-    <input id="q" type="search" placeholder="名前・説明で検索">
-    <select id="category"><option value="">全カテゴリ</option></select>
-    <select id="auth">
-      <option value="">Auth: すべて</option>
-      <option value="No">認証なし</option>
-      <option value="apiKey">apiKey</option>
-      <option value="OAuth">OAuth</option>
-    </select>
-    <label><input id="https" type="checkbox"> HTTPS</label>
-    <label><input id="cors" type="checkbox"> CORS対応</label>
-    <span id="count"></span>
-  </section>
-  <main>
-    <table>
-      <thead><tr><th>API</th><th>説明</th><th>Auth</th><th>HTTPS</th><th>CORS</th><th>カテゴリ</th></tr></thead>
-      <tbody id="list"></tbody>
-    </table>
-    <p id="status">読み込み中...</p>
-  </main>
-  <script src="js/main.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
