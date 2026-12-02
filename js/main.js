@@ -1,31 +1,13 @@
-const SRC = 'https://raw.githubusercontent.com/public-apis/public-apis/master/README.md';
+const SRC = 'data/apis.ja.json';
 const $ = (id) => document.getElementById(id);
 let apis = [];
-
-function parse(md) {
-  const out = [];
-  let cat = '';
-  for (const line of md.split('\n')) {
-    const h = line.match(/^### (.+)/);
-    if (h) { cat = h[1].trim(); continue; }
-    if (!cat || !line.startsWith('|') || /^\|[\s:|-]+\|?$/.test(line)) continue;
-    const cells = line.split('|').slice(1, -1).map((s) => s.trim());
-    if (cells.length < 5 || !/^(Yes|No)$/.test(cells[3])) continue;
-    const m = cells[0].match(/\[(.+?)\]\((.+?)\)/);
-    if (!m) continue;
-    out.push({
-      name: m[1], url: m[2], desc: cells[1],
-      auth: cells[2].replace(/`/g, ''), https: cells[3], cors: cells[4], cat,
-    });
-  }
-  return out;
-}
+let catJa = {};
 
 function render() {
   const q = $('q').value.toLowerCase();
   const cat = $('category').value, auth = $('auth').value;
   const rows = apis.filter((a) =>
-    (!q || (a.name + ' ' + a.desc).toLowerCase().includes(q)) &&
+    (!q || (a.name + ' ' + a.desc + ' ' + (a.descJa || '')).toLowerCase().includes(q)) &&
     (!cat || a.cat === cat) &&
     (!auth || a.auth === auth) &&
     (!$('https').checked || a.https === 'Yes') &&
@@ -37,7 +19,7 @@ function render() {
     link.href = a.url; link.textContent = a.name; link.target = '_blank'; link.rel = 'noopener';
     const first = document.createElement('td'); first.append(link);
     tr.append(first);
-    for (const v of [a.desc, a.auth, a.https, a.cors, a.cat]) {
+    for (const v of [a.descJa || a.desc, a.auth, a.https, a.cors, catJa[a.cat] || a.cat]) {
       const td = document.createElement('td'); td.textContent = v; tr.append(td);
     }
     return tr;
@@ -49,9 +31,10 @@ async function init() {
   try {
     const res = await fetch(SRC);
     if (!res.ok) throw new Error(res.status);
-    apis = parse(await res.text());
-    const cats = [...new Set(apis.map((a) => a.cat))];
-    $('category').append(...cats.map((c) => new Option(c, c)));
+    const data = await res.json();
+    apis = data.apis;
+    catJa = Object.fromEntries(data.categories.map((c) => [c.en, c.ja]));
+    $('category').append(...data.categories.map((c) => new Option(c.ja || c.en, c.en)));
     $('status').remove();
     render();
   } catch (e) {
