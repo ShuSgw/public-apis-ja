@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
 
@@ -29,5 +30,5 @@ function serveLocalData(): Plugin {
 
 export default defineConfig(({ command }) => ({
   base: command === 'build' ? `/${REPO_NAME}/` : '/',
-  plugins: [react(), serveLocalData()],
+  plugins: [react(), tailwindcss(), serveLocalData()],
 }));

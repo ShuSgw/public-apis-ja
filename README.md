@@ -1,96 +1,130 @@
-# Public APIs 日本語版(非公式)
+<p align="center">
+  <img src="public/logo.svg" alt="Public APIs 日本語版" width="96">
+</p>
 
-[public-apis/public-apis](https://github.com/public-apis/public-apis) の API 一覧を日本語に翻訳して、検索・絞り込み付きの一覧表として表示するサイト。
+<h1 align="center">Public APIs 日本語版</h1>
 
-一覧のデータはすべて public-apis の貢献者によるもので([MIT License](https://github.com/public-apis/public-apis/blob/master/LICENSE))、日本語訳は Azure Translator による機械翻訳です。公式のものではありません。
+<p align="center">
+  無料で使える API の一覧を、日本語で探せる非公式の翻訳サイト。<br>
+  データは JSON として公開していて、API のようにも使えます。
+</p>
+
+<p align="center">
+  <a href="https://shusgw.github.io/public-apis-ja/"><b>サイトを開く</b></a> ·
+  <a href="https://shusgw.github.io/public-apis-ja/#/docs">ドキュメント</a> ·
+  <a href="https://shusgw.github.io/public-apis-ja/#/license">ライセンス</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ShuSgw/public-apis-ja/actions/workflows/update-data.yml"><img src="https://github.com/ShuSgw/public-apis-ja/actions/workflows/update-data.yml/badge.svg" alt="Update data"></a>
+  <a href="https://github.com/ShuSgw/public-apis-ja/actions/workflows/deploy.yml"><img src="https://github.com/ShuSgw/public-apis-ja/actions/workflows/deploy.yml/badge.svg" alt="Deploy site"></a>
+  <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/data-MIT-blue" alt="Data: MIT License"></a>
+</p>
+
+---
+
+## 特徴
+
+- 🔎 **日本語で検索** — 名前・説明(日本語/英語)で検索し、カテゴリ・認証方式・HTTPS・CORS で絞り込めます
+- 🔄 **毎日更新** — 元の [public-apis](https://github.com/public-apis/public-apis) の更新を、毎日取り込んで翻訳します
+- 📦 **JSON で取得可能** — キー登録なし、CORS 対応。ブラウザからも、そのまま呼べます
+
+## API として使う
+
+### エンドポイント
+
+```
+GET https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.json
+```
+
+- **認証**: 不要
+- **CORS**: 対応(ブラウザから直接取得できます)
+- **更新**: 毎日1回。キャッシュのため、反映に数分かかることがあります
+- **件数**: 全件(約2,500件)が、1つの JSON に入っています
+
+### 使い方の例
+
+**JavaScript**
+
+```js
+const res = await fetch('https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.json');
+const data = await res.json();
+
+// 認証不要で、CORS に対応している API だけを取り出す
+const apis = data.apis.filter((api) => api.auth === 'No' && api.cors === 'Yes');
+console.log(apis[0].name, apis[0].descJa);
+```
+
+**curl + jq**
+
+```bash
+curl -s https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.json \
+  | jq '.apis[] | select(.cat == "Animals") | {name, descJa}'
+```
+
+### レスポンスの形式
+
+```json
+{
+  "source": "https://github.com/public-apis/public-apis",
+  "categories": [
+    { "en": "Animals", "ja": "動物" }
+  ],
+  "apis": [
+    {
+      "name": "Axolotl",
+      "url": "https://theaxolotlapi.netlify.app/",
+      "desc": "Collection of axolotl pictures and facts",
+      "descJa": "アホロートルの写真と事実のコレクション",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Animals"
+    }
+  ]
+}
+```
+
+| 項目 (`apis` の中) | 内容 |
+|---|---|
+| `name` | API の名前 |
+| `url` | API のドキュメントの URL |
+| `desc` | 説明(英語の原文) |
+| `descJa` | 説明(日本語訳)。翻訳前は `null` |
+| `auth` | 認証方式。`No` / `apiKey` / `OAuth` / `X-Mashape-Key` / `User-Agent` |
+| `https` | HTTPS に対応しているか。`Yes` / `No` |
+| `cors` | CORS に対応しているか。`Yes` / `No` / `Unknown` |
+| `cat` | カテゴリ名(英語)。日本語名は `categories` で引けます |
+
+### 注意点
+
+- 検索や絞り込みを行うサーバーはありません。取得した JSON を、使う側で絞り込んでください。
+- 日本語訳は機械翻訳(Azure Translator)です。誤りを含む場合があります。
+- 個人が運営する非公式のサービスで、提供を保証するものではありません。取得した結果は、キャッシュして使ってください。
 
 ## 仕組み
 
 ```
-[毎日] update-data.yml
-  public-apis の README
-    → scripts/build-data.mjs (取得・パース・Azure Translator で翻訳)
-    → data/apis.ja.json と data/translations.json を main にコミット
-
-[画面のコードを変えたとき] deploy.yml
-  React (Vite + TypeScript) をビルド → gh-pages ブランチに公開 (GitHub Pages)
-
-[ブラウザで開いたとき]
-  画面が main の data/apis.ja.json を取得して表示
+ public-apis の README
+        │  毎日 (GitHub Actions)
+        ▼
+ 取得 → パース → Azure Translator で翻訳(新しい文だけ)
+        │
+        ▼
+ data/apis.ja.json ──→ 上の API / サイトが読み込む
 ```
 
-- 画面は、データを実行時に取得します。そのため、データが更新されても、画面の再ビルドは不要です。
-- 翻訳は、キーが必要なので、GitHub Actions(サーバー側)だけで行います。ブラウザにキーは渡りません。
-
-## 必要なもの
-
-- Node.js 20.12 以上(Azure Translator のキーは、データを更新する場合のみ)
-
-## 画面の開発
-
-```bash
-npm install
-npm run dev     # http://localhost:5173 (手元の data/ を表示)
-npm run build   # 型チェック + ビルド(dist/ に出力)
-```
-
-開発中(`npm run dev`)は、手元の `data/apis.ja.json` を表示します。本番は、GitHub の main にあるデータを取得します。
-
-## データの更新(翻訳)
-
-通常は GitHub Actions が毎日行います。手元で試す場合は次のとおりです。
-
-1. [Azure Portal](https://portal.azure.com) で Translator リソースを作成する(価格レベルは **Free F0**)。
-2. `.env.example` を `.env` にコピーし、「キーとエンドポイント」画面の値を入れる。
-
-   ```
-   AZURE_TRANSLATOR_KEY=キー1
-   AZURE_TRANSLATOR_REGION=japaneast
-   ```
-
-3. 実行する。
-
-   ```bash
-   npm run data
-   ```
-
-- 翻訳済みの文は `data/translations.json` にキャッシュされ、新しく追加・変更された説明文だけが翻訳されます。
-- `MAX_CHARS`(既定 200000)で、1回の実行で翻訳する文字数の上限を指定できます。少量だけ試したいときは `MAX_CHARS=5000` にします。
-- キー(`AZURE_TRANSLATOR_KEY`)が未設定の場合は翻訳をスキップし、キャッシュ済みの訳だけで JSON を作ります。
-- `.env` は `.gitignore` に入っています。キーはコミットしないでください。
-
-## 公開(GitHub Pages)
-
-1. リポジトリの Settings → Secrets and variables → Actions に、`AZURE_TRANSLATOR_KEY` と `AZURE_TRANSLATOR_REGION` を登録する。
-2. Settings → Pages で、Source を「Deploy from a branch」、Branch を `gh-pages` / `/ (root)` にする。
-3. Actions タブから、「Deploy site」と「Update data」を、それぞれ手動で1回実行する。
-
-公開URL: https://shusgw.github.io/public-apis-ja/
-
-## ファイル構成
+- サーバーは、ありません。データは、リポジトリのファイルとして置き、GitHub が配信します。
+- サイトは React + TypeScript + Tailwind CSS で、GitHub Pages(`gh-pages` ブランチ)で公開しています。
+- 翻訳済みの文は `data/translations.json` に保存して、再翻訳しません。
 
 ```
-index.html                 Vite の入り口
-src/main.tsx               エントリポイント
-src/App.tsx                共通の見出し・フッターと、ページの切り替え
-src/pages/                 HomePage(一覧) / LicensePage(ライセンス全文。#/license)
-src/useHashPath.ts         URL の # 以降でページを切り替える(GitHub Pages は 404 になるため)
-src/types.ts               データの型
-src/config.ts              データの取得先URL
-src/useApiData.ts          データ取得
-src/filterApis.ts          絞り込みロジック
-src/components/            Filters(検索・絞り込み) / ApiTable(一覧表)
-src/style.css              スタイル
-scripts/build-data.mjs     データ生成(取得・パース・翻訳)
-data/apis.ja.json          画面が読み込むデータ
-data/translations.json     翻訳キャッシュ
-.github/workflows/         update-data.yml(毎日) / deploy.yml(画面の公開)
-.env.example               環境変数のひな形
-THIRD_PARTY_LICENSES.md    データ元(public-apis)の MIT License 全文
+src/                サイト(React)
+data/               公開しているデータ(apis.ja.json)と、翻訳の保管庫
+scripts/            データを作るスクリプト
+.github/workflows/  毎日のデータ更新と、サイトの公開
 ```
 
-## トラブルシューティング
+## ライセンス・出典
 
-- 「読み込みに失敗しました」と表示される: `data/apis.ja.json` が main に存在するか、開発中は `data/` に存在するか確認してください。
-- 翻訳で `429` が出る: 無料枠のレート制限です。スクリプトが自動で待機して再試行します。途中で止まっても、キャッシュがあるので再実行すれば続きから翻訳します。
-- 翻訳で `401` が出る: キーかリージョンが違います。「キーとエンドポイント」画面の値を確認してください。
+データの元は [public-apis/public-apis](https://github.com/public-apis/public-apis)(MIT License, Copyright (c) 2022 public-apis)です。全文は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) にあります。
