@@ -72,7 +72,9 @@ npm run build   # 型チェック + ビルド(dist/ に出力)
 ```
 index.html                 Vite の入り口
 src/main.tsx               エントリポイント
-src/App.tsx                絞り込み条件の管理と画面の組み立て
+src/App.tsx                共通の見出し・フッターと、ページの切り替え
+src/pages/                 HomePage(一覧) / LicensePage(ライセンス全文。#/license)
+src/useHashPath.ts         URL の # 以降でページを切り替える(GitHub Pages は 404 になるため)
 src/types.ts               データの型
 src/config.ts              データの取得先URL
 src/useApiData.ts          データ取得
@@ -84,6 +86,7 @@ data/apis.ja.json          画面が読み込むデータ
 data/translations.json     翻訳キャッシュ
 .github/workflows/         update-data.yml(毎日) / deploy.yml(画面の公開)
 .env.example               環境変数のひな形
+THIRD_PARTY_LICENSES.md    データ元(public-apis)の MIT License 全文
 ```
 
 ## トラブルシューティング
