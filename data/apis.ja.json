@@ -1038,6 +1038,16 @@
       "descJa": "アイコン(ページ内の「検索アイコン」ハイパーリンクを検索)"
     },
     {
+      "name": "JamFrame",
+      "url": "https://jamframe.com/docs/api/",
+      "desc": "Fill your design templates with data to render images, carousels, PDFs and MP4 videos",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Art & Design",
+      "descJa": null
+    },
+    {
       "name": "Logoapi Favicons",
       "url": "https://logoapi.sh/favicon",
       "desc": "Favicon for any website by domain: curated SVG, else the site's own favicon, else a name tile",
@@ -1546,6 +1556,16 @@
       "cors": "Yes",
       "cat": "Books",
       "descJa": "テルグ語およびオディア語でのBhagavad Gita API"
+    },
+    {
+      "name": "Bible Verse",
+      "url": "https://bibleverse-api.com/docs/",
+      "desc": "Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": null
     },
     {
       "name": "Bible-api",
@@ -2426,6 +2446,16 @@
       "cors": "Yes",
       "cat": "Calendar",
       "descJa": "アフリカ諸国の祝日および営業日(情報源および国別のカバー状況付き)"
+    },
+    {
+      "name": "AmLichVietNam",
+      "url": "https://amlichvietnam.vn/developers",
+      "desc": "Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": null
     },
     {
       "name": "caldays",
@@ -3738,6 +3768,16 @@
       "descJa": "暗号通貨取引プラットフォーム"
     },
     {
+      "name": "Leverage Ceiling",
+      "url": "https://signalcheckerhq.org/leverage-ceiling/",
+      "desc": "Daily highest leverage that 99% of real entries survived, 12 coins",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": null
+    },
+    {
       "name": "Localbitcoins",
       "url": "https://localbitcoins.com/api-docs/",
       "desc": "P2P platform to buy and sell Bitcoins",
@@ -4216,6 +4256,16 @@
       "cors": "Unknown",
       "cat": "Currency Exchange",
       "descJa": "公式為替レートおよび通貨換算"
+    },
+    {
+      "name": "CROZAX",
+      "url": "https://crozax.com/press#api",
+      "desc": "Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Currency Exchange",
+      "descJa": null
     },
     {
       "name": "Currency-api",
@@ -6126,6 +6176,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "名前、フルネーム、メールアドレスまたはユーザー名からの性別(確率)"
+    },
+    {
+      "name": "NameOcean WHOIS",
+      "url": "https://nameocean.net/developers/api/#op-whoisLookup",
+      "desc": "WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": null
     },
     {
       "name": "Nationalize.io",
@@ -8318,6 +8378,16 @@
       "descJa": "メールの構文とMXを検証し、使い捨て/役割アドレスを検出し、誤字修正を提案します。"
     },
     {
+      "name": "Email Verifier",
+      "url": "https://emailverifier.dev/docs/api",
+      "desc": "Verify emails for deliverability, disposable domains, role addresses and typos",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Email",
+      "descJa": null
+    },
+    {
       "name": "EVA",
       "url": "https://eva.pingutil.com/",
       "desc": "Validate email addresses",
@@ -9838,6 +9908,16 @@
       "descJa": "米国GDP、CPI、失業率、および給与履歴"
     },
     {
+      "name": "HAI Composite",
+      "url": "https://happyai.today/developers/",
+      "desc": "Daily history for an equal-weighted index of 53 AI stocks and its constituents",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": null
+    },
+    {
       "name": "Halal Terminal",
       "url": "https://api.halalterminal.com/docs",
       "desc": "Shariah-compliant stock and ETF screening across 5 methodologies, zakat and purification",
@@ -10818,6 +10898,16 @@
       "descJa": "食品製品データベース"
     },
     {
+      "name": "PrijsProfeet",
+      "url": "https://www.prijsprofeet.nl/api",
+      "desc": "Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Food & Drink",
+      "descJa": null
+    },
+    {
       "name": "PunkAPI",
       "url": "https://punkapi.com/",
       "desc": "Brewdog Beer Recipes",
@@ -10976,6 +11066,16 @@
       "cors": "Yes",
       "cat": "Food & Drink",
       "descJa": "レシピの材料を解析する"
+    },
+    {
+      "name": "ActivityForge",
+      "url": "https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge",
+      "desc": "Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Games & Comics",
+      "descJa": null
     },
     {
       "name": "AmiiboAPI",
@@ -11908,6 +12008,16 @@
       "descJa": "RuneScape と OSRS RPG に関する情報"
     },
     {
+      "name": "RustBuddy",
+      "url": "https://rustbuddy.dev/developers",
+      "desc": "Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Games & Comics",
+      "descJa": null
+    },
+    {
       "name": "Sakura CardCaptor",
       "url": "https://github.com/JessVel/sakura-card-captor-api",
       "desc": "Sakura CardCaptor Cards Information",
@@ -12428,6 +12538,16 @@
       "descJa": "VPN、プロキシ、Tor、データセンター、悪意あるIP検知によるIPジオロケーション、無料"
     },
     {
+      "name": "Geloky",
+      "url": "https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse",
+      "desc": "Worldwide geocoding and reverse geocoding in batches of 100, road distances and nearest locations",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": null
+    },
+    {
       "name": "GeoApi",
       "url": "https://api.gouv.fr/api/geoapi.html",
       "desc": "French geographical data",
@@ -12806,6 +12926,16 @@
       "cors": "Yes",
       "cat": "Geocoding",
       "descJa": "ASN、タイムゾーン、通貨、脅威データを含むIPジオロケーション、1日5,000件のキーレス通話"
+    },
+    {
+      "name": "IPIDB",
+      "url": "https://ipidb.com/docs",
+      "desc": "IP geolocation, ASN, blacklist and MAC vendor lookup",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": null
     },
     {
       "name": "IPInfoDB",
@@ -13986,6 +14116,16 @@
       "cors": "Unknown",
       "cat": "Government",
       "descJa": "国際的な銃器傷害の予防と政策"
+    },
+    {
+      "name": "India GI Tags",
+      "url": "https://india-gi-tags-api.vercel.app/docs",
+      "desc": "Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": null
     },
     {
       "name": "India LGD Index",
@@ -16098,6 +16238,16 @@
       "descJa": "テキストデータから終止符や語根をフィルタリングする主な方法に使用されます"
     },
     {
+      "name": "Fish Audio",
+      "url": "https://docs.fish.audio/api-reference/introduction",
+      "desc": "Text-to-speech and voice cloning with REST and WebSocket endpoints; free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Machine Learning",
+      "descJa": null
+    },
+    {
       "name": "fixRAgent",
       "url": "https://fixragent.com/docs",
       "desc": "Triage a building maintenance photo: asset, urgency, trade to call and a line for the resident",
@@ -16786,6 +16936,16 @@
       "cors": "Unknown",
       "cat": "Music",
       "descJa": "曲の歌詞を取得するためのシンプルなAPI"
+    },
+    {
+      "name": "LyricsFeast Charts",
+      "url": "https://lyricsfeast.com/charts-api.html",
+      "desc": "Trending songs and Apple Music charts with links to lyrics in 8 languages",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Music",
+      "descJa": null
     },
     {
       "name": "Mixcloud",
@@ -17928,6 +18088,16 @@
       "descJa": "BLS OEWS 2025年5月からの1,008職種別および州別米国賃金、JSON、CCは4.0の静的水準"
     },
     {
+      "name": "PC28",
+      "url": "https://pc2f.cc/docs.html",
+      "desc": "Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": null
+    },
+    {
       "name": "PeakMetrics",
       "url": "https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news",
       "desc": "News articles and public datasets",
@@ -18806,6 +18976,16 @@
       "cors": "No",
       "cat": "Phone",
       "descJa": "AIエージェントが米国企業に電話をかけ、結果、書き起こし、録音を返します"
+    },
+    {
+      "name": "ProWebLook",
+      "url": "https://docs.proweblook.com/api-reference/phone-validation",
+      "desc": "Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Phone",
+      "descJa": null
     },
     {
       "name": "TextKit",
@@ -19958,6 +20138,16 @@
       "descJa": "ランダム数学式"
     },
     {
+      "name": "Agent Flight Recorder",
+      "url": "https://flightrecorder.getingeniousai.com/openapi.json",
+      "desc": "Tamper-evident hash-chained audit logs for AI agent actions",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Security",
+      "descJa": null
+    },
+    {
       "name": "Agent Verifier",
       "url": "https://packet.guru/agents/reference",
       "desc": "Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks",
@@ -20006,6 +20196,16 @@
       "cors": "Yes",
       "cat": "Security",
       "descJa": "Botd は、JavaScript ボット検出のためのブラウザライブラリです"
+    },
+    {
+      "name": "BoundaryVault",
+      "url": "https://boundaryvault.getingeniousai.com/openapi.json",
+      "desc": "Post-hoc agent log forensics & disclosure packets",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Security",
+      "descJa": null
     },
     {
       "name": "Bugcrowd",
@@ -20488,6 +20688,16 @@
       "descJa": "GPTBot、ClaudeBot、その他のAIクローラーを名乗るリクエストが本物かどうか確認してください"
     },
     {
+      "name": "Rogue-Agent Defense",
+      "url": "https://rogue-defense.getingeniousai.com/openapi.json",
+      "desc": "Runtime defense for AI agents: injection guards & egress control",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Security",
+      "descJa": null
+    },
+    {
       "name": "Sealed Rose",
       "url": "https://sealedrose.com/verify-video",
       "desc": "AI media forensics and synthetic content verification for video, audio, image, and text",
@@ -20586,6 +20796,16 @@
       "cors": "No",
       "cat": "Security",
       "descJa": "脅威インテリジェンス:インシデントクラスター、検証済みIOC、CVE、ランサムウェアリークサイトの被害者"
+    },
+    {
+      "name": "TrustGate",
+      "url": "https://trustgate.getingeniousai.com/openapi.json",
+      "desc": "MCP server trust monitoring: rug-pull & toxic-combination diffs",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Security",
+      "descJa": null
     },
     {
       "name": "UK Police",
@@ -23428,6 +23648,16 @@
       "descJa": "199件のパスポートのビザおよび入国要件は公式情報源に引用され、毎日確認されています"
     },
     {
+      "name": "CDL Waypoint",
+      "url": "https://cdldotguide.com/developers/",
+      "desc": "US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": null
+    },
+    {
       "name": "ChargeAlong",
       "url": "https://chargealong.io/docs/",
       "desc": "EV charging sites in AU, NZ, US, UK and Canada, with nearby search and trip planning",
@@ -23736,6 +23966,16 @@
       "cors": "No",
       "cat": "Transportation",
       "descJa": "65の米国/カリフォルニア州管轄区域からの統一交通データ:イベント、カメラ、標識、橋、トラックルート"
+    },
+    {
+      "name": "Rush Hour Planner",
+      "url": "https://rushhourplanner.com/openapi.json",
+      "desc": "Hourly drive-time forecast and best departure for road routes in the US, UK and Canada",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Transportation",
+      "descJa": null
     },
     {
       "name": "Sabre for Developers",
@@ -24196,6 +24436,16 @@
       "cors": "Yes",
       "cat": "Transportation",
       "descJa": "フライトステータス、空港、航空会社、航空安全、機内Wi-Fiデータ"
+    },
+    {
+      "name": "Travelino",
+      "url": "https://travelino.com/developers/",
+      "desc": "Vacation rental listings, availability, price quotes and bookings",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": null
     },
     {
       "name": "Tripadvisor",
@@ -25228,6 +25478,16 @@
       "descJa": "150+言語でJSON、テキスト、SRT、VTT形式のYouTube文字起こしをAIフォールバック付き"
     },
     {
+      "name": "TubePull",
+      "url": "https://tubepull.com/developers/docs",
+      "desc": "Turn YouTube, TikTok, Instagram, X or Reddit video URLs into MP4 or MP3 files on signed links",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Video",
+      "descJa": null
+    },
+    {
       "name": "TubeToTranscript",
       "url": "https://www.tubetotranscript.com/youtube-transcript-api",
       "desc": "Extract clean YouTube video transcripts via REST API",
@@ -25456,6 +25716,16 @@
       "cors": "Unknown",
       "cat": "Weather",
       "descJa": "気候"
+    },
+    {
+      "name": "Global Weather",
+      "url": "https://rapidapi.com/calmlet/api/global-weather-api5",
+      "desc": "Global current weather and forecasts, powered by MET Norway",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Weather",
+      "descJa": null
     },
     {
       "name": "Hail History",
