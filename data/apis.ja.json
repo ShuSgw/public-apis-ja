@@ -2479,7 +2479,7 @@
     },
     {
       "name": "Checkiday - National Holiday",
-      "url": "https://apilayer.com/marketplace/checkiday-api",
+      "url": "https://apilayer.com/developers/suite",
       "desc": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
       "auth": "apiKey",
       "https": "Yes",
@@ -8139,7 +8139,7 @@
     },
     {
       "name": "Smart Image Enhancement",
-      "url": "https://apilayer.com/marketplace/image_enhancement-api",
+      "url": "https://apilayer.com/developers/suite",
       "desc": "Performs image upscaling by adding detail to images through multiple super-resolution algorithms",
       "auth": "apiKey",
       "https": "Yes",
@@ -9489,7 +9489,7 @@
     },
     {
       "name": "Bank Data",
-      "url": "https://apilayer.com/marketplace/bank_data-api",
+      "url": "https://apilayer.com/developers/suite",
       "desc": "Instant IBAN and SWIFT number validation across the globe",
       "auth": "apiKey",
       "https": "Yes",
@@ -10449,7 +10449,7 @@
     },
     {
       "name": "Tax Data",
-      "url": "https://apilayer.com/marketplace/tax_data-api",
+      "url": "https://apilayer.com/developers/suite",
       "desc": "Instant VAT number and tax validation across the globe",
       "auth": "apiKey",
       "https": "Yes",
@@ -19169,7 +19169,7 @@
     },
     {
       "name": "Image Upload",
-      "url": "https://apilayer.com/marketplace/image_upload-api",
+      "url": "https://apilayer.com/developers/suite",
       "desc": "Image Optimization",
       "auth": "apiKey",
       "https": "Yes",
