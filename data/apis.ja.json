@@ -1388,6 +1388,16 @@
       "descJa": "イーサリアムエクスプローラーAPI"
     },
     {
+      "name": "FreeRPC",
+      "url": "https://freerpc.com",
+      "desc": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Blockchain",
+      "descJa": null
+    },
+    {
       "name": "Get Started with Web3",
       "url": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
       "desc": "Bilingual Web3 lessons, glossary search and role-based learning paths",
@@ -1918,6 +1928,16 @@
       "descJa": "プロフィール、人員数、資金、連絡先を含む人材および企業データ"
     },
     {
+      "name": "Deedz",
+      "url": "https://www.deedz.fr/developpeurs",
+      "desc": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Business",
+      "descJa": null
+    },
+    {
       "name": "Domainsdb.info",
       "url": "https://domainsdb.info/",
       "desc": "Registered Domain Names Search",
@@ -1926,6 +1946,16 @@
       "cors": "No",
       "cat": "Business",
       "descJa": "登録ドメイン名検索"
+    },
+    {
+      "name": "EInvoice Engine",
+      "url": "https://einvoiceengine.com/docs/quickstart",
+      "desc": "Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Business",
+      "descJa": null
     },
     {
       "name": "EuroValidate",
@@ -3306,6 +3336,16 @@
       "cors": "Unknown",
       "cat": "Cryptocurrency",
       "descJa": "暗号通貨取引プラットフォーム"
+    },
+    {
+      "name": "Coinbell",
+      "url": "https://coinbell.org/developers",
+      "desc": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": null
     },
     {
       "name": "CoinCap",
@@ -5118,6 +5158,16 @@
       "descJa": "クッキー形式の変換、Claude セッションの確認、Claude Code 認証情報の生成"
     },
     {
+      "name": "Cloudbrowser",
+      "url": "https://cloudbrowser.tv/docs/api",
+      "desc": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": null
+    },
+    {
       "name": "Cloudflare",
       "url": "https://developers.cloudflare.com/api/",
       "desc": "Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec",
@@ -6518,6 +6568,16 @@
       "descJa": "無料QRコードAPI:1回のGETリクエストはSVGを返しますが、キーやアカウントは返しません"
     },
     {
+      "name": "QRCode Alligator",
+      "url": "https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings",
+      "desc": "Create dynamic QR codes and short links, change destinations after printing, read scan statistics",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": null
+    },
+    {
       "name": "Qrcode Monkey",
       "url": "https://www.qrcode-monkey.com/qr-code-api-with-logo/",
       "desc": "Integrate custom and unique looking QR codes into your system or workflow",
@@ -7306,6 +7366,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "IPv4/IPv6、ジオロケーション、ASN、ネットワーク情報(JSON)を返す無料のIP検索APIを"
+    },
+    {
+      "name": "WhatsDownNow",
+      "url": "https://whatsdownnow.com/developers",
+      "desc": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": null
     },
     {
       "name": "XLSX Inspector",
@@ -8196,6 +8266,16 @@
       "cors": "Unknown",
       "cat": "Documents & Productivity",
       "descJa": "プログラマー向けの自動タイムトラッキングリーダーボード"
+    },
+    {
+      "name": "Webcite",
+      "url": "https://webcite.co/api-docs",
+      "desc": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Documents & Productivity",
+      "descJa": null
     },
     {
       "name": "Zube",
@@ -10358,6 +10438,16 @@
       "descJa": "無料の公的資金提供、FXおよび資本市場のエビデンス(ソースクロック付き)"
     },
     {
+      "name": "SLDX",
+      "url": "https://api.sldx.com.br/docs/",
+      "desc": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": null
+    },
+    {
       "name": "SmartAPI",
       "url": "https://smartapi.angelbroking.com/",
       "desc": "Gain access to set of <SmartAPI> and create end-to-end broking services",
@@ -10716,6 +10806,16 @@
       "cors": "Unknown",
       "cat": "Food & Drink",
       "descJa": "各種食料品および食品に関するデータ"
+    },
+    {
+      "name": "ClipParse",
+      "url": "https://docs.clipparse.com/",
+      "desc": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Food & Drink",
+      "descJa": null
     },
     {
       "name": "Coffee",
@@ -12638,6 +12738,16 @@
       "descJa": "国、州、市のGraphQL API"
     },
     {
+      "name": "GeoIPHub",
+      "url": "https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings",
+      "desc": "IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Geocoding",
+      "descJa": null
+    },
+    {
       "name": "GeoJS",
       "url": "https://www.geojs.io/",
       "desc": "IP geolocation with ChatOps integration",
@@ -13516,6 +13626,16 @@
       "cors": "Unknown",
       "cat": "Geocoding",
       "descJa": "世界中で覚えやすくユニークな座標として三つの言葉"
+    },
+    {
+      "name": "Which District India",
+      "url": "https://which-district-india.at01.io/api/",
+      "desc": "Indian PIN codes to post offices, district and state; towns and villages to districts",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": null
     },
     {
       "name": "Yandex.Maps Geocoder",
@@ -15558,6 +15678,16 @@
       "descJa": "無料のマインドフルネスリソースと研究メタデータ"
     },
     {
+      "name": "TRTcompare",
+      "url": "https://trtcompare.co/data",
+      "desc": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": null
+    },
+    {
       "name": "Urgences Québec",
       "url": "https://sante.handled.tools/api",
       "desc": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
@@ -15766,6 +15896,16 @@
       "cors": "Unknown",
       "cat": "Jobs",
       "descJa": "ジョブアグリゲーター"
+    },
+    {
+      "name": "JobsGlitch",
+      "url": "https://jobsglitch.com/developer",
+      "desc": "Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Jobs",
+      "descJa": null
     },
     {
       "name": "JobsPipe",
@@ -16116,6 +16256,16 @@
       "cors": "Yes",
       "cat": "Machine Learning",
       "descJa": "25言語での音声入力および32言語で43音声によるテキスト読み上げ"
+    },
+    {
+      "name": "Autelica Capture QA",
+      "url": "https://app.autelica.com/check/docs/api",
+      "desc": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Machine Learning",
+      "descJa": null
     },
     {
       "name": "BRAINIALL",
@@ -16656,6 +16806,16 @@
       "cors": "Yes",
       "cat": "Machine Learning",
       "descJa": "30種類のAIモデル(Nano Banana、Kling、Veo、Suno)による画像、動画、楽曲生成(無料プラン付き)"
+    },
+    {
+      "name": "TeamoRouter",
+      "url": "https://teamorouter.com/docs",
+      "desc": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": null
     },
     {
       "name": "TensorFeed",
@@ -18108,6 +18268,16 @@
       "descJa": "ニュース記事および公開データセット"
     },
     {
+      "name": "PetrolCast",
+      "url": "https://petrolcast.com/developers",
+      "desc": "Official fuel prices by country, with history, forecasts and their accuracy record",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Open Data",
+      "descJa": null
+    },
+    {
       "name": "ProductGuru",
       "url": "https://myproduct.guru/lookup/",
       "desc": "Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)",
@@ -18236,6 +18406,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "業界統計は、それぞれの一次情報源に即した直語引用付きで追跡されている。CC BY 4.0"
+    },
+    {
+      "name": "STK",
+      "url": "https://stk-evidence.com/docs#rules",
+      "desc": "Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Open Data",
+      "descJa": null
     },
     {
       "name": "Teleport",
@@ -18576,6 +18756,16 @@
       "cors": "Unknown",
       "cat": "Patent",
       "descJa": "欧州特許検索システムAPI"
+    },
+    {
+      "name": "NameCheck",
+      "url": "https://getnamecheck.xyz/api/",
+      "desc": "Free US trademark search and YouTube handle check, no key required",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Patent",
+      "descJa": null
     },
     {
       "name": "PatentRef",
@@ -20228,6 +20418,16 @@
       "descJa": "インターネット接続ホストおよびデバイスの検索エンジン"
     },
     {
+      "name": "CheckLeaked",
+      "url": "https://checkleaked.cc/developers",
+      "desc": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Security",
+      "descJa": null
+    },
+    {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev",
       "desc": "CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates",
@@ -20546,6 +20746,16 @@
       "cors": "Yes",
       "cat": "Security",
       "descJa": "マネージドユーザー認証サービス"
+    },
+    {
+      "name": "MandateGuard",
+      "url": "https://mandateguard.getingeniousai.com/openapi.json",
+      "desc": "Spending-policy layer for AI agents with signed mandate receipts",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Security",
+      "descJa": null
     },
     {
       "name": "Maskbreak",
@@ -21478,6 +21688,16 @@
       "descJa": "TwitterやXデータを読み、RESTを使ってツイート、いいね、リツイート、フォロー、DMを投稿する"
     },
     {
+      "name": "Groundsocial",
+      "url": "https://groundsocial.dev/docs",
+      "desc": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Social",
+      "descJa": null
+    },
+    {
       "name": "HackerNews",
       "url": "https://github.com/HackerNews/API",
       "desc": "Social news for CS and entrepreneurship",
@@ -21486,6 +21706,16 @@
       "cors": "Unknown",
       "cat": "Social",
       "descJa": "CSと起業に関する社会ニュース"
+    },
+    {
+      "name": "Handles",
+      "url": "https://handlesapi.com/docs",
+      "desc": "Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Social",
+      "descJa": null
     },
     {
       "name": "Hashnode",
@@ -22286,6 +22516,16 @@
       "cors": "Yes",
       "cat": "Sports & Fitness",
       "descJa": "ライブスコア、試合日程、オッズ、予測xGモデルのためのフットボールデータAPI"
+    },
+    {
+      "name": "Korean League Standings",
+      "url": "https://thesportswave.net/developers",
+      "desc": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": null
     },
     {
       "name": "LiftRadar",
@@ -23296,6 +23536,16 @@
       "cors": "Yes",
       "cat": "Text Analysis",
       "descJa": "異なる資料のテキストに対する多言語感情分析"
+    },
+    {
+      "name": "SlopCheck",
+      "url": "https://slopcheck.io/developers",
+      "desc": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Text Analysis",
+      "descJa": null
     },
     {
       "name": "Tisane",
@@ -25816,6 +26066,16 @@
       "cors": "Unknown",
       "cat": "Weather",
       "descJa": "気象および気候データ"
+    },
+    {
+      "name": "Meteosource",
+      "url": "https://www.meteosource.com",
+      "desc": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Weather",
+      "descJa": null
     },
     {
       "name": "NASA POWER",
