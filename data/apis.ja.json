@@ -1045,7 +1045,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Art & Design",
-      "descJa": null
+      "descJa": "デザインテンプレートにデータを埋めて、画像、カルーセル、PDF、MP4動画をレンダリングする"
     },
     {
       "name": "Logoapi Favicons",
@@ -1395,7 +1395,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Blockchain",
-      "descJa": null
+      "descJa": "Ethereum、Bitcoin、Solana、その他多くのブロックチェーン向けの無料キーレスRPCエンドポイント"
     },
     {
       "name": "Get Started with Web3",
@@ -1575,7 +1575,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Books",
-      "descJa": null
+      "descJa": "1,000+訳と250+言語による参照による聖書テキスト(JSONまたはプレーンテキスト)"
     },
     {
       "name": "Bible-api",
@@ -1935,7 +1935,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Business",
-      "descJa": null
+      "descJa": "フランス企業、取締役、商標:SIREN、SIRET、VAT 番号および活動を含む"
     },
     {
       "name": "Domainsdb.info",
@@ -1955,7 +1955,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Business",
-      "descJa": null
+      "descJa": "EU電子請求書(XRechnung、ZUGFeRD、Peppol、KSeF)を検証、解析、変換、作成、無料サンドボックス"
     },
     {
       "name": "EuroValidate",
@@ -2485,7 +2485,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Calendar",
-      "descJa": null
+      "descJa": "ベトナムの陰暦への変換、吉日、そしてトゥ・ヴィ/バート・トゥの要約"
     },
     {
       "name": "caldays",
@@ -3345,7 +3345,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Cryptocurrency",
-      "descJa": null
+      "descJa": "28通貨でのライブUSDT P2Pレート、暗号通貨価格、資金調達、清算、ホール送金"
     },
     {
       "name": "CoinCap",
@@ -3815,7 +3815,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Cryptocurrency",
-      "descJa": null
+      "descJa": "1日最高レバレッジで、実際のエントリーの99%が生き残った12コイン"
     },
     {
       "name": "Localbitcoins",
@@ -4305,7 +4305,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Currency Exchange",
-      "descJa": null
+      "descJa": "パキスタンの金、銀、USD/PKR、公開市場通貨およびPKR建てのガソリンレート"
     },
     {
       "name": "Currency-api",
@@ -5165,7 +5165,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Development",
-      "descJa": null
+      "descJa": "CDP接続を持つエージェント向けの永続的なChromeブラウザを管理する、一時停止およびフォーク"
     },
     {
       "name": "Cloudflare",
@@ -6235,7 +6235,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Development",
-      "descJa": null
+      "descJa": "任意のドメインのWHOIS/RDAPデータ(JSON形式):レジストラ、日付、ステータス、ネームサーバー、DNSSEC"
     },
     {
       "name": "Nationalize.io",
@@ -6575,7 +6575,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Development",
-      "descJa": null
+      "descJa": "動的QRコードや短いリンクの作成、印刷後の送信先変更、スキャン統計の読み取り"
     },
     {
       "name": "Qrcode Monkey",
@@ -7375,7 +7375,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Development",
-      "descJa": null
+      "descJa": "公式ステータスページから280のアプリ、AI API、クラウドサービスのライブステータスとHTTPチェックを確認"
     },
     {
       "name": "XLSX Inspector",
@@ -8275,7 +8275,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Documents & Productivity",
-      "descJa": null
+      "descJa": "OCRで文書を解析し、引用を用いて情報源と主張を検証する"
     },
     {
       "name": "Zube",
@@ -8465,7 +8465,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Email",
-      "descJa": null
+      "descJa": "メールの配信可能性、使い捨てドメイン、ロールアドレス、誤字を検証する"
     },
     {
       "name": "EVA",
@@ -9995,7 +9995,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Finance",
-      "descJa": null
+      "descJa": "53銘柄のAI銘柄とその構成銘柄からなる等価指数の日次履歴"
     },
     {
       "name": "Halal Terminal",
@@ -10445,7 +10445,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Finance",
-      "descJa": null
+      "descJa": "ブラジルB3株の相場、配当、ファンダメンタルズ、FII、投資ファンドおよび為替レート"
     },
     {
       "name": "SmartAPI",
@@ -10815,7 +10815,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Food & Drink",
-      "descJa": null
+      "descJa": "短い動画(TikTok、Instagram)からの材料、量、手順のレシピ"
     },
     {
       "name": "Coffee",
@@ -11005,7 +11005,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Food & Drink",
-      "descJa": null
+      "descJa": "20+のオランダ、ベルギー、ドイツのスーパーマーケットチェーンのプロモーションと価格、毎晩更新"
     },
     {
       "name": "PunkAPI",
@@ -11175,7 +11175,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Games & Comics",
-      "descJa": null
+      "descJa": "検証済みの解答キーを使って、子ども向けのアクティビティパズル(単語探索、迷路、点から点への点への解答)を生成しましょう"
     },
     {
       "name": "AmiiboAPI",
@@ -12115,7 +12115,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Games & Comics",
-      "descJa": null
+      "descJa": "SteamやサードパーティマーケットプレイスでのRust(ゲーム)スキンの価格、オファーや価格履歴"
     },
     {
       "name": "Sakura CardCaptor",
@@ -12645,7 +12645,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Geocoding",
-      "descJa": null
+      "descJa": "世界中のジオコーディングおよびリバースジオコーディング(100個単位のバッチ)、道路距離および最寄りの場所"
     },
     {
       "name": "GeoApi",
@@ -12745,7 +12745,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Geocoding",
-      "descJa": null
+      "descJa": "IPジオロケーション、ASN、VPN/プロキシ/Tor検出、脅威フラグ、そしてルールに基づく0-100の不正スコア"
     },
     {
       "name": "GeoJS",
@@ -13045,7 +13045,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Geocoding",
-      "descJa": null
+      "descJa": "IPジオロケーション、ASN、ブラックリスト、MACベンダー検索"
     },
     {
       "name": "IPInfoDB",
@@ -13635,7 +13635,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Geocoding",
-      "descJa": null
+      "descJa": "インドのPINコードは郵便局、地区および州に割り当てられています。町や村から地区への情報"
     },
     {
       "name": "Yandex.Maps Geocoder",
@@ -14245,7 +14245,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Government",
-      "descJa": null
+      "descJa": "34州/連邦直轄地で684種類のGI製品を対象とする公式IPインド地理的表示登録簿"
     },
     {
       "name": "India LGD Index",
@@ -15685,7 +15685,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Health",
-      "descJa": null
+      "descJa": "米国オンラインテストステロン(TRT)クリニックの現金料金、初年度費用および公開記録"
     },
     {
       "name": "Urgences Québec",
@@ -15905,7 +15905,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Jobs",
-      "descJa": null
+      "descJa": "雇用主自身の採用システムから、スキル、給与、勤続年数でフィルタリング可能な100万件以上の求人"
     },
     {
       "name": "JobsPipe",
@@ -16265,7 +16265,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Machine Learning",
-      "descJa": null
+      "descJa": "マルチカメラロボット学習動画を1秒あたりに利用可能または不可として評価し、無料プランもあります。"
     },
     {
       "name": "BRAINIALL",
@@ -16395,7 +16395,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Machine Learning",
-      "descJa": null
+      "descJa": "REST および WebSocket エンドポイントによるテキスト読み上げおよび音声クローン作成;無料プラン"
     },
     {
       "name": "fixRAgent",
@@ -16815,7 +16815,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Machine Learning",
-      "descJa": null
+      "descJa": "OpenAIおよびAnthropic互換APIを通じて、Claude、GPT、Gemini、DeepSeekなどを利用できるAPIキーが1つ"
     },
     {
       "name": "TensorFeed",
@@ -17105,7 +17105,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Music",
-      "descJa": null
+      "descJa": "8言語の歌詞へのリンク付き、トレンド曲とApple Musicチャート"
     },
     {
       "name": "Mixcloud",
@@ -18255,7 +18255,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Open Data",
-      "descJa": null
+      "descJa": "カナダのPC28宝くじ:121日間の抽選履歴、合計/サイズ/パリティの統計、欠落と連続記録"
     },
     {
       "name": "PeakMetrics",
@@ -18275,7 +18275,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Open Data",
-      "descJa": null
+      "descJa": "国別の公式燃料価格、歴史、予測およびその正確性記録"
     },
     {
       "name": "ProductGuru",
@@ -18415,7 +18415,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Open Data",
-      "descJa": null
+      "descJa": "どの法律が各顧客サービスアクションを個人に付与するか、法域ごとに;署名済み、CC BY 4.0"
     },
     {
       "name": "Teleport",
@@ -18765,7 +18765,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Patent",
-      "descJa": null
+      "descJa": "無料の米国商標検索とYouTubeハンドルチェック、キー不要"
     },
     {
       "name": "PatentRef",
@@ -19175,7 +19175,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Phone",
-      "descJa": null
+      "descJa": "電話、WhatsApp、メール、発信者番号確認およびIP認証APIを無料スターターティアでご利用いただけます"
     },
     {
       "name": "TextKit",
@@ -20335,7 +20335,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Security",
-      "descJa": null
+      "descJa": "AIエージェントのアクションに対する改ざん非耐性ハッシュチェーン監査ログ"
     },
     {
       "name": "Agent Verifier",
@@ -20395,7 +20395,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Security",
-      "descJa": null
+      "descJa": "事後エージェントログフォレンジクスおよび開示パケット"
     },
     {
       "name": "Bugcrowd",
@@ -20425,7 +20425,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Security",
-      "descJa": null
+      "descJa": "メール、ユーザー名、電話番号、ドメインによるデータ漏洩検索に加え、無料のk-匿名性パスワードチェックも可能です"
     },
     {
       "name": "CISA Known Exploited Vulnerabilities",
@@ -20755,7 +20755,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Security",
-      "descJa": null
+      "descJa": "署名済み委任領収書を持つAIエージェント向けの支出ポリシーレイヤー"
     },
     {
       "name": "Maskbreak",
@@ -20905,7 +20905,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Security",
-      "descJa": null
+      "descJa": "AIエージェントのためのランタイム防御:インジェクションガードとエグレス制御"
     },
     {
       "name": "Sealed Rose",
@@ -21015,7 +21015,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Security",
-      "descJa": null
+      "descJa": "MCPサーバー信頼監視:rug-pullとtoxic-combinationの違い"
     },
     {
       "name": "UK Police",
@@ -21695,7 +21695,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Social",
-      "descJa": null
+      "descJa": "77のソーシャルおよびウェブプラットフォームからの公開投稿、コメント、プロフィール、検索(JSON)"
     },
     {
       "name": "HackerNews",
@@ -21715,7 +21715,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Social",
-      "descJa": null
+      "descJa": "X、Instagram、TikTok、YouTube、Telegram、Bluesky、Twitch、Kick、LinkedInからの公開ソーシャルデータ"
     },
     {
       "name": "Hashnode",
@@ -22525,7 +22525,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Sports & Fitness",
-      "descJa": null
+      "descJa": "KBO野球、Kリーグフットボール、KBL/WKBLバスケットボール、Vリーグバレーボールの順位表"
     },
     {
       "name": "LiftRadar",
@@ -23545,7 +23545,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Text Analysis",
-      "descJa": null
+      "descJa": "雑な投稿でX(Twitter)投稿を獲得:エンゲージメント誘餌と埋め草。1日50件の電話、鍵なし"
     },
     {
       "name": "Tisane",
@@ -23905,7 +23905,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Transportation",
-      "descJa": null
+      "descJa": "米国運輸省のクリニック、CDLスクール、州のメディカルカード規則、そしてJSONとしてのCDL手数料"
     },
     {
       "name": "ChargeAlong",
@@ -24225,7 +24225,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Transportation",
-      "descJa": null
+      "descJa": "米国、英国、カナダの道路ルートにおける時間ごとのドライブタイム予報と最適な出発時刻"
     },
     {
       "name": "Sabre for Developers",
@@ -24695,7 +24695,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Transportation",
-      "descJa": null
+      "descJa": "バケーションレンタルの掲載情報、空き状況、価格見積もりおよび予約"
     },
     {
       "name": "Tripadvisor",
@@ -25735,7 +25735,7 @@
       "https": "Yes",
       "cors": "No",
       "cat": "Video",
-      "descJa": null
+      "descJa": "YouTube、TikTok、Instagram、X、Redditの動画URLを署名付きリンクでMP4またはMP3ファイルに変換する"
     },
     {
       "name": "TubeToTranscript",
@@ -25975,7 +25975,7 @@
       "https": "Yes",
       "cors": "Unknown",
       "cat": "Weather",
-      "descJa": null
+      "descJa": "METノルウェー提供による、現在の世界天気予報"
     },
     {
       "name": "Hail History",
@@ -26075,7 +26075,7 @@
       "https": "Yes",
       "cors": "Yes",
       "cat": "Weather",
-      "descJa": null
+      "descJa": "天気予報、警報、20年の歴史、そしてどの場所でも大気の質を扱う"
     },
     {
       "name": "NASA POWER",
