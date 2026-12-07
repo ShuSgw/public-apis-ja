@@ -19,7 +19,7 @@ export function Header({ path }: Props) {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
         <a href="#/" className="flex items-center gap-2 text-slate-900! no-underline!">
           <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" className="h-8 w-8" />
-          <span className="font-bold">Public APIs 日本語版</span>
+          <span className="font-bold">いろんなWeb APIまとめ</span>
         </a>
 
         <nav className="flex gap-1 text-sm">

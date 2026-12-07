@@ -18,6 +18,8 @@ const INITIAL_FILTERS: FilterState = {
 export function HomePage() {
   const loadState = useApiData();
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
+  // 英語の原文を表示するか。絞り込みではなく、表示の切り替えなので、条件(filters)とは別に持つ
+  const [showEnglish, setShowEnglish] = useState(false);
 
   // 入力欄の反応は先に返し、重い一覧の再計算は少し後回しにする(入力が引っかからないように)
   const deferredFilters = useDeferredValue(filters);
@@ -31,13 +33,14 @@ export function HomePage() {
   return (
     <>
       <section className="mb-6">
-        <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">無料で使える API を、日本語で探す</h1>
+        <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">いろんなWeb APIまとめ</h1>
         <p className="mt-2 text-slate-600">
+          元は英語の API 一覧(
           <a href={SOURCE_REPO_URL} target="_blank" rel="noopener noreferrer">
             public-apis
-          </a>{' '}
-          の非公式な日本語訳です(機械翻訳を含みます)。データはJSONとして、APIのようにも使えます(
-          <a href="#/docs">使い方</a>)。
+          </a>
+          )です。Azure Translator に訳させたので、精度は低めです(非公式)。変な訳を見つけたら、「日本語訳を直す」から直してください。データは
+          <a href="#/docs">JSON でも取得できます</a>。
         </p>
       </section>
 
@@ -49,12 +52,14 @@ export function HomePage() {
           <Filters
             filters={filters}
             onChange={setFilters}
+            showEnglish={showEnglish}
+            onShowEnglishChange={setShowEnglish}
             categories={loadState.data.categories}
             authTypes={authTypes}
             shownCount={shownApis.length}
             totalCount={loadState.data.apis.length}
           />
-          <ApiTable apis={shownApis} categoryNames={categoryNames} />
+          <ApiTable apis={shownApis} categoryNames={categoryNames} showEnglish={showEnglish} />
         </>
       )}
     </>

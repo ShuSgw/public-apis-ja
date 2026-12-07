@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="public/logo.svg" alt="Public APIs 日本語版" width="96">
+  <img src="public/logo.svg" alt="いろんなWeb APIまとめ" width="96">
 </p>
 
-<h1 align="center">Public APIs 日本語版</h1>
+<h1 align="center">いろんなWeb APIまとめ</h1>
 
 <p align="center">
   無料で使える API の一覧を、日本語で探せる非公式の翻訳サイト。<br>
