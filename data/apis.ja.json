@@ -458,6 +458,16 @@
       "descJa": "アニメの発見、ストリーミング、トラッカーとの同期"
     },
     {
+      "name": "AniBG",
+      "url": "https://anibg.com/developers/",
+      "desc": "Anime background images without characters, searchable by place and time of day",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Anime",
+      "descJa": "キャラクターなしのアニメ背景画像で、場所や時間帯で検索可能"
+    },
+    {
       "name": "AniDB",
       "url": "https://wiki.anidb.net/HTTP_API_Definition",
       "desc": "Anime Database",
@@ -606,6 +616,16 @@
       "cors": "Yes",
       "cat": "Anime",
       "descJa": "Neko 画像&アニメロールプレイングGIF"
+    },
+    {
+      "name": "One Piece",
+      "url": "https://www.onepieceapi.com/documentation",
+      "desc": "One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Anime",
+      "descJa": "ワンピースのキャラクター、悪魔の実、賞金稼ぎ、船、島、クルー、OpenAPIスペック付き"
     },
     {
       "name": "Shikimori",
@@ -986,6 +1006,16 @@
       "cors": "Yes",
       "cat": "Art & Design",
       "descJa": "URL(SVG/PNG/ICO)で任意のウェブサイトのファビコンを取得し、JSONメタデータとフォールバックも含めて取得できます"
+    },
+    {
+      "name": "favicons",
+      "url": "https://github.com/peleda-app/favicons/blob/main/docs/API.md",
+      "desc": "Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Art & Design",
+      "descJa": "どのウェブサイトのアイコンでも、128x128のサンドボックス型SVGで、ライト/ダークのテーマカラーに加え17個のアイコンパックを使えます。"
     },
     {
       "name": "Harvard Art Museums",
@@ -1528,6 +1558,16 @@
       "descJa": "複数の聖書のバージョンを管理することは心配しないでください"
     },
     {
+      "name": "Al Montaka",
+      "url": "https://content.mofeed.org/Api/api-documentation",
+      "desc": "Islamic research content, subject categories, metadata, and filters",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Books",
+      "descJa": "イスラム研究コンテンツ、主題カテゴリ、メタデータ、フィルター"
+    },
+    {
       "name": "Amanah Sunnah",
       "url": "https://sunnah.amanahagent.cloud/developers",
       "desc": "Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators",
@@ -1546,6 +1586,16 @@
       "cors": "Yes",
       "cat": "Books",
       "descJa": "アラビア語イスラム百科事典:ハディース(成績とタークリージ付き)、クルアーン(タフシール付き)、語り手"
+    },
+    {
+      "name": "Bayan Al-Islam",
+      "url": "https://www.byenah.com/swagger/index.html",
+      "desc": "Multilingual educational content and resources about Islam",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Books",
+      "descJa": "イスラムに関する多言語教育コンテンツとリソース"
     },
     {
       "name": "Bhagavad Gita",
@@ -1686,6 +1736,16 @@
       "cors": "Unknown",
       "cat": "Books",
       "descJa": "Project Gutenberg Books Libraryからデータを取得するためのWeb-API"
+    },
+    {
+      "name": "IslamHouse",
+      "url": "https://developers.islamhouse.com/",
+      "desc": "Multilingual Islamic books, articles, fatwas, audio, and video",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "多言語イスラム教の書籍、記事、ファトワ、音声、ビデオ"
     },
     {
       "name": "KDP Intelligence",
@@ -2028,6 +2088,16 @@
       "descJa": "適切なオーディエンスにリーチするために、データを収集・設定・分析する"
     },
     {
+      "name": "Govseer",
+      "url": "https://govseer.com/docs/api",
+      "desc": "EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Business",
+      "descJa": "EU CLP危険ラベル要素(安全データシートPDF、24のEU公式言語)"
+    },
+    {
       "name": "gstinapi",
       "url": "https://www.gstinapi.in/docs",
       "desc": "Verify Indian GST numbers (GSTIN): legal name, status, address and return filing history; free tier",
@@ -2086,6 +2156,16 @@
       "cors": "No",
       "cat": "Business",
       "descJa": "英国企業小切手:支払い慣行、獲得契約、登録、提出済み会計、フィードの変更"
+    },
+    {
+      "name": "Kontoros",
+      "url": "https://www.kontoros.lt/api",
+      "desc": "Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Business",
+      "descJa": "リトアニア企業登録簿:氏名またはコード、VATコード、住所、従業員、財務情報で検索"
     },
     {
       "name": "KontragentPro",
@@ -2646,6 +2726,16 @@
       "cors": "Unknown",
       "cat": "Calendar",
       "descJa": "プロテスタント典礼暦"
+    },
+    {
+      "name": "Markets Open",
+      "url": "https://marketsopen.today/datasets",
+      "desc": "Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "24市場向けの取引日、祝日、半日取引(含む)中国先物および株式コネクト"
     },
     {
       "name": "Mother's Day Calendar",
@@ -3308,6 +3398,16 @@
       "descJa": "暗号通貨のデータフィードとアルゴリズム取引"
     },
     {
+      "name": "ChainK9",
+      "url": "https://api.chaink9.com",
+      "desc": "Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "BSC、Ethereum、Base、Arc トークン向けのハニーポットおよび隠れた税チェック;無料判定エンドポイント、キーなし"
+    },
+    {
       "name": "CoinAPI",
       "url": "https://docs.coinapi.io/",
       "desc": "All Currency Exchanges integrate under a single api",
@@ -3536,6 +3636,16 @@
       "cors": "Unknown",
       "cat": "Cryptocurrency",
       "descJa": "暗号通貨データ"
+    },
+    {
+      "name": "Crypto Cycle Index",
+      "url": "https://cryptocycleindex.com/data/",
+      "desc": "Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "フェーズ履歴とハッシュリボン系列を含む日次ビットコイン市場サイクル指数(0–100)、CSV/JSON"
     },
     {
       "name": "Crypto Vision",
@@ -4986,6 +5096,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "クイックバックエンドの構築"
+    },
+    {
+      "name": "base64hub",
+      "url": "https://base64hub.com/docs/api/",
+      "desc": "Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "Keyやサインアップなしで、Base64(標準およびURLセーフ)を符号化、デコード、検証"
     },
     {
       "name": "Beeceptor",
@@ -6668,6 +6788,16 @@
       "descJa": "クライアントに通知するための逆AJAXサービス"
     },
     {
+      "name": "RemoteDraw",
+      "url": "https://remotedraw.com/docs/api",
+      "desc": "Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "QRを使ってスマホを別の画面用のドローイングパッドに変えます。ストロークがアプリに流れ込みます。無料プラン"
+    },
+    {
       "name": "Rendlet",
       "url": "https://rendlet.com/docs.md",
       "desc": "HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month",
@@ -7758,6 +7888,16 @@
       "descJa": "パスポート、IDカード、運転免許証をJSONに読み込み、認定書類1枚あたり0.01ドル"
     },
     {
+      "name": "DocMint",
+      "url": "https://docmint.app.mintapis.com/docs",
+      "desc": "Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Documents & Productivity",
+      "descJa": "JSONからWord、Excel、PowerPointテンプレートを入力すると、OfficeファイルまたはPDFを取り戻します。無料プラン"
+    },
+    {
       "name": "DocSpring",
       "url": "https://docspring.com/docs/api/",
       "desc": "Fill PDF forms, generate PDFs and Word documents, and collect e-signatures. Free plan",
@@ -8768,6 +8908,16 @@
       "descJa": "OTP抽出とウェブフックによるメールテスト用の使い捨て受信箱"
     },
     {
+      "name": "Transmitly",
+      "url": "https://transmitly.io/docs/api-reference",
+      "desc": "Transactional email API and SMTP relay with inbound inboxes and delivery states",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Email",
+      "descJa": "トランザクションメールAPIおよびSMTPリレー(受信トレイと配信状態)"
+    },
+    {
       "name": "TrustLookup",
       "url": "https://trustlookup.io/docs",
       "desc": "Verify email syntax, MX and live mailbox; detect disposable, role and catch-all addresses",
@@ -8906,6 +9056,16 @@
       "cors": "Yes",
       "cat": "Entertainment",
       "descJa": "FFAデータベースから事実をランダムに選択・返すことができるシンプルなHTTPS api"
+    },
+    {
+      "name": "GiggleTime",
+      "url": "https://www.giggletime.app/en/widget",
+      "desc": "Family-friendly joke of the day in 26 languages, with translated labels",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Entertainment",
+      "descJa": "26言語で書かれた家族向けの本日のジョーク、翻訳ラベル付き"
     },
     {
       "name": "Green Screen Memes",
@@ -9446,6 +9606,16 @@
       "cors": "Yes",
       "cat": "Events",
       "descJa": "StubHubによる英国および米国の再販チケット価格"
+    },
+    {
+      "name": "Sabaki Dance",
+      "url": "https://sabaki.dance/developers",
+      "desc": "Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Events",
+      "descJa": "ヨーロッパおよび世界各地で開催されるサルサ、バチャタ、キゾンバのパーティー、ワークショップ、フェスティバル"
     },
     {
       "name": "SeatGeek",
@@ -12698,6 +12868,16 @@
       "descJa": "世界中のジオコーディング、ジオパーシング、および住所のオートコンプリート"
     },
     {
+      "name": "Geocoding Info",
+      "url": "https://geocoding.info/geocoding-api.aspx",
+      "desc": "Forward and reverse geocoding based on OpenStreetMap data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Geocoding",
+      "descJa": "OpenStreetMapデータに基づく順方向および逆方向ジオコーディング"
+    },
+    {
       "name": "Geodata.gov.gr",
       "url": "https://geodata.gov.gr/en/",
       "desc": "Open geospatial data and API service for Greece",
@@ -14186,6 +14366,16 @@
       "cors": "Yes",
       "cat": "Government",
       "descJa": "港、倉庫、FTZ向けの米国CBP企業の施設コードを調べ、検索し、検証しましょう"
+    },
+    {
+      "name": "FreeTender",
+      "url": "https://freetender.net/developers",
+      "desc": "Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": "200+か国からの公開入札および助成金(JSON Feed、RSS、ICS)など"
     },
     {
       "name": "gankdat",
@@ -15696,6 +15886,16 @@
       "cors": "Yes",
       "cat": "Health",
       "descJa": "ケベック州(カナダ)のすべての病院における時間当たりの救急室稼働率、担架数、待機時間"
+    },
+    {
+      "name": "WIMSTA Formula Registry",
+      "url": "https://wimsta.com/registry/",
+      "desc": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": "出典で検証済みの体組成およびエネルギー公式(BMI、体脂肪、BMR)をJSON 形式提供"
     },
     {
       "name": "AI Dev Jobs",
@@ -18226,6 +18426,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "国際制裁、犯罪、政治的に暴露された人物に関するデータ"
+    },
+    {
+      "name": "Palimpsest",
+      "url": "https://www.palimpsest.info",
+      "desc": "Revision-safe China economic observations and censorship measurement datasets with keyless MCP",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Open Data",
+      "descJa": "キーレスMCPを用いたリビジョンセーフな中国経済観測および検閲測定データセット"
     },
     {
       "name": "Pan Africa Data",
@@ -23098,6 +23308,16 @@
       "descJa": "データジェネレーターAPI。プロフィール、車両、銀行、カードなど"
     },
     {
+      "name": "Hello World",
+      "url": "https://vorodev.com/api/helloworld",
+      "desc": "Multi-language \"Hello World\" greetings in JSON with typographic variants",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Test Data",
+      "descJa": "マルチ言語の「Hello World」 JSONでのタイポグラフィバリエーション付きグリーティング"
+    },
+    {
       "name": "ItsThisForThat",
       "url": "https://itsthisforthat.com/api.php",
       "desc": "Generate Random startup ideas",
@@ -23656,6 +23876,16 @@
       "cors": "Unknown",
       "cat": "Tracking",
       "descJa": "スウェーデンおよびデンマークの輸送中の荷物に関する情報を提供します。"
+    },
+    {
+      "name": "ShipmentTracking",
+      "url": "https://shipmenttrackingapi.com/docs",
+      "desc": "Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Tracking",
+      "descJa": "無料のUSPS、UPS、FedEx、DHLの荷物追跡(9つのステータスに標準化)"
     },
     {
       "name": "UPS",
@@ -24678,6 +24908,16 @@
       "descJa": "コミュニティが管理し、開発者に優しい公共交通API"
     },
     {
+      "name": "Transportli",
+      "url": "https://transportli.com/auto-transport/car-shipping-api/",
+      "desc": "Car shipping price ranges and carrier bids (price ranges need no key)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "車の輸送価格帯と運送業者の入札(価格帯はキー不要)"
+    },
+    {
       "name": "Travel Risk Aviation",
       "url": "https://api.travelriskapi.com/ext/reference/",
       "desc": "Flight status, airports, airlines, airline safety and in-flight Wi-Fi data",
@@ -25056,6 +25296,16 @@
       "cors": "Unknown",
       "cat": "Vehicle",
       "descJa": "米国EPAの年式・メーカー・モデル別燃費データ"
+    },
+    {
+      "name": "GetFreeCarCheck",
+      "url": "https://getfreecarcheck.co.uk/developers/docs",
+      "desc": "UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Vehicle",
+      "descJa": "DVSA MOT検査による英国の車の信頼性、MOT故障、走行距離の標準値、リコール、そしてモデルごとのCO2"
     },
     {
       "name": "Helipaddy sites",
@@ -25788,6 +26038,16 @@
       "descJa": "非公式Netflixオンライングローバル検索、すべてのNetflix地域を一か所で検索"
     },
     {
+      "name": "Vertov",
+      "url": "https://vertov.app/docs/api",
+      "desc": "List and upload workspace videos, get share links, and subscribe to video events",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Video",
+      "descJa": "ワークスペースの動画をリストアップ・アップロードし、共有リンクを取得し、ビデオイベントを購読する"
+    },
+    {
       "name": "Video to Markdown",
       "url": "https://video-to-markdown.com/api",
       "desc": "Turn a YouTube URL into a markdown thumbnail image link",
@@ -26026,6 +26286,16 @@
       "cors": "Unknown",
       "cat": "Weather",
       "descJa": "オランダの気象、レーダーおよび気候データ"
+    },
+    {
+      "name": "KWeather",
+      "url": "https://api.kweather.co.kr/docs/kw-current",
+      "desc": "Korean neighborhood-level weather, forecasts, fine dust and warnings",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Weather",
+      "descJa": "韓国の近隣レベルの天気、予報、微塵と警報"
     },
     {
       "name": "Meltema",
