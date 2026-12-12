@@ -1828,6 +1828,16 @@
       "descJa": "90+言語と400+翻訳を含む無料クルアーンAPIサービス"
     },
     {
+      "name": "QuranEnc",
+      "url": "https://quranenc.com/en/home/api",
+      "desc": "Multilingual Quran verse translations, explanations, and audio",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "多言語のクルアーンの節文翻訳、解説、音声"
+    },
+    {
       "name": "Readark",
       "url": "https://readark.app/developers/",
       "desc": "Dark romance books with spice and darkness ratings, subgenres, tropes and authors",
@@ -4098,6 +4108,16 @@
       "descJa": "リアルタイム市場データ、取引、WebSocketストリームを備えたトルコの暗号通貨取引所"
     },
     {
+      "name": "PerpGuard",
+      "url": "https://perpguard.com/partners#free-feed",
+      "desc": "Hyperliquid open interest near its liquidation price, by asset, with sample coverage",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "清算価格付近のハイリキッド決済残高(資産別、サンプルカバレッジあり)"
+    },
+    {
       "name": "Poloniex",
       "url": "https://docs.poloniex.com",
       "desc": "US based digital asset exchange",
@@ -4206,6 +4226,16 @@
       "cors": "Yes",
       "cat": "Cryptocurrency",
       "descJa": "Base Chain および Robinhood Chain 上の発行体間でトークン化された米国株価、さらに署名されなかったトレードビルド"
+    },
+    {
+      "name": "TronEnergyFrog",
+      "url": "https://api.tronenergyfrog.com/v1/docs",
+      "desc": "TRON Energy rental prices with 7-day history and the TRX burn they replace",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Cryptocurrency",
+      "descJa": "TRON Energyの賃貸料金は7日間の履歴とTRXバーンを置き換えています"
     },
     {
       "name": "TronOrb",
@@ -5838,6 +5868,16 @@
       "descJa": "Homebrewパッケージマネージャー用のパッケージおよびカスクデータ"
     },
     {
+      "name": "Horizon Pulse",
+      "url": "https://horizonpulse.dev/docs",
+      "desc": "Pay-per-call APIs for AI agents via x402, with no signup or API key",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "x402経由のAIエージェント向けのペイパーコールAPI(サインアップやAPIキーなし)"
+    },
+    {
       "name": "host-t.com",
       "url": "https://host-t.com",
       "desc": "Basic DNS query via HTTP GET request",
@@ -7006,6 +7046,16 @@
       "cors": "No",
       "cat": "Development",
       "descJa": "カラー変換、補色、グレースケール、コントラストテキスト"
+    },
+    {
+      "name": "Serpent",
+      "url": "https://apiserpent.com/docs",
+      "desc": "Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "GoogleおよびBingの検索結果をJSON形式に加え、ニュース、画像、地図もご利用いただけます。スタートのための無料通話10件"
     },
     {
       "name": "SerpKite",
@@ -8616,6 +8666,16 @@
       "cors": "Yes",
       "cat": "Email",
       "descJa": "メールアドレスの検証"
+    },
+    {
+      "name": "Fake Email",
+      "url": "https://fake-email.pro/api/docs",
+      "desc": "Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Email",
+      "descJa": "メールテスト用の使い捨て受信箱:メッセージの長い投票、OTPコードの取得、リンク確認"
     },
     {
       "name": "Guerrilla Mail",
@@ -10928,6 +10988,16 @@
       "descJa": "予算編成と計画"
     },
     {
+      "name": "Zahab Today",
+      "url": "https://www.zahabtoday.com/api-docs",
+      "desc": "Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "湾岸6カ国、エジプト、ヨルダンにおける活金価格(24k、22k、21k、18k)1グラムあたり(24k、22k、21k、18k)"
+    },
+    {
       "name": "Zelothorn",
       "url": "https://zelothorn.com/developers",
       "desc": "Plain-English explanations of US public companies with SEC filings and earnings data",
@@ -11138,6 +11208,16 @@
       "descJa": "アルコール"
     },
     {
+      "name": "Medhya Recipes",
+      "url": "https://nourish.getmedhya.com/developers",
+      "desc": "Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Food & Drink",
+      "descJa": "栄養、アレルゲン、低FODMAPフィルター、スワップ、食事プランを含む写真付きレシピ"
+    },
+    {
       "name": "Noms",
       "url": "https://noms.sh/docs",
       "desc": "Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images",
@@ -11306,6 +11386,16 @@
       "cors": "Unknown",
       "cat": "Food & Drink",
       "descJa": "ソーシャルビールシェア"
+    },
+    {
+      "name": "Vietnamese Food",
+      "url": "https://github.com/dangduycuong/vietnamese-food-api",
+      "desc": "Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Food & Drink",
+      "descJa": "ベトナムの伝統的な料理、飲み物、材料、レシピの無料JSON API"
     },
     {
       "name": "What's on the menu?",
@@ -12316,6 +12406,16 @@
       "cors": "Yes",
       "cat": "Games & Comics",
       "descJa": "Minecraft Bedrock構造物予測"
+    },
+    {
+      "name": "ServerRoam",
+      "url": "https://serverroam.com/developers/api",
+      "desc": "Live player counts, votes and tags of Minecraft, FiveM and RedM servers",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "Minecraft、FiveM、RedMサーバーのライブプレイヤー数、投票、タグ"
     },
     {
       "name": "Social Casino Index",
@@ -15138,6 +15238,16 @@
       "descJa": "ブラジル企業(CNPJ)の検索と検索、地域別市場調査とモニタリング"
     },
     {
+      "name": "Registry Pages",
+      "url": "https://registrypages.com/developers",
+      "desc": "Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": "フランス、英国、ノルウェーの公式登録会社:検索、名称検索、付加価値税(VAT)チェック"
+    },
+    {
       "name": "Regulations.gov",
       "url": "https://open.gsa.gov/api/regulationsgov/",
       "desc": "US federal rulemaking comments and dockets",
@@ -15176,6 +15286,16 @@
       "cors": "Yes",
       "cat": "Government",
       "descJa": "EU加盟国別の雇用法の切断権:拘束力のある地位、法令、制裁"
+    },
+    {
+      "name": "SAM Gov",
+      "url": "https://samgovapi.io/docs",
+      "desc": "SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": "SAM.gov エンティティ、契約機会、除外事項およびJSONとしてのUSAspending Awards(無料プラン)"
     },
     {
       "name": "SchoolAPI",
@@ -15826,6 +15946,16 @@
       "cors": "Yes",
       "cat": "Health",
       "descJa": "無料のCOVID-19ライブアップデート付きコロナウイルスAPI。"
+    },
+    {
+      "name": "Reachout",
+      "url": "https://reachout.kurtrasmussen.com/api/v1/docs",
+      "desc": "Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": "世界中のあらゆるフェローシップ(AA、NA、Al-Anonなど)の回復ミーティングで、世俗的なスコア付きで開催されています。"
     },
     {
       "name": "RxNorm",
@@ -17058,6 +17188,16 @@
       "descJa": "数百台のLLMに対応するOpenAI対応のエンドポイントを1つ、無料プランとトークンごとの価格設定"
     },
     {
+      "name": "TrustedRouter",
+      "url": "https://trustedrouter.com/docs",
+      "desc": "OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "多数のベンダーによる数百のLLMへのOpenAI互換ゲートウェイで、無料モデルと無料プランを提供します。"
+    },
+    {
       "name": "Unplugg",
       "url": "https://unplu.gg/test_api.html",
       "desc": "Forecasting API for timeseries data",
@@ -17556,6 +17696,16 @@
       "cors": "Yes",
       "cat": "News",
       "descJa": "リアルタイムかつ歴史的なグローバルニュースを多言語対応で提供"
+    },
+    {
+      "name": "Daily Digest",
+      "url": "https://dailydigest.com/developers/",
+      "desc": "News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "News",
+      "descJa": "ニュース記事は、メディアごとにグループ化され、配信局数、所有者、報道速度、タイムラインが示されています"
     },
     {
       "name": "daily.dev",
@@ -19728,6 +19878,16 @@
       "descJa": "カスタマイズ可能なテキストの入力および削除 SVG"
     },
     {
+      "name": "remove.ac",
+      "url": "https://remove.ac/api-info",
+      "desc": "Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Photography",
+      "descJa": "remove.bg互換REST APIで最大50MPまでの画像背景を削除"
+    },
+    {
       "name": "Remove.bg",
       "url": "https://www.remove.bg/api",
       "desc": "Image Background removal",
@@ -21288,6 +21448,16 @@
       "descJa": "受動的なウェブサイトセキュリティ監査:TLS、セキュリティヘッダー、公開ファイル、0-100スコア"
     },
     {
+      "name": "Who Got Hacked",
+      "url": "https://whogothacked.com/developers",
+      "desc": "Breach records from US regulator filings and Have I Been Pwned, by organization or domain",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Security",
+      "descJa": "米国規制当局からの情報漏洩記録や、組織またはドメイン別に「Have I Been Pwned」"
+    },
+    {
       "name": "ARC",
       "url": "https://www.arcreport.ai/developers",
       "desc": "Open data on whether AI shopping agents can reach checkout at specific online stores",
@@ -21436,6 +21606,16 @@
       "cors": "Yes",
       "cat": "Shopping",
       "descJa": "商品リスト管理、Flipkartマーケットプレイスにおける注文履行"
+    },
+    {
+      "name": "Glowjakt",
+      "url": "https://glowjakt.se/openapi.json",
+      "desc": "Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Shopping",
+      "descJa": "スウェーデン、ノルウェー、デンマーク、フィンランド、ドイツの店舗の美容製品価格(EANによるマッチング)"
     },
     {
       "name": "Lazada",
@@ -22168,6 +22348,16 @@
       "descJa": "TikTok、Instagram Reels、YouTube Shorts、Meta広告データ、さらにAI動画分析"
     },
     {
+      "name": "ShortSync",
+      "url": "https://www.shortsync.app/docs/api",
+      "desc": "Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Social",
+      "descJa": "TikTok、YouTube、Instagram、Snapchatなどに動画、画像、投稿を公開・スケジュールする"
+    },
+    {
       "name": "Slack",
       "url": "https://api.slack.com/",
       "desc": "Team Instant Messaging",
@@ -22438,6 +22628,16 @@
       "descJa": "ApiMedic は主に患者向けに医療症状チェッカー API を提供しています"
     },
     {
+      "name": "AsianScore",
+      "url": "https://github.com/AIYIXIU/asianscore-xg-ledger-dataset",
+      "desc": "Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "試合前のフットボールとNBAの勝利確率はSHA-256ハッシュとBrierスコアで固定されています"
+    },
+    {
       "name": "AU Odds",
       "url": "https://lucasfox.dev/odds/docs/",
       "desc": "Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus",
@@ -22466,6 +22666,16 @@
       "cors": "Yes",
       "cat": "Sports & Fitness",
       "descJa": "BalldontlieはNBAの統計データへのアクセスを提供しています"
+    },
+    {
+      "name": "Basketlog",
+      "url": "https://basketlog-app.com/en/app/donnees",
+      "desc": "Pre-game NBA win probabilities and projected scores for every game, plus season CSV history",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "試合前のNBA勝利確率と各試合の予想スコア、さらにシーズンCSV履歴"
     },
     {
       "name": "Bet Better",
@@ -23148,6 +23358,16 @@
       "descJa": "クラウドソーシングによるスポーツデータとアートワーク"
     },
     {
+      "name": "Totality Exercise",
+      "url": "https://totality360.com.au/api.html",
+      "desc": "Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "セットアップステップ、コーチングの合図、筋肉、器具、アニメーション動画を含むジムでのエクササイズ"
+    },
+    {
       "name": "Touchline Wire",
       "url": "https://touchlinewire.com/docs",
       "desc": "Premier League predicted starting lineups, tactics, injuries, and standings",
@@ -23226,6 +23446,16 @@
       "cors": "Unknown",
       "cat": "Test Data",
       "descJa": "Meatier Lorem Ipsum ジェネレーター"
+    },
+    {
+      "name": "DevSeed",
+      "url": "https://www.devseedapi.com/",
+      "desc": "Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Test Data",
+      "descJa": "モックユーザー、eコマースおよびSaaSデータと関係、書き込みシミュレーション、エラーシミュレーション"
     },
     {
       "name": "Dicebear Avatars",
@@ -23736,6 +23966,16 @@
       "cors": "Unknown",
       "cat": "Text Analysis",
       "descJa": "17言語対応の翻訳ツール"
+    },
+    {
+      "name": "Sapling",
+      "url": "https://sapling.ai/docs/",
+      "desc": "Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Text Analysis",
+      "descJa": "文法やスペルチェック、AIによるテキスト検出、パラフレーズやその他のライティングAPIに対応しています。"
     },
     {
       "name": "Semantria",
@@ -24488,6 +24728,16 @@
       "descJa": "平易な商品説明から、ライブ荷物の配送料金とラベル"
     },
     {
+      "name": "SSCC Pro Vision",
+      "url": "https://pormenores.net/sscc/sscc-api-guide.html",
+      "desc": "GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "GS1 SSCC-18の検証、チェックデジット計算、およびマルチフォーマットEDIFACT/IDoc抽出"
+    },
+    {
       "name": "Stadiq",
       "url": "https://stadiq.app/developers",
       "desc": "Road works, transit disruptions and air quality for Antwerp and Flanders",
@@ -25198,6 +25448,16 @@
       "descJa": "シンプルで効率的なショートリンク作成"
     },
     {
+      "name": "siz.la",
+      "url": "https://siz.la/docs",
+      "desc": "URL shortener with QR codes, link-in-bio pages and click stats",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "URL Shorteners",
+      "descJa": "QRコード、リンクインプロフィールページ、クリック統計付きのURL短縮ツール"
+    },
+    {
       "name": "TinyURL",
       "url": "https://tinyurl.com/app/dev",
       "desc": "Shorten long URLs",
@@ -25246,6 +25506,16 @@
       "cors": "Yes",
       "cat": "Vehicle",
       "descJa": "車両のホイールフィット、ボルトパターン(PCD)、オフセット、センターボアの仕様"
+    },
+    {
+      "name": "Brazilian License Plate Reader",
+      "url": "https://placas.caldeiralab.dev.br/docs",
+      "desc": "Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Vehicle",
+      "descJa": "車の写真から、最も可能性が高い数値を持つブラジルのナンバープレート(古いものもメルコスルのものも)を読み取ってみてください"
     },
     {
       "name": "Brazilian Vehicles and Prices",
