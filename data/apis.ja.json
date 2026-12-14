@@ -278,6 +278,16 @@
       "descJa": "犬に関するランダムな豆知識"
     },
     {
+      "name": "Dog Image",
+      "url": "https://dogimage.dev/docs",
+      "desc": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Animals",
+      "descJa": "同じ9つのビューで約300種類の犬種のAI生成画像、キーなしで無料プレビューが視聴可能"
+    },
+    {
       "name": "Dogs",
       "url": "https://dog.ceo/dog-api/",
       "desc": "Based on the Stanford Dogs Dataset",
@@ -2808,6 +2818,16 @@
       "descJa": "API経由で国別、地域別、宗教的な祝日に関するデータ"
     },
     {
+      "name": "PublicHolidaysEU",
+      "url": "https://www.publicholidayseu.com/sources#api",
+      "desc": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "2025年から2028年の欧州27か国の祝日(一次政府資料より)"
+    },
+    {
       "name": "Russian Calendar",
       "url": "https://github.com/egno/work-calendar",
       "desc": "Check if a date is a Russian holiday or not",
@@ -2856,6 +2876,16 @@
       "cors": "Unknown",
       "cat": "Calendar",
       "descJa": "イングランドおよびウェールズ、スコットランドおよび北アイルランドの祝日"
+    },
+    {
+      "name": "US Holiday Reference",
+      "url": "https://api.usefulgoodsco.com/",
+      "desc": "US federal holidays, observances, and daylight saving dates as free JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "米国の連邦祝日、記念日、夏時間の日付を無料の JSON として提供"
     },
     {
       "name": "Box",
@@ -5358,6 +5388,16 @@
       "descJa": "多言語対応オンラインコンパイラ"
     },
     {
+      "name": "Common Crawl",
+      "url": "https://index.commoncrawl.org/",
+      "desc": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "月次クロールインデックスでURLでペタバイト単位のウェブクロールデータを検索する"
+    },
+    {
       "name": "Compute Comparison",
       "url": "https://computecomparison.com/api-docs",
       "desc": "GPU rental prices, providers, models and price history across cloud providers",
@@ -6148,6 +6188,16 @@
       "descJa": "クライアント側のJavaScriptを使ってJSONをJSONPに(オンザフライ)変換し、ドメイン間で簡単なデータリクエストを行う"
     },
     {
+      "name": "JSON Diff",
+      "url": "https://jsondiff.tools/json-diff/#json-diff-api",
+      "desc": "Compare two JSON documents semantically, ignoring key order and formatting",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "キー順序や書式を無視して、2つのJSON文書を意味的に比較する"
+    },
+    {
       "name": "JSONbin.io",
       "url": "https://jsonbin.io",
       "desc": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
@@ -6608,6 +6658,16 @@
       "descJa": "APIテスト用ツール"
     },
     {
+      "name": "Project Noosphere",
+      "url": "https://projectnoosphere.org/api-docs",
+      "desc": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "ソフトウェアの問題に対する修正案のCC0共通ページをオープンし、それぞれに効果があったかどうかの報告付き"
+    },
+    {
       "name": "Proxifly",
       "url": "https://proxifly.dev",
       "desc": "Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country",
@@ -7018,6 +7078,16 @@
       "descJa": "ピクセル単位で完璧なウェブサイトスクリーンショットを作成"
     },
     {
+      "name": "SearchApi",
+      "url": "https://www.searchapi.io/docs/google",
+      "desc": "Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "Google、Bing、YouTube、Amazon、Google マップの検索結果を構造化された JSON 形式で提供します"
+    },
+    {
       "name": "SegmentLite",
       "url": "https://segmentlite-api-dfru.fly.dev",
       "desc": "Lightweight event routing and webhook fan-out API alternative to Segment",
@@ -7196,6 +7266,16 @@
       "cors": "Unknown",
       "cat": "Development",
       "descJa": "無料プランで稼働時間チェックを作成・実行し、結果やインシデントを読み取り、ステータスページの管理が可能です。"
+    },
+    {
+      "name": "Some Systems Operational",
+      "url": "https://somesystemsoperational.com/api",
+      "desc": "Live status and open incidents for 250+ internet services, read from their official status pages",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "250+インターネットサービスのライブステータスおよび未解決のインシデントは公式ステータスページからご覧ください。"
     },
     {
       "name": "Sonar",
@@ -7666,6 +7746,16 @@
       "cors": "Unknown",
       "cat": "Dictionaries",
       "descJa": "辞書および類語辞典データ"
+    },
+    {
+      "name": "Open Dictionary",
+      "url": "https://opendictionary.dev/docs/",
+      "desc": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Dictionaries",
+      "descJa": "英語の定義、IPA、音声、語源、翻訳(Wiktionary)より"
     },
     {
       "name": "Oxford",
@@ -8556,6 +8646,16 @@
       "cors": "No",
       "cat": "Email",
       "descJa": "OTP抽出機能付きの自動メールテスト用の使い捨て受信箱"
+    },
+    {
+      "name": "BounceLayer",
+      "url": "https://bouncelayer.com/docs",
+      "desc": "Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Email",
+      "descJa": "メールは、無効、使い捨て、役割ベース、カッチオールなど、わかりやすい理由でメールを検証する"
     },
     {
       "name": "Cloudmersive Validate",
@@ -10468,6 +10568,16 @@
       "descJa": "16種類の住宅ローン計算機:支払い、借り換え、年利率(APR)、家賃対買い、ポイント、償却スケジュール"
     },
     {
+      "name": "Narwhal",
+      "url": "https://narwhalapi.com/docs",
+      "desc": "Sourced figures across economics, markets, companies and calendars, over REST and MCP",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Finance",
+      "descJa": "経済、市場、企業、カレンダーを横断した、REST および MCP を対象としたデータ"
+    },
+    {
       "name": "Nigeria PAYE",
       "url": "https://www.orionsoftlimited.com/developers",
       "desc": "Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025",
@@ -10546,6 +10656,16 @@
       "cors": "Yes",
       "cat": "Finance",
       "descJa": "AIエージェント支払いの承認レイヤー:エージェントごとの予算、ルール、使い捨て認証情報、サンドボックス"
+    },
+    {
+      "name": "PipAtlas",
+      "url": "https://pipatlas.com/api-docs",
+      "desc": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "ForexFactoryフィードからのFX経済カレンダーJSON:時間、通貨、インパクト、予測、過去"
     },
     {
       "name": "PIT Financial State",
@@ -11408,6 +11528,16 @@
       "descJa": "NYPL人間による歴史的メニューコレクション"
     },
     {
+      "name": "WhatMoved",
+      "url": "https://api.whatmoved.co.uk/docs",
+      "desc": "Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Food & Drink",
+      "descJa": "英国の食品事業と衛生評価の日々の変化:新規開店、買収、閉鎖"
+    },
+    {
       "name": "WhiskyHunter",
       "url": "https://whiskyhunter.net/api/",
       "desc": "Past online whisky auctions statistical data",
@@ -11978,6 +12108,16 @@
       "descJa": "Hytale のブログ記事と求人"
     },
     {
+      "name": "HytaleONE",
+      "url": "https://hytale.one/developers",
+      "desc": "Hytale server search, live player counts and uptime history",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "Hytale サーバー検索、ライブプレイヤー数、稼働履歴"
+    },
+    {
       "name": "IGDB.com",
       "url": "https://api-docs.igdb.com",
       "desc": "Video Game Database",
@@ -12098,6 +12238,16 @@
       "descJa": "ポケモンTCGカードとセットは14言語で、すべての印刷版とバリエーションが揃っています"
     },
     {
+      "name": "MC-Status",
+      "url": "https://www.mc-status.com/en/api-docs",
+      "desc": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "ライブのMinecraft Java & Bedrockサーバー状況、プレイヤー、MOTD、レイテンシ、30日間稼働時間"
+    },
+    {
       "name": "Minecraft Server Status",
       "url": "https://api.mcsrvstat.us",
       "desc": "API to get Information about a Minecraft Server",
@@ -12156,6 +12306,16 @@
       "cors": "Yes",
       "cat": "Games & Comics",
       "descJa": "ポケモン、ワンピース、ロルカナ、遊戯王!そして写真からマジックカードを認識しよう"
+    },
+    {
+      "name": "NewMinecraftServers",
+      "url": "https://newminecraftservers.net/minecraft-api",
+      "desc": "Minecraft server directory: search, address lookup, player-count history and service status",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "Minecraft サーバーディレクトリ:検索、アドレス検索、プレイヤー数履歴、サービスステータス"
     },
     {
       "name": "Online Sudoku - Sudokumax",
@@ -12676,6 +12836,16 @@
       "cors": "Unknown",
       "cat": "Games & Comics",
       "descJa": "遊☆戯☆王!TCG情報"
+    },
+    {
+      "name": "Zenless Zone Zero Codes",
+      "url": "https://zenlesscodes.com/about/#api",
+      "desc": "Active and expired Zenless Zone Zero redemption codes with rewards and dates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "報酬と日付付きの有効および有効期限のZenless Zone Zeroリデンプションコード"
     },
     {
       "name": "17NAS",
@@ -13906,6 +14076,16 @@
       "cors": "Unknown",
       "cat": "Geocoding",
       "descJa": "世界中で覚えやすくユニークな座標として三つの言葉"
+    },
+    {
+      "name": "WhatIsMyIPer",
+      "url": "https://whatismyiper.com/api",
+      "desc": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": "IPジオロケーション、ASN、Tor/VPN/iCloud Private Relayのチェック、各フィールドの送信元と日付"
     },
     {
       "name": "Which District India",
@@ -16368,6 +16548,16 @@
       "descJa": "Greenhouse、Lever、Ashby、Workdayなどの企業のキャリアページから、JSONまたはXML形式で求人を開いている"
     },
     {
+      "name": "SkillzDunya",
+      "url": "https://github.com/Skillzdunya/jobs-api",
+      "desc": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Jobs",
+      "descJa": "パキスタンにおける政府および民間の雇用(BPS等級、年齢制限、資格、最終期限)"
+    },
+    {
       "name": "Techmap",
       "url": "https://api.techmap.io/jobs-api",
       "desc": "Job postings from 185 sources in 250 countries and territories, with an archive since 2020",
@@ -17028,6 +17218,16 @@
       "descJa": "50+プロバイダーの700+モデルへのEUホストのOpenAI互換ゲートウェイ(無料モデル付き)"
     },
     {
+      "name": "ParalonCloud GPU Prices",
+      "url": "https://paraloncloud.com/resources/free-gpu-price-api",
+      "desc": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "マシンごとおよびGPUごとのライブGPUレンタル料金(オンデマンドまたはスポット、在庫有無、30秒ごと)"
+    },
+    {
       "name": "Perspective",
       "url": "https://perspectiveapi.com",
       "desc": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
@@ -17206,6 +17406,16 @@
       "cors": "Unknown",
       "cat": "Machine Learning",
       "descJa": "時系列データ向け予測API"
+    },
+    {
+      "name": "Voicedex",
+      "url": "https://voicedex.dev/docs",
+      "desc": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "120+プロバイダーによる音声・音声入力モデル:価格、言語、閉鎖日"
     },
     {
       "name": "Voxell Forge",
@@ -17788,6 +17998,16 @@
       "descJa": "タグ付き株式市場ニュース+センチメント&統計 JSON API"
     },
     {
+      "name": "Monitor the Situation",
+      "url": "https://monitor-the-situation.com/developers",
+      "desc": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "News",
+      "descJa": "ニュース、エージェンシー、X投稿からのライブ世界イベントの位置情報、重大度と情報源付き"
+    },
+    {
       "name": "New York Times",
       "url": "https://developer.nytimes.com/",
       "desc": "The New York Times Developer Network",
@@ -18026,6 +18246,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "46か国向けのセルラーIoTバンド、2G/3Gサンセット、デバイス互換性"
+    },
+    {
+      "name": "BatchData",
+      "url": "https://developer.batchdata.com",
+      "desc": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Open Data",
+      "descJa": "1億6,900万+件の米国区画の不動産、所有者およびスキップトレースデータ;無料のサンドボックスAPIキー"
     },
     {
       "name": "Big Data Explained",
@@ -18666,6 +18896,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "米国の公立学校、病院、連邦機関の予算はJSON/CSVとして、出所を明記しています"
+    },
+    {
+      "name": "RateDeed City Home Facts",
+      "url": "https://www.ratedeed.com/developers/city-data",
+      "desc": "Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "住宅年齢、暖房、気候、職業賃金、724の米国都市の許認可および許可事務所"
     },
     {
       "name": "RebateHub",
@@ -19378,6 +19618,16 @@
       "descJa": "インスピレーションの名言"
     },
     {
+      "name": "Sagius Philosophy Quotes",
+      "url": "https://sagius.app/developers",
+      "desc": "Philosophy quotes in 5 languages with quote of the day, misattributions filtered",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Personality",
+      "descJa": "5か国語による哲学の引用と、その日の引用、誤出典フィルタリング"
+    },
+    {
       "name": "Stoicism Quote",
       "url": "https://github.com/tlcheah2/stoic-quote-lambda-public-api",
       "desc": "Quotes about Stoicism",
@@ -19526,6 +19776,16 @@
       "cors": "No",
       "cat": "Phone",
       "descJa": "AIエージェントが米国企業に電話をかけ、結果、書き起こし、録音を返します"
+    },
+    {
+      "name": "prefixkit Phone Lookup",
+      "url": "https://prefixkit.com/api-docs/",
+      "desc": "Country, number type, operator and region for any phone number from world numbering plans",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Phone",
+      "descJa": "ワールド番号プランの任意の電話番号の国、番号タイプ、オペレーター、地域"
     },
     {
       "name": "ProWebLook",
@@ -19868,6 +20128,16 @@
       "descJa": "グレースケールや若いキーアヌのオプションを使ったリサイズ可能なキアヌ・リーブスのプレースホルダー画像"
     },
     {
+      "name": "Profile Photo Specs",
+      "url": "https://narkis.ai/developers",
+      "desc": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Photography",
+      "descJa": "28プラットフォームおよびパスポートのプロフィール写真サイズ、ファイル制限、フォーマット(出典付き)"
+    },
+    {
       "name": "Readme typing SVG",
       "url": "https://github.com/DenverCoder1/readme-typing-svg",
       "desc": "Customizable typing and deleting text SVG",
@@ -19966,6 +20236,16 @@
       "cors": "Unknown",
       "cat": "Photography",
       "descJa": "写真"
+    },
+    {
+      "name": "Upscale Media",
+      "url": "https://www.upscale-media.ai/api-docs",
+      "desc": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Photography",
+      "descJa": "写真や画像を最大4倍までアップスケールし、ピクセルを伸ばすのではなくディテールを再構築します。"
     },
     {
       "name": "Wallhaven",
@@ -20936,6 +21216,16 @@
       "cors": "No",
       "cat": "Security",
       "descJa": "さまざまな種類のクエリをエスケープするためのAPI"
+    },
+    {
+      "name": "Fencer Intel",
+      "url": "https://intel.fencer.dev/docs",
+      "desc": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Security",
+      "descJa": "RSS、JSON、ロックファイルまたはSBOMチェック付きの無料マージ済みCVE、GHSA、OSVフィード"
     },
     {
       "name": "FilterLists",
@@ -23628,6 +23918,16 @@
       "descJa": "JSON、CSV、TXT、SQL、XML に偽データを生成する"
     },
     {
+      "name": "Narkis Avatars",
+      "url": "https://narkis.ai/developers/avatars",
+      "desc": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Test Data",
+      "descJa": "シード可能なプレースホルダーアバター:存在しない人々のリアルなAI顔、サイズは問いません"
+    },
+    {
       "name": "NovaFortix Dev",
       "url": "https://public-dev-apis.surge.sh",
       "desc": "Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes",
@@ -25668,6 +25968,16 @@
       "descJa": "86,000+のグローバル車両仕様とEV指標"
     },
     {
+      "name": "RevvedUpCars",
+      "url": "https://revvedupcars.com/developers",
+      "desc": "Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Vehicle",
+      "descJa": "440+台の新車を所有するための月々費用:ローン、保険、メンテナンス、燃料、ランク付け"
+    },
+    {
       "name": "SalvageAlert",
       "url": "https://salvagealert.com/developers/docs",
       "desc": "IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates",
@@ -26626,6 +26936,16 @@
       "cors": "Yes",
       "cat": "Weather",
       "descJa": "エネルギーと農業のグローバルな太陽光および気象データ"
+    },
+    {
+      "name": "Nimbo Weather",
+      "url": "https://nimboweather.com/api",
+      "desc": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Weather",
+      "descJa": "ヨーロッパへの1分ごとの雨予報、次の3時間、地点2kmで"
     },
     {
       "name": "NOAA CO-OPS",
