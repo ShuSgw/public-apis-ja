@@ -368,6 +368,16 @@
       "descJa": "動物の移動および移動データ"
     },
     {
+      "name": "Pet Import Guide",
+      "url": "https://petimportguide.com/api/",
+      "desc": "Pet import rules for 350 routes, checked against official sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Animals",
+      "descJa": "350路線のペット輸入規則(公式資料と照合済み)"
+    },
+    {
       "name": "PlaceBear",
       "url": "https://placebear.com/",
       "desc": "Placeholder bear pictures",
@@ -1078,6 +1088,16 @@
       "descJa": "アイコン(ページ内の「検索アイコン」ハイパーリンクを検索)"
     },
     {
+      "name": "Internet Aesthetics",
+      "url": "https://internetaesthetics.com/agents/#files",
+      "desc": "168 named visual styles with palettes, fonts, rules and credited references to real websites",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Art & Design",
+      "descJa": "パレット、フォント、ルール、そして実際のウェブサイトへのクレジットされた参照を含む168種類の名前付きビジュアルスタイル"
+    },
+    {
       "name": "JamFrame",
       "url": "https://jamframe.com/docs/api/",
       "desc": "Fill your design templates with data to render images, carousels, PDFs and MP4 videos",
@@ -1588,6 +1608,16 @@
       "descJa": "クルアーン、ハディース、タフシル、18K+リジャル語り手を横断した意味検索"
     },
     {
+      "name": "Atharvaveda",
+      "url": "https://vedicscriptures.github.io/docs/atharvaveda/",
+      "desc": "Shaunaka Samhita in Sanskrit by kanda, sukta and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "サンスクリット語のシャウナカ・サムヒタ(カンダ、スクタ、マントラによる)"
+    },
+    {
       "name": "Bayan",
       "url": "https://bayan.alwa7i.com/api",
       "desc": "Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators",
@@ -1848,6 +1878,16 @@
       "descJa": "多言語のクルアーンの節文翻訳、解説、音声"
     },
     {
+      "name": "Ramayana",
+      "url": "https://bitwisebro.github.io/ramayana-api/",
+      "desc": "Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "ヴァルミーキのラーマーヤナの詩句(サンスクリット語テキスト、転写および翻訳)"
+    },
+    {
       "name": "Readark",
       "url": "https://readark.app/developers/",
       "desc": "Dark romance books with spice and darkness ratings, subgenres, tropes and authors",
@@ -1858,6 +1898,16 @@
       "descJa": "スパイスとダークネスの評価、サブジャンル、定番設定、作者が揃ったダークロマンス小説"
     },
     {
+      "name": "Rigveda",
+      "url": "https://vedicscriptures.github.io/docs/rigveda/",
+      "desc": "Accented Sanskrit hymns by mandala, sukta and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "マンダラ、スクタ、マントラによるアクセント付きサンスクリット賛美歌"
+    },
+    {
       "name": "Runyankole Bible",
       "url": "https://runyankole-bible-api.vercel.app",
       "desc": "Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses",
@@ -1866,6 +1916,16 @@
       "cors": "Yes",
       "cat": "Books",
       "descJa": "Runyankore-Rukiga 聖書用無料 REST API — 66 冊、31106 節"
+    },
+    {
+      "name": "Samaveda",
+      "url": "https://vedicscriptures.github.io/docs/samaveda/",
+      "desc": "Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "サンスクリット語のカウトゥマ・サムヒタ(サーマ訛りと連続したマントラ番号付き)"
     },
     {
       "name": "Sovereign Logos",
@@ -1898,6 +1958,16 @@
       "descJa": "1330年のティルクラル詩とタミル語および英語による解説"
     },
     {
+      "name": "Upanishads",
+      "url": "https://vedicscriptures.github.io/docs/upanishads/",
+      "desc": "Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "サンスクリット語のイシャ、ケナ、カタ・ウパニシャッド(番号付きのマントラや祈願)"
+    },
+    {
       "name": "Urantia Papers",
       "url": "https://urantia.dev",
       "desc": "Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations",
@@ -1926,6 +1996,16 @@
       "cors": "Unknown",
       "cat": "Books",
       "descJa": "WolneLektury.pl ウェブサイトで利用可能な電子書籍に関する情報を取得するためのAPI"
+    },
+    {
+      "name": "Yajurveda",
+      "url": "https://vedicscriptures.github.io/docs/yajurveda/",
+      "desc": "Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "アディヤヤーとマントラによるサンスクリット語のマディヤンディナ・ヴァジャサネイ・サムヒタ"
     },
     {
       "name": "Apache Superset",
@@ -2196,6 +2276,16 @@
       "cors": "Yes",
       "cat": "Business",
       "descJa": "INNまたはOGRN別国家登録簿からのロシア企業データ:プロフィール、財務、タイムライン"
+    },
+    {
+      "name": "Lansary",
+      "url": "https://lansary.com/agents/",
+      "desc": "Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Business",
+      "descJa": "29セクターの328,886社の企業インテリジェンス:ドシエ、イベント、契約、スクリーニング"
     },
     {
       "name": "Leadgen Romania",
@@ -2986,6 +3076,16 @@
       "cors": "Unknown",
       "cat": "Cloud Storage & File Sharing",
       "descJa": "スクリーンキャプチャを即刻保存・共有"
+    },
+    {
+      "name": "imagg.cc",
+      "url": "https://imagg.cc/api/",
+      "desc": "Image hosting with direct image links and a free API key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Cloud Storage & File Sharing",
+      "descJa": "直接画像リンクと無料APIキー付きの画像ホスティング"
     },
     {
       "name": "Imgbb",
@@ -7158,6 +7258,16 @@
       "descJa": "リアルタイムかつ正確なGoogle検索結果API"
     },
     {
+      "name": "SerpWiz",
+      "url": "https://serpwiz.com/docs",
+      "desc": "Google Search and Google Maps results as JSON, up to 200 places per Maps query",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "Google検索およびGoogleマップの結果をJSON形式で検索し、1マップクエリにつき最大200場所まで"
+    },
+    {
       "name": "Shareglint",
       "url": "https://shareglint.com/en/docs",
       "desc": "Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier",
@@ -8558,6 +8668,16 @@
       "descJa": "OCRで文書を解析し、引用を用いて情報源と主張を検証する"
     },
     {
+      "name": "Yople",
+      "url": "https://yople.org/agents",
+      "desc": "Retrieve workflow steps, responsible roles and approval gates as JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Documents & Productivity",
+      "descJa": "ワークフローステップ、責任者ロール、承認ゲートを JSON 形式で取得する"
+    },
+    {
       "name": "Zube",
       "url": "https://zube.io/docs/api",
       "desc": "Full stack project management",
@@ -9888,6 +10008,16 @@
       "descJa": "1つのエンドポイントと1つのスキーマを通じて、47のソースからの暗号資産、FX、マクロ、COT、SECの提出書類およびオルタナティブデータ"
     },
     {
+      "name": "AwardClaw",
+      "url": "https://www.awardclaw.com/mcp",
+      "desc": "US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "米国クレジットカードウェルカムオファー履歴、ライブトランスファーボーナス、2016年以降のボーナス、トランスファーパートナー"
+    },
+    {
       "name": "Banco do Brasil",
       "url": "https://developers.bb.com.br/home",
       "desc": "All Banco do Brasil financial transaction APIs",
@@ -9936,6 +10066,16 @@
       "cors": "Unknown",
       "cat": "Finance",
       "descJa": "決済プラットフォーム"
+    },
+    {
+      "name": "BinAPI24",
+      "url": "https://binapi24.com/",
+      "desc": "BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "BIN検索:銀行、国、ブランド、カードの種類、プリペイドフラグを最初の6桁から8桁まで発行します。"
     },
     {
       "name": "Binlist",
@@ -11588,6 +11728,16 @@
       "descJa": "動物、化石、アート、音楽、家具、村人のためのAPI"
     },
     {
+      "name": "API Skins",
+      "url": "https://apiskins.com/api-docs",
+      "desc": "CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Games & Comics",
+      "descJa": "マーケットプレイス、購入注文、販売、アイテムデータ、在庫、3Dスキンビューアを通じたCS2スキン価格"
+    },
+    {
       "name": "Astroworld",
       "url": "https://api.astroworldmc.com",
       "desc": "Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades",
@@ -11656,6 +11806,16 @@
       "cors": "Yes",
       "cat": "Games & Comics",
       "descJa": "Bugsnaxに関する情報を入手する"
+    },
+    {
+      "name": "CagePixel",
+      "url": "https://cagepixel.com/api/",
+      "desc": "Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "日課用および練習用パズルライブラリ:キラー数独、ジグソー数独、ノノグラム、解答付き"
     },
     {
       "name": "Call of Duty Mobile",
@@ -13646,6 +13806,16 @@
       "cors": "No",
       "cat": "Geocoding",
       "descJa": "世界を地図化するためのツールやリソースにアクセスするために"
+    },
+    {
+      "name": "Mapricot",
+      "url": "https://mapricot.com/docs/",
+      "desc": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": "ジオコーディング、場所、ルーティング、IPジオロケーション、30日ごとに25万件の無料リクエストが提供されています"
     },
     {
       "name": "Mexico",
@@ -17078,6 +17248,16 @@
       "descJa": "35ms未満のAIゲートウェイで、プロンプトインジェクション防御、チケットのトリアージおよびコンテンツモデレーションのサポート"
     },
     {
+      "name": "LLM Latency Tracker",
+      "url": "https://llmlatency.dev/data",
+      "desc": "Measured latency, time to first token and uptime of 40+ AI inference APIs, by region",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "地域別に測定された40+ AI推論APIの遅延、初回トークンまでの時間、稼働時間"
+    },
+    {
       "name": "LLMTR",
       "url": "https://llmtr.com/docs/en/quickstart/",
       "desc": "OpenAI-compatible gateway to many LLM providers, including some free models",
@@ -17426,6 +17606,16 @@
       "cors": "No",
       "cat": "Machine Learning",
       "descJa": "OpenAI互換テキスト埋め込みAPI、クレジットカード不要の永久無料モデル"
+    },
+    {
+      "name": "WantPrompt",
+      "url": "https://wantprompt.com",
+      "desc": "110 free AI prompts, 13 AI tools, 16 dev utilities via agent API and MCP",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "110個の無料AIプロンプト、13個のAIツール、エージェントAPIとMCPを使った16の開発ユーティリティ"
     },
     {
       "name": "WolframAlpha",
@@ -18238,6 +18428,16 @@
       "descJa": "2008年以降の官報(BODACC)によるフランス企業の歴史、倒産件数を含む"
     },
     {
+      "name": "AustinsDomain",
+      "url": "https://austinsdomain.com/api/v1/",
+      "desc": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "AIエージェント向けの読み取り専用JSONフィード:ライブテレビ番組表、AIサービスステータス、サイト変更"
+    },
+    {
       "name": "Band Atlas",
       "url": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
       "desc": "Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries",
@@ -18888,6 +19088,16 @@
       "descJa": "全50州の米国区画、所有者および許可記録(OpenAPI 3.1仕様付き)"
     },
     {
+      "name": "Prosto Tools",
+      "url": "https://tools.prostoi.net/en/api",
+      "desc": "Live internet and service outage status in Russia",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "ロシアにおけるインターネットおよびサービスの中断状況"
+    },
+    {
       "name": "PublicDataHub",
       "url": "https://publicdatahub.org/api",
       "desc": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
@@ -18936,6 +19146,16 @@
       "cors": "No",
       "cat": "Open Data",
       "descJa": "英国企業データ:プロフィール、取締役、PSC、iXBRL解析済み財務資料、ECCTAステータス"
+    },
+    {
+      "name": "repairinfo",
+      "url": "https://www.repairinfo.app/en/data-and-api/",
+      "desc": "Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "EU EPRELの電話、ノートパソコン、家電の修理可能クラス、更新年数、予備部品"
     },
     {
       "name": "Scoop.it",
@@ -20418,6 +20638,16 @@
       "descJa": "世界のオープンアクセス研究論文にアクセスする"
     },
     {
+      "name": "CosmoDex",
+      "url": "https://cosmodex.nuttakul-sv.workers.dev/",
+      "desc": "Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Science & Math",
+      "descJa": "銀河、恒星系、惑星や衛星の大きさ、距離、大気、発生源"
+    },
+    {
       "name": "CycleCalcs",
       "url": "https://www.cyclecalcs.com/api.html",
       "desc": "Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons",
@@ -21576,6 +21806,16 @@
       "cors": "Yes",
       "cat": "Security",
       "descJa": "動画、音声、画像、テキストのAIメディアフォレンジクスおよび合成コンテンツ検証"
+    },
+    {
+      "name": "SecureXcel",
+      "url": "https://securexcel.com/api",
+      "desc": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Security",
+      "descJa": "ドメインに対するDMARC、SPF、MX、MTA-STS、TLS-RPT、BIMI、security.txtおよびTLS証明書チェック"
     },
     {
       "name": "SecurityTrails",
@@ -22838,6 +23078,16 @@
       "descJa": "公開Twitter/Xデータ:プロフィール、ツイート、返信、検索、フォロワー、リスト、コミュニティ、トレンド"
     },
     {
+      "name": "UseNadia",
+      "url": "https://usenadia.com/docs/public-api/introduction",
+      "desc": "Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Social",
+      "descJa": "Instagram、Facebook、TikTok、YouTube、Pinterest、LinkedIn、Xなどに投稿をスケジュールして公開する"
+    },
+    {
       "name": "vk",
       "url": "https://vk.com/dev/sites",
       "desc": "Read and write vk data",
@@ -23166,6 +23416,16 @@
       "cors": "Yes",
       "cat": "Sports & Fitness",
       "descJa": "11のヨーロッパサッカー大会における順位表、試合日程、ライブスコア、ラインナップ、選手統計"
+    },
+    {
+      "name": "Football Odds",
+      "url": "https://footballoddsapi.com/#docs",
+      "desc": "Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "リアルタイムの1X2、アジアハンディキャップ、そして10のブックメーカーフィードからの合計オッズ、バリューベットやアービトラー付き"
     },
     {
       "name": "Football Standings",
@@ -25068,6 +25328,16 @@
       "descJa": "ドイツのリアルタイムガソリン/ディーゼル価格"
     },
     {
+      "name": "The Dwell",
+      "url": "https://the-dwell.com/api",
+      "desc": "US port congestion: vessels waiting, container and rail dwell, port volumes and imports",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "米国の港湾混雑:待機中の船舶、コンテナおよび鉄道での滞在、港湾の数量と輸入"
+    },
+    {
       "name": "TieredTravel",
       "url": "https://tieredtravel.com/api-docs",
       "desc": "Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes",
@@ -25906,6 +26176,16 @@
       "cors": "No",
       "cat": "Vehicle",
       "descJa": "テレマティクスデータ、車両機能へのリモートアクセス、車両コンフィギュレーター、サービスディーラーの検索"
+    },
+    {
+      "name": "Motor Yearbook",
+      "url": "https://motoryearbook.com/developers",
+      "desc": "Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Vehicle",
+      "descJa": "無料の米国車両データ:リコール、オーナーからの苦情、衝突評価、燃費、EV充電コスト"
     },
     {
       "name": "NHTSA",
