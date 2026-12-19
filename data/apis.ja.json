@@ -1438,6 +1438,16 @@
       "descJa": "Ethereum、Solana、Polkadot、Hyperliquidを含む150+ブロックチェーンネットワーク向けのRPCエンドポイント"
     },
     {
+      "name": "ErgoScan",
+      "url": "https://api.ergoscan.me/docs",
+      "desc": "Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Blockchain",
+      "descJa": "Ergo ブロックチェーンエクスプローラー API:ブロック、トランザクション、アドレス、トークン、メンプール"
+    },
+    {
       "name": "Etherscan",
       "url": "https://etherscan.io/apis",
       "desc": "Ethereum explorer API",
@@ -1726,6 +1736,16 @@
       "cors": "Yes",
       "cat": "Books",
       "descJa": "古典ペルシア詩作品(関連する写本、朗誦、音楽トラックへのアクセスを含む)"
+    },
+    {
+      "name": "Global Quran",
+      "url": "https://docs.globalquran.com",
+      "desc": "Quran text with translations in many languages, tafsir and audio recitations",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "多言語訳付きのクルアーンテキスト、タフスィルおよび音声朗読"
     },
     {
       "name": "Google Books",
@@ -2018,6 +2038,16 @@
       "descJa": "Superset上でBIダッシュボードとデータソースを管理するためのAPI"
     },
     {
+      "name": "Baltic Firms",
+      "url": "https://www.balticfirms.eu/en/developers",
+      "desc": "Company registry data, finances and taxes for Lithuania, Latvia and Estonia",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Business",
+      "descJa": "リトアニア、ラトビア、エストニアの会社登記資料、財務および税金"
+    },
+    {
       "name": "Belfirm",
       "url": "https://belfirm.be/en/docs/",
       "desc": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
@@ -2116,6 +2146,16 @@
       "cors": "No",
       "cat": "Business",
       "descJa": "EU電子請求書(XRechnung、ZUGFeRD、Peppol、KSeF)を検証、解析、変換、作成、無料サンドボックス"
+    },
+    {
+      "name": "EInvoiceLint",
+      "url": "https://einvoicelint.com/#api",
+      "desc": "Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Business",
+      "descJa": "EU電子請求書(XRechnung、ZUGFeRD、Factur-X)incl. PDF/A-3の検証、誤りの説明、登録不可"
     },
     {
       "name": "EuroValidate",
@@ -2618,6 +2658,16 @@
       "descJa": "DACH ユーザー生成コンテンツクリエイターのディレクトリ(トピック、都市、料金、連絡先リクエスト付き)"
     },
     {
+      "name": "Ukraine Builders",
+      "url": "https://ukrainebuilders.com/developers",
+      "desc": "Open tenders and signed contracts for Ukraine reconstruction as free JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Business",
+      "descJa": "ウクライナ復興のための公開入札および契約書を無料JSONとして提供"
+    },
+    {
       "name": "Verif Entreprise FR",
       "url": "https://api-production-24833.up.railway.app",
       "desc": "French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview",
@@ -2738,6 +2788,16 @@
       "descJa": "名前を検索してネームデーの日付を返します"
     },
     {
+      "name": "DateClear",
+      "url": "https://dateclear.nuttakul-sv.workers.dev/",
+      "desc": "Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "曖昧な数値の日付を検出し、すべての読書を一覧表示し、どの地域でも明確に書き換えましょう"
+    },
+    {
       "name": "EventCompletion",
       "url": "https://eventcompletion.com/agents",
       "desc": "Source-verified dates for sports events, festivals and French school holidays",
@@ -2856,6 +2916,16 @@
       "cors": "Yes",
       "cat": "Calendar",
       "descJa": "母の日の日付、国の規則、情報源、そして静的なJSONおよびCSVとしての信頼度"
+    },
+    {
+      "name": "MuslimSalat",
+      "url": "https://muslimsalat.com/api/",
+      "desc": "Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "都市ごとのイスラム礼拝時間は、地域のモスク時刻表、ラマダンの時間、iCalの食事、キブラ(祈祷)に基づいています"
     },
     {
       "name": "Nager.Date",
@@ -4278,6 +4348,16 @@
       "descJa": "暗号資産市場データ:価格、トレンド、資金調達レート、センチメント、ストーリー、市場状況"
     },
     {
+      "name": "Slay Money",
+      "url": "https://www.slay.money/api",
+      "desc": "Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "PolymarketおよびHyperliquid HIP-4予測市場:検索、両ブックの見積もり、取引"
+    },
+    {
       "name": "SoChain",
       "url": "https://sochain.com/docs",
       "desc": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
@@ -4856,6 +4936,16 @@
       "cors": "Yes",
       "cat": "Data Validation",
       "descJa": "英国およびEUのVAT番号チェック:EU VIESのライブ検索と英国のフォーマットおよびチェックデジットの検証"
+    },
+    {
+      "name": "EU B2B Compliance",
+      "url": "https://compliance.bltech.tech/",
+      "desc": "Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Data Validation",
+      "descJa": "Factur-X PDF/A-3、ライブ OpenPeppol、31 EU VAT & VIES、FR INSEE、SEPA PAIN.001 XML & EPC QR"
     },
     {
       "name": "EU VAT Format Check",
@@ -5566,6 +5656,16 @@
       "cors": "No",
       "cat": "Development",
       "descJa": "AIエージェントと開発者向けのEUネイティブウェブスクレイピング:どんなページでもマークダウンやスクリーンショットなどに変換"
+    },
+    {
+      "name": "Cueston",
+      "url": "https://cueston.com/docs/api",
+      "desc": "Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "アプリ内製品ツアー、ツールチップ、チェックリスト、アンケートの作成・公開、分析の閲覧;無料プラン"
     },
     {
       "name": "CurlShot",
@@ -7848,6 +7948,16 @@
       "descJa": "単語の定義、発音、同義語、反義語など"
     },
     {
+      "name": "Marathi Shabdakosh",
+      "url": "https://bitwisebro.github.io/Marathi-Shabdakosh/",
+      "desc": "Bidirectional English-Marathi dictionary with word translations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Dictionaries",
+      "descJa": "単語訳付き英・マラーティー語両方向辞典"
+    },
+    {
       "name": "Merriam-Webster",
       "url": "https://dictionaryapi.com/",
       "desc": "Dictionary and Thesaurus Data",
@@ -8228,6 +8338,16 @@
       "descJa": "ビジネスワークフローを自動化する"
     },
     {
+      "name": "FormatJet",
+      "url": "https://formatjet.com/docs",
+      "desc": "Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Documents & Productivity",
+      "descJa": "画像、PDF、Officeファイル、音声・ビデオ、ドキュメントを無料プランでMarkdownに変換できます"
+    },
+    {
       "name": "Formfeed",
       "url": "https://docs.formfeed.dev/api/overview",
       "desc": "Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier",
@@ -8286,6 +8406,16 @@
       "cors": "Yes",
       "cat": "Documents & Productivity",
       "descJa": "201+ファイル形式、OCR、PDF/A、正確なKB圧縮を変換"
+    },
+    {
+      "name": "LightningPDF",
+      "url": "https://lightningpdf.dev/docs",
+      "desc": "HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Documents & Productivity",
+      "descJa": "HTML、MarkdownおよびテンプレートからPDFへ;ZUGFeRDおよびXRechnungの電子請求書をJSONから提供。無料プラン"
     },
     {
       "name": "makesPDF",
@@ -8538,6 +8668,16 @@
       "descJa": "HTML/URLからPDFへの変換、アラビア語および右から左への表示に対応したスクリーンショット;無料プラン"
     },
     {
+      "name": "SameDayDesk",
+      "url": "https://agents.samedaydesk.com/md/",
+      "desc": "Read one public page as Markdown. Five free reads per IP per day",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Documents & Productivity",
+      "descJa": "1 ページの公開ページを Markdown として読み取る。1 日に IP につき 5 回の無料読み取り"
+    },
+    {
       "name": "Shortcut",
       "url": "https://developer.shortcut.com",
       "desc": "Manage stories, epics, iterations and objectives in a Shortcut workspace",
@@ -8546,6 +8686,16 @@
       "cors": "No",
       "cat": "Documents & Productivity",
       "descJa": "ショートカットワークスペースでストーリー、エピック、反復、目標を管理する"
+    },
+    {
+      "name": "SlashForms",
+      "url": "https://slashforms.ai/docs/quickstart",
+      "desc": "Create forms and landing pages, publish them, and read responses and analytics",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Documents & Productivity",
+      "descJa": "フォームやランディングページを作成し、公開し、回答や分析を読む"
     },
     {
       "name": "SlipKiln",
@@ -10288,6 +10438,16 @@
       "descJa": "EU小売適格性(PRIIPs)のティッカーおよび米国ETFのUCITS代替品"
     },
     {
+      "name": "FairBill",
+      "url": "https://fairbill.nuttakul-sv.workers.dev/",
+      "desc": "Split bills equally, by shares or by item, with tax, tip and currency-aware rounding",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "税金、チップ、通貨に対応した四捨五入で、株式または品目ごとに均等に分割する"
+    },
+    {
       "name": "FarmDash",
       "url": "https://www.farmdash.one/agents",
       "desc": "DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier",
@@ -10828,6 +10988,16 @@
       "descJa": "ユーザーの銀行口座に接続し、取引データにアクセスする"
     },
     {
+      "name": "Polycool Polymarket",
+      "url": "https://polycoolapp.com/polymarket-api",
+      "desc": "Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "ポリマーケットのトップトレーダー、トレーダープロフィール、スマートマネー、ホエールトレード、リーダーボード、マーケットオッズ"
+    },
+    {
       "name": "Polygon",
       "url": "https://polygon.io/",
       "desc": "Historical stock market data",
@@ -11056,6 +11226,16 @@
       "cors": "Unknown",
       "cat": "Finance",
       "descJa": "株式、FX、暗号通貨などのリアルタイムおよび過去の市場データ"
+    },
+    {
+      "name": "tickstream",
+      "url": "https://tick-stream.xyz/docs",
+      "desc": "CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "CME先物のティック、注文簿、ギリシャとディーラーガンマ(GEX)とのOPRAオプションチェーン"
     },
     {
       "name": "TILLA",
@@ -11556,6 +11736,16 @@
       "cors": "No",
       "cat": "Food & Drink",
       "descJa": "ビール醸造用ツール"
+    },
+    {
+      "name": "ShelfDays",
+      "url": "https://shelfdays.nuttakul-sv.workers.dev/",
+      "desc": "Food storage times for pantry, fridge and freezer, with use-by date calculator",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Food & Drink",
+      "descJa": "パントリー、冷蔵庫、冷凍庫の食品保存時間(使用期限計算機付き)"
     },
     {
       "name": "Spoonacular",
@@ -15538,6 +15728,16 @@
       "descJa": "米国州議会の法案と議員"
     },
     {
+      "name": "PlainLimits",
+      "url": "https://plainlimits.com/developers/",
+      "desc": "US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": "米国FHAおよび適合ローン限度額、HUDの所得上限、郡別およびZIP別フェアマーケット賃料"
+    },
+    {
       "name": "Political Polls",
       "url": "https://pushbuild.com/apis/political-polls.html",
       "desc": "Election vote-intention polls and averages by country, each poll with its release link",
@@ -16466,6 +16666,16 @@
       "cors": "Unknown",
       "cat": "Jobs",
       "descJa": "求人検索エンジン"
+    },
+    {
+      "name": "Careerscape",
+      "url": "https://data.cs-recruiters.com/api/",
+      "desc": "Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Jobs",
+      "descJa": "アメリカの人材派遣会社から、JSON、XML、CSV、RSS の求人を募集し、給料とカスタムフィードビルダー付きで求人を探す"
     },
     {
       "name": "CuratorSearch",
@@ -18418,6 +18628,16 @@
       "descJa": "インターネットアーカイブ"
     },
     {
+      "name": "askdatacenter",
+      "url": "https://askdatacenter.com/hub/openapi.json",
+      "desc": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "ソースとライセンス付きの公開データセット:検索、CSVおよびParquetスライス、エージェント用MCP"
+    },
+    {
       "name": "Auregistre",
       "url": "https://auregistre.fr/api",
       "desc": "French company history from the official gazette (BODACC) since 2008, with insolvency counts",
@@ -18868,6 +19088,16 @@
       "descJa": "ポーランドの学校、幼稚園、保育園、大学は公的登録簿から、試験結果とともに提供される"
     },
     {
+      "name": "Meridian by Mountain Wave",
+      "url": "https://meridian.mountainwave.ai/docs",
+      "desc": "574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "5億7,480万件+の米国および世界公開記録(FDA、USPTO、SEC、ERISA、PERMIT、EPAなど)に通じています。"
+    },
+    {
       "name": "Microburbs",
       "url": "https://www.microburbs.com.au/developers/api-docs",
       "desc": "Australian property and suburb data: valuations, sales, rents, schools, demographics, risk, zoning",
@@ -18946,6 +19176,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "ノーベル賞やイベントに関するオープンデータ"
+    },
+    {
+      "name": "NomadSwipe City Places",
+      "url": "https://nomadswipe.com/data/city-places.html",
+      "desc": "Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "旅行都市向けの月間定員数(写真付き)と開店時間のカバー、CC BY 4.0"
     },
     {
       "name": "Onyx Bazaar",
@@ -19236,6 +19476,16 @@
       "cors": "No",
       "cat": "Open Data",
       "descJa": "どの法律が各顧客サービスアクションを個人に付与するか、法域ごとに;署名済み、CC BY 4.0"
+    },
+    {
+      "name": "Technize",
+      "url": "https://www.technize.com/api/v1/openapi.json",
+      "desc": "Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "Linuxハードウェアレポート、CC BY 4.0によるモデルごとのノートパソコンのRAM、SSD、バッテリーのアップグレード情報"
     },
     {
       "name": "Teleport",
@@ -20386,6 +20636,16 @@
       "cors": "Unknown",
       "cat": "Photography",
       "descJa": "画像背景の除去"
+    },
+    {
+      "name": "RemoveZero",
+      "url": "https://removezero.com/api-docs",
+      "desc": "Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Photography",
+      "descJa": "サーバーサイドのAI背景除去API(eコマースプリセット、デフリンジ、ステッカーのアウトライン付き)"
     },
     {
       "name": "ReSmush.it",
@@ -22328,6 +22588,16 @@
       "descJa": "Shopee のさまざまなサービスを統合するための Shopee 公式 API"
     },
     {
+      "name": "SI5 Global",
+      "url": "https://global.si5.com.br/documentacao",
+      "desc": "Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Shopping",
+      "descJa": "商品名、ブランド、写真、カテゴリー、およびGTIN/EANバーコードによるブラジルNCM/CEST税コード"
+    },
+    {
       "name": "SoldSignal",
       "url": "https://www.aiplannermail.com/free-resale-price-api/",
       "desc": "Weekly resale prices for sneakers, consoles and watches with sample size and fees",
@@ -22386,6 +22656,16 @@
       "cors": "Yes",
       "cat": "Shopping",
       "descJa": "eBayおよび小売店からの新品、中古・再生ドライブおよびサーバーRAMあたりのTBあたりのコスト"
+    },
+    {
+      "name": "UnitPrice",
+      "url": "https://unitprice.nuttakul-sv.workers.dev/",
+      "desc": "Compare pack prices per kilogram, litre or item, including multipacks and deals",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Shopping",
+      "descJa": "複数パックやディールを含め、キログラム、リットル、アイテムあたりのパック価格を比較しましょう"
     },
     {
       "name": "VantaSpec",
@@ -25246,6 +25526,16 @@
       "cors": "No",
       "cat": "Transportation",
       "descJa": "65の米国/カリフォルニア州管轄区域からの統一交通データ:イベント、カメラ、標識、橋、トラックルート"
+    },
+    {
+      "name": "RouteAnyDay",
+      "url": "https://routeanyday.com/v1/openapi.json",
+      "desc": "Live flight, hotel, Airbnb, tour and city/airport search with OpenAPI 3.1 schema",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "OpenAPI 3.1スキーマによるライブフライト、ホテル、Airbnb、ツアー、都市/空港検索"
     },
     {
       "name": "Rush Hour Planner",
