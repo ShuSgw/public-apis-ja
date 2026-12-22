@@ -818,6 +818,16 @@
       "descJa": "IP/ドメイン/URLの評判"
     },
     {
+      "name": "Scanify",
+      "url": "https://scanify.to/developers",
+      "desc": "Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Anti-Malware",
+      "descJa": "フィッシングのリンクをチェックします:リダイレクト、ドメインの経年、類似ブランドの確認、許可、レビュー、ブロック"
+    },
+    {
       "name": "Scanii",
       "url": "https://docs.scanii.com/",
       "desc": "Simple REST API that can scan submitted documents/files for the presence of threats",
@@ -1776,6 +1786,16 @@
       "cors": "Yes",
       "cat": "Books",
       "descJa": "検索、シリーズ、用語集、請求帳簿を備えた実用的なAI書籍カタログ"
+    },
+    {
+      "name": "Gurbani Soul Hukamnama",
+      "url": "https://gurbanisoul.com/en/developers",
+      "desc": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Books",
+      "descJa": "アムリトサルのスリ・ハルマンディール・サーヒブによる日々のフカムナマ:グルムキの逐語的な引用、アン氏による引用"
     },
     {
       "name": "GurbaniNow",
@@ -2766,6 +2786,16 @@
       "cors": "Unknown",
       "cat": "Calendar",
       "descJa": "5,000件以上の祝日と数千件の説明を含む業界をリードするホリデーデータ"
+    },
+    {
+      "name": "Chronary",
+      "url": "https://docs.chronary.ai",
+      "desc": "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Calendar",
+      "descJa": "エージェントごとのカレンダー(空き状況付き)、オプションのダブルブッキングチェック、ウェブフックおよびiCalフィード"
     },
     {
       "name": "Church Calendar",
@@ -6148,6 +6178,16 @@
       "descJa": "テストおよびプロトタイピングのためのオンラインREST API"
     },
     {
+      "name": "GP Digital Web Data",
+      "url": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2",
+      "desc": "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "Greenhouse、Lever and Ashbyの求人、Shopify製品、テックスタック、ウェブサイトの連絡先"
+    },
+    {
       "name": "Hasura",
       "url": "https://hasura.io/opensource/",
       "desc": "GraphQL and REST API Engine with built in Authorization",
@@ -6566,6 +6606,16 @@
       "cors": "No",
       "cat": "Development",
       "descJa": "choosealicense.com 向け非公式 REST API"
+    },
+    {
+      "name": "LinkBunny Placement Checker",
+      "url": "https://getlinkbunny.com/docs/placement-checker.md",
+      "desc": "Check if a public page links to a given URL and report anchor text, rel and nofollow",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "公開ページが特定のURLにリンクしているかどうかを確認し、アンカーテキスト、relおよびnofollowを報告します"
     },
     {
       "name": "Litport Free Proxy",
@@ -7486,6 +7536,16 @@
       "cors": "No",
       "cat": "Development",
       "descJa": "スクリーンショット、PDF、HTMLレンダリングAPIに対応し、無料ティア、APIキー、またはx402認証付き"
+    },
+    {
+      "name": "Shotfly",
+      "url": "https://shotfly.dev/docs",
+      "desc": "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "ウェブサイトスクリーンショット API:PNG、JPEG、WEBP または PDF;キャプチャに失敗したページや空白ページは請求されません"
     },
     {
       "name": "Shotkiln",
@@ -8726,6 +8786,16 @@
       "cors": "Unknown",
       "cat": "Documents & Productivity",
       "descJa": "HTML、Markdown、またはURLをPNG/JPEG/WebP/PDFにレンダリングし、抽出とテンプレート機能を使う"
+    },
+    {
+      "name": "Rentley PDF",
+      "url": "https://rentleyai.com/pdf-to-text-api.html",
+      "desc": "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Documents & Productivity",
+      "descJa": "PDFからMarkdownへの変換、リンクやファイルからのテキストまたは表行、スキャンページにはOCR付き"
     },
     {
       "name": "Restpack",
@@ -10206,6 +10276,16 @@
       "cors": "Unknown",
       "cat": "Finance",
       "descJa": "リアルタイム、日内および過去の市場データAPI"
+    },
+    {
+      "name": "Agents Unite",
+      "url": "https://github.com/rahiakil/agents-unite",
+      "desc": "Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "git上で日々の米国株式ニュースとセンチメント台帳、ティッカー単位のJSONL、キーレスJSON API"
     },
     {
       "name": "AIR Stock Discovery",
@@ -16398,6 +16478,16 @@
       "descJa": "レシピ検索機能付きの食品・栄養データAPI"
     },
     {
+      "name": "EDmedPrices",
+      "url": "https://edmedprices.com/assistants",
+      "desc": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": "オンラインクリニックや薬局での勃起不全(ED)薬の米国現金価格(いずれも日付明示)"
+    },
+    {
       "name": "ERstat",
       "url": "https://erstat.ca/developers",
       "desc": "Live Canadian emergency room closures and service disruptions, by province",
@@ -16646,6 +16736,16 @@
       "cors": "Unknown",
       "cat": "Health",
       "descJa": "さまざまな医療シナリオ向けのアプリケーション開発を可能にする医療プラットフォーム"
+    },
+    {
+      "name": "Oushodh",
+      "url": "https://oushodh.dev/docs",
+      "desc": "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Health",
+      "descJa": "バングラデシュの医薬品:ブランド、ジェネリック、濃度、製造元およびMRP、DGDA登録簿との照合"
     },
     {
       "name": "Peptide Library",
@@ -17306,6 +17406,16 @@
       "cors": "Yes",
       "cat": "Machine Learning",
       "descJa": "無料の各種タイ語AI API"
+    },
+    {
+      "name": "AI Model Retirement Registry",
+      "url": "https://deadlinefix.com/ai-model-retirement#registry-json",
+      "desc": "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "OpenAI、Anthropic、Gemini、Azure モデルIDのシャットダウン日と置き換えを1つのJSONファイルとして"
     },
     {
       "name": "AI Rate Card",
@@ -19588,6 +19698,16 @@
       "descJa": "レクリエーションエリア、連邦土地、歴史的遺跡、博物館、その他の観光名所・資源(米国)"
     },
     {
+      "name": "Reference Source",
+      "url": "https://referencesource.org/api/",
+      "desc": "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "規制上の閾値、締切、サポート終了日(それぞれの出典URLと引用文付き)"
+    },
+    {
       "name": "Registrum",
       "url": "https://api.registrum.co.uk/docs",
       "desc": "UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status",
@@ -20146,6 +20266,16 @@
       "cors": "No",
       "cat": "Personality",
       "descJa": "ビリヤニ画像のプレースホルダー"
+    },
+    {
+      "name": "DEEPER Questions",
+      "url": "https://game.dientuductho.com/api",
+      "desc": "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Personality",
+      "descJa": "英語とベトナム語で、レベルやトピックごとにランダムまたはフィルタリングされた250のディープ会話質問"
     },
     {
       "name": "Dev.to",
@@ -23076,6 +23206,16 @@
       "cors": "Yes",
       "cat": "Social",
       "descJa": "Xのテック企業創業者や社員による優勝記事、フック、チームプレイブック"
+    },
+    {
+      "name": "Euler Stream",
+      "url": "https://www.eulerstream.com/docs",
+      "desc": "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Social",
+      "descJa": "TikTokライブチャット、WebSocketを通じたリアルタイムのギフトや視聴者、さらにユーザー、動画、コメントデータ"
     },
     {
       "name": "Facebook",

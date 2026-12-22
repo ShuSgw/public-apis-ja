@@ -2778,5 +2778,19 @@
   "Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics": "11のソーシャルネットワークに投稿し、DMやコメントに返信し、12のネットワークで広告を出して分析データを読む",
   "3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0": "3Dエクササイズアニメーション:624エクササイズの各レップのフレームとループクリップ、CC BY-SA 4.0",
   "Driving time and distance matrices, directions and isochrones for North America; ORS-compatible": "北米向けの走行時間・距離行列、方位、等時線;ORS対応",
-  "Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing": "YouTube、Instagram、TikTok、Facebook、Xの動画やポッドキャストエピソードの書き起こし(タイミング付き)"
+  "Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing": "YouTube、Instagram、TikTok、Facebook、Xの動画やポッドキャストエピソードの書き起こし(タイミング付き)",
+  "Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block": "フィッシングのリンクをチェックします:リダイレクト、ドメインの経年、類似ブランドの確認、許可、レビュー、ブロック",
+  "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang": "アムリトサルのスリ・ハルマンディール・サーヒブによる日々のフカムナマ:グルムキの逐語的な引用、アン氏による引用",
+  "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds": "エージェントごとのカレンダー(空き状況付き)、オプションのダブルブッキングチェック、ウェブフックおよびiCalフィード",
+  "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts": "Greenhouse、Lever and Ashbyの求人、Shopify製品、テックスタック、ウェブサイトの連絡先",
+  "Check if a public page links to a given URL and report anchor text, rel and nofollow": "公開ページが特定のURLにリンクしているかどうかを確認し、アンカーテキスト、relおよびnofollowを報告します",
+  "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed": "ウェブサイトスクリーンショット API:PNG、JPEG、WEBP または PDF;キャプチャに失敗したページや空白ページは請求されません",
+  "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages": "PDFからMarkdownへの変換、リンクやファイルからのテキストまたは表行、スキャンページにはOCR付き",
+  "Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API": "git上で日々の米国株式ニュースとセンチメント台帳、ティッカー単位のJSONL、キーレスJSON API",
+  "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated": "オンラインクリニックや薬局での勃起不全(ED)薬の米国現金価格(いずれも日付明示)",
+  "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register": "バングラデシュの医薬品:ブランド、ジェネリック、濃度、製造元およびMRP、DGDA登録簿との照合",
+  "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file": "OpenAI、Anthropic、Gemini、Azure モデルIDのシャットダウン日と置き換えを1つのJSONファイルとして",
+  "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote": "規制上の閾値、締切、サポート終了日(それぞれの出典URLと引用文付き)",
+  "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic": "英語とベトナム語で、レベルやトピックごとにランダムまたはフィルタリングされた250のディープ会話質問",
+  "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data": "TikTokライブチャット、WebSocketを通じたリアルタイムのギフトや視聴者、さらにユーザー、動画、コメントデータ"
 }
