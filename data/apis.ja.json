@@ -378,6 +378,16 @@
       "descJa": "350路線のペット輸入規則(公式資料と照合済み)"
     },
     {
+      "name": "Petlium",
+      "url": "https://petlium.dev/docs/api",
+      "desc": "Animal species, breeds, coat colors and scientific names in multiple languages",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Animals",
+      "descJa": "動物種、品種、毛色、学名(複数言語)"
+    },
+    {
       "name": "PlaceBear",
       "url": "https://placebear.com/",
       "desc": "Placeholder bear pictures",
@@ -2228,6 +2238,16 @@
       "descJa": "SECの公開書類から売上リードとしてスコアを獲得したばかりの資金調達企業"
     },
     {
+      "name": "Gainflow",
+      "url": "https://docs.gainflow.ai/guides/company-logo-api",
+      "desc": "Company logos by domain with a publishable token and a configurable fallback",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Business",
+      "descJa": "ドメイン別の企業ロゴ(公開可能なトークンと設定可能なフォールバック)"
+    },
+    {
       "name": "GlobalEntity",
       "url": "https://www.globalentityapi.com/docs",
       "desc": "Official company data from 56 European business registers as normalized JSON",
@@ -3498,6 +3518,16 @@
       "descJa": "任意のビットコインブロック高さに対して半減期、ブロック報酬、スケジュール算術"
     },
     {
+      "name": "Bitcoin Holding Difficulty",
+      "url": "https://hollandparkcap.com/holding-difficulty-index",
+      "desc": "Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "ビットコインを保有するのがどれほど困難かを、22のオンチェーンおよびマーケットファクターから0-100のライブスコアで評価します"
+    },
+    {
       "name": "BitcoinYield",
       "url": "https://bitcoinyield.co/docs",
       "desc": "Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer",
@@ -3546,6 +3576,16 @@
       "cors": "Unknown",
       "cat": "Cryptocurrency",
       "descJa": "香港を拠点とするリアルタイム暗号通貨デリバティブ取引プラットフォーム"
+    },
+    {
+      "name": "Bitpont Public Market Data",
+      "url": "https://www.bitpont.com/developers/free-access/",
+      "desc": "DeFi lending reserves, yield maturities and perpetual markets across blockchains",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "DeFi貸出準備金、利回り満期、そしてブロックチェーン上の永続市場"
     },
     {
       "name": "Bittrex",
@@ -3666,6 +3706,16 @@
       "cors": "Unknown",
       "cat": "Cryptocurrency",
       "descJa": "暗号通貨のデータフィードとアルゴリズム取引"
+    },
+    {
+      "name": "CapTicker",
+      "url": "https://capticker.com/developers",
+      "desc": "Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "13の取引所における暗号通貨価格、コインの移動理由、ホアポジション、清算レベル、ETFフロー"
     },
     {
       "name": "ChainK9",
@@ -4448,6 +4498,16 @@
       "descJa": "PolymarketおよびHyperliquid HIP-4予測市場:検索、両ブックの見積もり、取引"
     },
     {
+      "name": "SleuthXBT",
+      "url": "https://sleuthxbt.com/docs",
+      "desc": "Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Cryptocurrency",
+      "descJa": "Onchainの回答は平易に言えば:トークンの安全性、ウォレット資金の流れ、ハイパーリキッドポジション"
+    },
+    {
       "name": "SoChain",
       "url": "https://sochain.com/docs",
       "desc": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
@@ -4536,6 +4596,16 @@
       "cors": "Yes",
       "cat": "Cryptocurrency",
       "descJa": "Base Chain および Robinhood Chain 上の発行体間でトークン化された米国株価、さらに署名されなかったトレードビルド"
+    },
+    {
+      "name": "TraderMarketCap",
+      "url": "https://tradermarketcap.com/api",
+      "desc": "Prices, market caps and volume for 600+ coins, each market with its public source URL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "600+コインの価格、時価総額、取引量、各市場の公開URL付き"
     },
     {
       "name": "TronEnergyFrog",
@@ -5596,6 +5666,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "チャート画像API:URLをPNGまたはSVGチャート(バー、ライン、エリア、散布、円、ドーナツ、スタック)に変換"
+    },
+    {
+      "name": "Chartsly",
+      "url": "https://chartsly.com/docs",
+      "desc": "Chart images and embeds from data, and images from templates with named layers",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "データから画像や埋め込み、およびテンプレートからレイヤー名付き画像をグラフ化します"
     },
     {
       "name": "Ciprand",
@@ -9208,6 +9288,16 @@
       "descJa": "メールの配信可能性、使い捨てドメイン、ロールアドレス、誤字を検証する"
     },
     {
+      "name": "Emailit",
+      "url": "https://emailit.com/docs/api-reference/",
+      "desc": "EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Email",
+      "descJa": "EUホストのトランザクションメールAPI、受信メール、Webhooks、DMARC(月3,000件無料)"
+    },
+    {
       "name": "EVA",
       "url": "https://eva.pingutil.com/",
       "desc": "Validate email addresses",
@@ -11298,6 +11388,16 @@
       "descJa": "無料の公的資金提供、FXおよび資本市場のエビデンス(ソースクロック付き)"
     },
     {
+      "name": "Sheru Wealth",
+      "url": "https://www.sheruwealth.com/api-docs",
+      "desc": "Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "2,650社のNSE(インド)企業のファンダメンタルズ、比率、持株および提出書類を無料のJSON形式提供"
+    },
+    {
       "name": "SLDX",
       "url": "https://api.sldx.com.br/docs/",
       "desc": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
@@ -11676,6 +11776,16 @@
       "cors": "Yes",
       "cat": "Food & Drink",
       "descJa": "食品およびレシピの栄養およびカロリーデータ"
+    },
+    {
+      "name": "Cannonball",
+      "url": "https://cannonballdata.com/docs",
+      "desc": "Daily prices and history at 15 Australian and New Zealand supermarket, liquor and hardware chains",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Food & Drink",
+      "descJa": "オーストラリアとニュージーランドの15のスーパーマーケット、酒類・金物チェーンの日々の価格と歴史"
     },
     {
       "name": "Chomp",
@@ -13146,6 +13256,16 @@
       "cors": "Yes",
       "cat": "Games & Comics",
       "descJa": "Minecraft、FiveM、RedMサーバーのライブプレイヤー数、投票、タグ"
+    },
+    {
+      "name": "SlotAudit",
+      "url": "https://slotaudit.com/data",
+      "desc": "Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Games & Comics",
+      "descJa": "スタジオが示すスロットRTP、デモラウンド数、そしてRTPライセンスカジノが述べている通りです"
     },
     {
       "name": "Social Casino Index",
@@ -15406,6 +15526,16 @@
       "cors": "Yes",
       "cat": "Government",
       "descJa": "自治体ごとのドイツ観光税(Kurtaxe)税率(各自治体規程から引用)"
+    },
+    {
+      "name": "Label Clerk",
+      "url": "https://labelclerk.com/docs/",
+      "desc": "18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Government",
+      "descJa": "18件の米国FDA公開食品成分および食品接触物インベントリ(解析済みGRAS回答書簡付き)"
     },
     {
       "name": "LocalGov.jp",
@@ -19508,6 +19638,16 @@
       "descJa": "旅行都市向けの月間定員数(写真付き)と開店時間のカバー、CC BY 4.0"
     },
     {
+      "name": "North Korea Hub",
+      "url": "https://northkoreahub.com/data/api/",
+      "desc": "North Korea access rules by nationality, checked against official sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "国籍別の北朝鮮のアクセス規則を公式情報源と照合"
+    },
+    {
       "name": "Onyx Bazaar",
       "url": "https://onyx-actions.onrender.com/bazaar",
       "desc": "Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API",
@@ -19586,6 +19726,16 @@
       "cors": "Unknown",
       "cat": "Open Data",
       "descJa": "アフリカ54か国すべてのマクロ経済および地方所得分布データ"
+    },
+    {
+      "name": "ParcelPermit",
+      "url": "https://parcelpermit.com/docs",
+      "desc": "Public US municipal building permit lookups and filing histories across 20 major metros",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Open Data",
+      "descJa": "20の主要都市圏における米国の公共建築許可検索と申請履歴"
     },
     {
       "name": "PayCrunch",
@@ -21206,6 +21356,16 @@
       "cors": "Yes",
       "cat": "Science & Math",
       "descJa": "月の満ち欠けと星座、アスペクト、逆行、そして次の月の時間帯別"
+    },
+    {
+      "name": "AuroraOval",
+      "url": "https://auroraoval.com/docs",
+      "desc": "Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Science & Math",
+      "descJa": "NOAA SWPCの太陽風、Kp指数、オーロラ雲被い予報を500+観測ハブでリアルタイムで提供"
     },
     {
       "name": "Botlero",
@@ -24068,6 +24228,16 @@
       "descJa": "2015年以降のMLBに加えカレッジ野球:投球数、打席数、ボックススコア、スポーツブックのオッズ"
     },
     {
+      "name": "Fine Print NBA",
+      "url": "https://fineprintanalytics.com/api",
+      "desc": "NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "NBAの負傷者の影響:選手が不在時に誰がより多くプレーするか、チームメイトなしでの成績、予想出場時間"
+    },
+    {
       "name": "Fitbit",
       "url": "https://dev.fitbit.com/",
       "desc": "Fitbit Information",
@@ -24768,6 +24938,16 @@
       "descJa": "eコマースやショッピングサイトのプロトタイプ用の偽ストアレストAPI"
     },
     {
+      "name": "FakeXLab",
+      "url": "https://fakexlab.com/fake-data-api/",
+      "desc": "Fictional identity and address records for testing",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Test Data",
+      "descJa": "テストのための架空の身元記録および住所記録"
+    },
+    {
       "name": "flaky",
       "url": "https://flakyapi.dev",
       "desc": "Fake REST API with chaos controls: force any status code, add latency, or a failure rate",
@@ -25226,6 +25406,16 @@
       "cors": "Unknown",
       "cat": "Text Analysis",
       "descJa": "17言語対応の翻訳ツール"
+    },
+    {
+      "name": "LocRank",
+      "url": "https://locrank.com/api/",
+      "desc": "Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Text Analysis",
+      "descJa": "台湾で誤って読めない中国本土用語や簡体字形については、中国語のテキストを確認してください"
     },
     {
       "name": "Sapling",
@@ -25806,6 +25996,16 @@
       "cors": "Unknown",
       "cat": "Transportation",
       "descJa": "旅行者向けオーディオガイド"
+    },
+    {
+      "name": "Ktemia",
+      "url": "https://www.ktemia.com/docs/api/",
+      "desc": "Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Transportation",
+      "descJa": "100+の航空会社および予約サイトからの航空券、ホテル、レンタカーの料金(予約リンク付き)"
     },
     {
       "name": "Land Transport Authority DataMall, Singapore",
@@ -27148,6 +27348,16 @@
       "descJa": "REST 上でホストされた FFmpeg:トランスコード、圧縮、トリム、キャプション、ビデオ、音声、画像"
     },
     {
+      "name": "filmstills",
+      "url": "https://filmstills.io/docs/api",
+      "desc": "Search real film stills by description, image or line of dialogue, and get clips of the shots",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Video",
+      "descJa": "実際の映画の静止画を説明文、画像、セリフで検索し、そのショットのクリップを入手しましょう"
+    },
+    {
       "name": "Final Space",
       "url": "https://finalspaceapi.com/docs/",
       "desc": "Final Space API",
@@ -27776,6 +27986,16 @@
       "cors": "Unknown",
       "cat": "Weather",
       "descJa": "NOAA航空気象予報および観測"
+    },
+    {
+      "name": "BaroWatch",
+      "url": "https://barowatch.com/docs",
+      "desc": "Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Weather",
+      "descJa": "片頭痛リスクおよび漁業見通しに関する気圧降下速度予測(96時間)"
     },
     {
       "name": "ColorfulClouds",
