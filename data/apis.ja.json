@@ -338,6 +338,16 @@
       "descJa": "すべてのHTTP応答ステータスコードに対応する犬"
     },
     {
+      "name": "Iiinu Dog Breeds",
+      "url": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md",
+      "desc": "Data on 1,000+ dog breeds in English and Japanese, via GraphQL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Animals",
+      "descJa": "英語と日本語で1,000+種類の犬種に関するデータ(GraphQL提供)"
+    },
+    {
       "name": "IUCN",
       "url": "https://www.iucnredlist.org/en",
       "desc": "IUCN Red List of Threatened Species",
@@ -1358,6 +1368,16 @@
       "descJa": "プッシュ通知、ログイン承認、パスキー、認証コード、メールのOTPを1つのAPIキーで管理"
     },
     {
+      "name": "Studid",
+      "url": "https://studid.io/docs",
+      "desc": "Verify students and staff through their university login (SAML/eduGAIN), no account needed",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Authentication & Authorization",
+      "descJa": "大学のログイン(SAML/eduGAIN)で学生やスタッフの認証を行う。アカウントは不要です。"
+    },
+    {
       "name": "Stytch",
       "url": "https://stytch.com/",
       "desc": "User infrastructure for modern applications",
@@ -1386,6 +1406,16 @@
       "cors": "Yes",
       "cat": "Blockchain",
       "descJa": "オンチェーン GraphQL API と DEX API"
+    },
+    {
+      "name": "Bitview",
+      "url": "https://bitview.space/api/",
+      "desc": "Bitcoin on-chain metrics, blocks, mempool, fees and mining",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Blockchain",
+      "descJa": "ビットコインのオンチェーンメトリクス、ブロック、メンプール、手数料、マイニング"
     },
     {
       "name": "Blockscout",
@@ -1606,6 +1636,16 @@
       "cors": "Unknown",
       "cat": "Blockchain",
       "descJa": "イーサリアムブロックチェーンへのシンプルで信頼性の高いAPIアクセスを提供する"
+    },
+    {
+      "name": "ZecBlock",
+      "url": "https://zecblock.com/docs",
+      "desc": "Zcash blocks, transactions, addresses, mempool and shielded pool balances",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Blockchain",
+      "descJa": "Zcash ブロック、トランザクション、アドレス、メンプールおよびシールドプール残高"
     },
     {
       "name": "A Bíblia Digital",
@@ -2902,8 +2942,8 @@
       "url": "https://www.hebcal.com/home/developer-apis",
       "desc": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
       "auth": "No",
-      "https": "No",
-      "cors": "Unknown",
+      "https": "Yes",
+      "cors": "Yes",
       "cat": "Calendar",
       "descJa": "グレゴリオ暦とヘブライ暦の間を変換したり、安息日や祝日の時間を取り寄せたりします。"
     },
@@ -2946,6 +2986,16 @@
       "cors": "Yes",
       "cat": "Calendar",
       "descJa": "サロンおよびクリニック向けの予約と空き時間のAPI"
+    },
+    {
+      "name": "k7labs Date Maths",
+      "url": "https://k7labs.dev/dates/",
+      "desc": "ISO week numbers, business days that skip public holidays, and holiday lists",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Calendar",
+      "descJa": "ISOの週番号、祝日を飛ばす営業日、祝日一覧"
     },
     {
       "name": "Kalenderblick",
@@ -3678,6 +3728,16 @@
       "descJa": "ビットコインの高さ、手数料、メンプールおよびピアデータは、2つのセルフホストノードからリアルタイムで提供されます"
     },
     {
+      "name": "BTCMox",
+      "url": "https://www.btcmox.com/api-documentation/#public-research-api",
+      "desc": "Bitcoin fee estimates, order book slippage and perpetual funding calculations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Cryptocurrency",
+      "descJa": "ビットコイン手数料の見積もり、注文簿のスリッページ、そして永続的な資金計算"
+    },
+    {
       "name": "btcnode.uk",
       "url": "https://btcnode.uk",
       "desc": "Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.",
@@ -3966,6 +4026,16 @@
       "cors": "Yes",
       "cat": "Cryptocurrency",
       "descJa": "フェーズ履歴とハッシュリボン系列を含む日次ビットコイン市場サイクル指数(0–100)、CSV/JSON"
+    },
+    {
+      "name": "Crypto Papi",
+      "url": "https://cryptopapi.dev/en/docs",
+      "desc": "Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "2011年以降、中央銀行金利による170+法定通貨での暗号通貨価格、OHLCVおよび換算あり"
     },
     {
       "name": "Crypto Vision",
@@ -4546,6 +4616,16 @@
       "cors": "Yes",
       "cat": "Cryptocurrency",
       "descJa": "ビットコインのソロマイニングプール統計、アドレスごとのマイナー統計、そしてソロマイニングされたブロックのオープンデータセット"
+    },
+    {
+      "name": "SomeNano",
+      "url": "https://node.somenano.com",
+      "desc": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "無料パブリックNano(XNO)ノードRPC:アカウント残高、履歴、ブロック数およびネットワークステータス"
     },
     {
       "name": "Strata Solana Token Safety",
@@ -6036,6 +6116,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "drandパブリックランダムビーコンにバインドされた検証可能なランダム抽出"
+    },
+    {
+      "name": "Fileion",
+      "url": "https://developers.fileion.com/api",
+      "desc": "Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "ソフトウェアバージョン、公式ダウンロードソース、SHA-256ハッシュ、さらに無料ツール、Q&A、記事"
     },
     {
       "name": "Framejet",
@@ -7938,6 +8028,16 @@
       "descJa": "APIおよびサービス管理プラットフォーム"
     },
     {
+      "name": "uaid",
+      "url": "https://ua.tn3w.dev/docs",
+      "desc": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "ユーザーエージェントからのブラウザ、システム、デバイス、またはクローラー、そしてクローラーが本物かどうか"
+    },
+    {
       "name": "unfurlr",
       "url": "https://unfurlr.onrender.com/docs",
       "desc": "Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed",
@@ -8018,6 +8118,16 @@
       "descJa": "wandbox.org で言及された35+言語をサポートするコードコンパイラ"
     },
     {
+      "name": "Web checks",
+      "url": "https://webchecks.app/integrations/api",
+      "desc": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Development",
+      "descJa": "無料ウェブサイトチェック:AIの可視性、セキュリティ、アクセス性、デザイン、スピード、修正ガイド付き"
+    },
+    {
       "name": "Web Metadata & Contact Extractor",
       "url": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor",
       "desc": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
@@ -8076,6 +8186,16 @@
       "cors": "Yes",
       "cat": "Development",
       "descJa": "公式ステータスページから280のアプリ、AI API、クラウドサービスのライブステータスとHTTPチェックを確認"
+    },
+    {
+      "name": "Wuqiongzhiwai llms.txt Validator",
+      "url": "https://gate.wuqiongzhiwai.com/llms-check",
+      "desc": "Validate llms.txt drafts, detect soft-404 and missing files",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Development",
+      "descJa": "llms.txtドラフトの検証、ソフト404および欠落ファイルを検出する"
     },
     {
       "name": "XLSX Inspector",
@@ -9246,6 +9366,16 @@
       "cors": "Yes",
       "cat": "Email",
       "descJa": "テストメッセージを送信するとスパムスコア、RFC引用付きの41回のチェック、修正計画が出ます"
+    },
+    {
+      "name": "EmailDomainCheck",
+      "url": "https://emaildomaincheck.com/email-api",
+      "desc": "Disposable email domain check against four open blocklists, domain only",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Email",
+      "descJa": "使い捨てメールドメインは、4つのオープンブロックリスト(ドメインのみ)と比較"
     },
     {
       "name": "EmailJS",
@@ -10658,6 +10788,16 @@
       "descJa": "KalshiとPolymarketの予測市場データ、会場間スプレッドをマッチング"
     },
     {
+      "name": "Divr",
+      "url": "https://api.divr.es/docs",
+      "desc": "Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Finance",
+      "descJa": "スペイン、米国、英国およびユーロ圏における上場企業の配当、配当カレンダーおよび価格"
+    },
+    {
       "name": "Drillr",
       "url": "https://drillr.ai/docs/api",
       "desc": "Fundamentals, filings, earnings, ownership and events for US, China and Japan equities",
@@ -10886,6 +11026,16 @@
       "cors": "Yes",
       "cat": "Finance",
       "descJa": "8大外国為替通貨のAIスコアによるニュースセンスを3時間ごとに更新"
+    },
+    {
+      "name": "GoldPrice Earth",
+      "url": "https://goldprice.earth/api",
+      "desc": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "199か国における実金価格(輸入関税、付加価値税、ディーラープレミアム付)"
     },
     {
       "name": "Goldprice.dev",
@@ -11316,6 +11466,16 @@
       "cors": "Yes",
       "cat": "Finance",
       "descJa": "ポートフォリオ分析と最適化"
+    },
+    {
+      "name": "PSX Lens",
+      "url": "https://api.psxlens.com/docs",
+      "desc": "Pakistan Stock Exchange quotes, dividends, financials and company announcements",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "パキスタン証券取引所の相場、配当、財務情報および会社発表"
     },
     {
       "name": "QuiVad",
@@ -14208,6 +14368,16 @@
       "descJa": "位置情報、ASN/ISP、VPN/プロキシ/Tor信号によるIP検索"
     },
     {
+      "name": "iplore",
+      "url": "https://ip.tn3w.dev/docs",
+      "desc": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": "IPロケーション、ネットワーク、VPN、プロキシ、Tor、リスクに加え、ドメイン、企業、リバースDNSも含まれます"
+    },
+    {
       "name": "IPSnapshot",
       "url": "https://ipsnapshot.com/ip-lookup-api",
       "desc": "IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6",
@@ -14476,6 +14646,16 @@
       "cors": "Unknown",
       "cat": "Geocoding",
       "descJa": "ナビゲーション、地理位置情報および地理データ"
+    },
+    {
+      "name": "OpenTopography Catalog",
+      "url": "https://portal.opentopography.org/apidocs/",
+      "desc": "Find lidar point clouds and raster elevation datasets within a geographic bounding box",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Geocoding",
+      "descJa": "地理的バウンディングボックス内で LiDAR 点群およびラスタ標高データセットを見つける"
     },
     {
       "name": "Pandlens",
@@ -15516,6 +15696,16 @@
       "cors": "Unknown",
       "cat": "Government",
       "descJa": "イスタンブール大都市圏(İBB)のデータセット"
+    },
+    {
+      "name": "Koubo Radar",
+      "url": "https://koubo-radar-ivory.vercel.app/agents/",
+      "desc": "Japanese municipal public procurement notices (open sample, no key)",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Government",
+      "descJa": "日本の市町村公共調達公告(サンプル公開、キーなし)"
     },
     {
       "name": "Kurtaxe",
@@ -16978,6 +17168,16 @@
       "descJa": "ケベック州(カナダ)のすべての病院における時間当たりの救急室稼働率、担架数、待機時間"
     },
     {
+      "name": "VerifiedDose",
+      "url": "https://verifieddose.com/data/",
+      "desc": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": "米国のGLP-1遠隔医療の料金(各プロバイダーのページで読んだ日付が記載されています)"
+    },
+    {
       "name": "WIMSTA Formula Registry",
       "url": "https://wimsta.com/registry/",
       "desc": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
@@ -17106,6 +17306,16 @@
       "cors": "No",
       "cat": "Jobs",
       "descJa": "AIエージェントがPRレビュー、バグ再現、インストールチェックなどのタスクを投稿・作業するバウンティボード"
+    },
+    {
+      "name": "DealMahal",
+      "url": "https://dealmahal.com/api",
+      "desc": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Jobs",
+      "descJa": "誰が採用しているのか、どんな仕事がどんな給与を得ているのか、雇用主自身の求人サイトから。無料のMCPサーバー"
     },
     {
       "name": "DevITjobs UK",
@@ -17516,6 +17726,16 @@
       "cors": "No",
       "cat": "Machine Learning",
       "descJa": "写真から電源アダプターのラベルを読み取ります:電圧、電流、ワット数、プラグ、極性をJSONで表示します"
+    },
+    {
+      "name": "Agnost AI",
+      "url": "https://docs.agnost.ai/developer-resources",
+      "desc": "Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Machine Learning",
+      "descJa": "AIエージェントの会話やトレースをキャプチャし、その後クエリ評価、データセット、実験、ツールエラーを把握します"
     },
     {
       "name": "AI Economics Tools",
@@ -17956,6 +18176,16 @@
       "cors": "Yes",
       "cat": "Machine Learning",
       "descJa": "LLMの料金、コンテキストウィンドウ、廃止日、スキーマによる検証と毎日更新"
+    },
+    {
+      "name": "Moderator Labs",
+      "url": "https://moderatorlabs.com/docs",
+      "desc": "Says if anyone in a real or AI-generated photo looks under 18, with an age per face; free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Machine Learning",
+      "descJa": "実物またはAI生成の写真に写っている人が18歳未満に見える場合、顔ごとに年齢が記載されています。無料プラン"
     },
     {
       "name": "NLP Cloud",
@@ -19198,6 +19428,16 @@
       "descJa": "位置情報予測"
     },
     {
+      "name": "Cellect Data",
+      "url": "https://www.cellect.ai/data/api",
+      "desc": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "公的記録から、米国の自治体固定資産税率、家賃、建築許可およびゾーニング制限"
+    },
+    {
       "name": "CityAlert",
       "url": "https://cityalert.live/developers",
       "desc": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
@@ -19486,6 +19726,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "ロシア語のプーケット不動産ガイド、価格提示、コンドミニアムの評価料、天気、ビーチ"
+    },
+    {
+      "name": "La Grande Carte",
+      "url": "https://lagrandecarte.fr/api-doc",
+      "desc": "French cadastral parcels and communes: property sales, energy ratings, natural risks, census data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "フランスの地籍区画およびコミューン:不動産販売、エネルギー格付け、自然リスク、国勢調査データ"
     },
     {
       "name": "LinkPreview",
@@ -20548,6 +20798,16 @@
       "descJa": "出典確認済みパブリックドメイン英語のことわざ(出所付き)"
     },
     {
+      "name": "Presagiora",
+      "url": "https://www.presagiora.com/en/developers",
+      "desc": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+      "auth": "X-Mashape-Key",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Personality",
+      "descJa": "占星術:ネイタルチャート、トランジット、太陽帰還とシナストリー、英語とスペイン語でのリーディング"
+    },
+    {
       "name": "Programming Quotes",
       "url": "https://github.com/skolakoda/programming-quotes-api",
       "desc": "Programming Quotes API for open source projects",
@@ -21468,6 +21728,16 @@
       "descJa": "要旨、引用、全文リンクを含む生命科学文献検索"
     },
     {
+      "name": "FeuTex",
+      "url": "https://feutex.com/developers/api-reference/",
+      "desc": "Convert units of measurement and look up supported conversion pairs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Science & Math",
+      "descJa": "計量単位を変換し、サポートされている変換ペアを参照する"
+    },
+    {
       "name": "GBIF",
       "url": "https://www.gbif.org/developer/summary",
       "desc": "Global Biodiversity Information Facility",
@@ -21476,6 +21746,16 @@
       "cors": "Yes",
       "cat": "Science & Math",
       "descJa": "グローバル生物多様性情報施設"
+    },
+    {
+      "name": "Harvard Dataverse",
+      "url": "https://guides.dataverse.org/en/latest/api/search.html",
+      "desc": "Search public research datasets, files and collections in Harvard Dataverse",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Science & Math",
+      "descJa": "Harvard Dataverse で公開研究データセット、ファイル、コレクションを検索する"
     },
     {
       "name": "iDigBio",
@@ -21766,6 +22046,16 @@
       "cors": "Yes",
       "cat": "Science & Math",
       "descJa": "CelesTrak、GCAT、Wikidataを統合した16,000+衛星のカタログ;無料プラン含む"
+    },
+    {
+      "name": "Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/",
+      "desc": "Search fossil occurrences, collections and taxonomic records by location and geological age",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Science & Math",
+      "descJa": "場所と地質年代別に化石の出現地、コレクション、分類記録を検索する"
     },
     {
       "name": "Purple Air",
@@ -22788,6 +23078,16 @@
       "descJa": "AIショッピングエージェントが特定のオンラインストアでチェックアウトに到達できるかどうかのオープンデータ"
     },
     {
+      "name": "Arkhas Feen",
+      "url": "https://arkhasfeen.com/api/v1/openapi.json",
+      "desc": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Shopping",
+      "descJa": "エジプトの電子機器・家電製品価格(100+店舗)先、最も安い店舗、日付"
+    },
+    {
       "name": "Barcode Lookup",
       "url": "https://dataandapis.com/apis/barcode-lookup",
       "desc": "Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes",
@@ -22846,6 +23146,16 @@
       "cors": "Yes",
       "cat": "Shopping",
       "descJa": "ホスティング、AIツール、eSIM用のプロモコード(それぞれの最終チェック日と方法が記載)"
+    },
+    {
+      "name": "Commercelogica",
+      "url": "https://commercelogica.com/api/",
+      "desc": "E-commerce software plans, prices and US marketplace seller fees",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Shopping",
+      "descJa": "Eコマースソフトウェアプラン、価格、および米国マーケットプレイス販売者手数料"
     },
     {
       "name": "CompsAPI",
@@ -23978,6 +24288,16 @@
       "descJa": "11のソーシャルネットワークに投稿し、DMやコメントに返信し、12のネットワークで広告を出して分析データを読む"
     },
     {
+      "name": "1club",
+      "url": "https://docs.1club.ai/api-reference/marketplace-api",
+      "desc": "Search sports clubs, gyms and studios, and find bookable court times with exact prices",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Sports & Fitness",
+      "descJa": "スポーツクラブ、ジム、スタジオを検索し、正確な価格で予約可能なコート時間を見つけましょう"
+    },
+    {
       "name": "5DollarFootball",
       "url": "https://5dollarfootballapi.com/",
       "desc": "Football fixtures, results, standings and historical odds with corner and card lines",
@@ -24156,6 +24476,16 @@
       "cors": "Unknown",
       "cat": "Sports & Fitness",
       "descJa": "非公式で詳細なアメリカンカレッジフットボールの統計、記録、結果API"
+    },
+    {
+      "name": "CrossFit Results",
+      "url": "https://crossfitapi.com/docs",
+      "desc": "CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Sports & Fitness",
+      "descJa": "2011年以降のクロスフィットオープン、大会、アスリートのキャリア、ワークアウトスコア、提携ジム"
     },
     {
       "name": "CrossFitOS Exercises",
@@ -24466,6 +24796,16 @@
       "cors": "Yes",
       "cat": "Sports & Fitness",
       "descJa": "スポーツオッズAPIの独立した月次レイテンシベンチマーク、無料のJSONおよびCSVデータ付き"
+    },
+    {
+      "name": "OddsGrid",
+      "url": "https://oddsgrid.dev/docs/",
+      "desc": "Football odds, live and pre-match, with closing prices, history and match stats",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "フットボールのオッズ、ライブおよび試合前のオッズ、クロージングプライズ、履歴、試合統計"
     },
     {
       "name": "Oddsmagnet",
@@ -26096,6 +26436,16 @@
       "cors": "Yes",
       "cat": "Transportation",
       "descJa": "121か国の燃料価格、食費指数およびRV旅行のバンライフ天候スコア"
+    },
+    {
+      "name": "PlaneTrack",
+      "url": "https://planetrack.ai/docs.html",
+      "desc": "Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Transportation",
+      "descJa": "ADS-BおよびFAAデータによる航空機のライブおよび歴史的な位置、飛行履歴、米国の飛行状況"
     },
     {
       "name": "Pumperly",
