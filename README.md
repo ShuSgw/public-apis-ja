@@ -169,15 +169,9 @@ scripts/            データを作るスクリプト
 
 ### 予定している構成
 
-```
- ブラウザ (GitHub Pages)
-    │
-    ├──→ Supabase (Auth / PostgreSQL + pgvector)   お気に入り
-    │
-    └──→ 中継 API (RackNerd VPS)                    AI への質問
-              ├──→ Supabase (近い API を検索)
-              └──→ Cloudflare Workers AI (埋め込み・回答の生成)
-```
+<p align="center">
+  <img src="docs/architecture.png" alt="予定している構成図" width="840">
+</p>
 
 ## ライセンス・出典
 
