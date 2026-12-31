@@ -23,11 +23,37 @@
 
 ---
 
+## 目次
+
+- [特徴](#特徴)
+- [技術スタック](#技術スタック)
+- [API として使う](#api-として使う)
+- [仕組み](#仕組み)
+- [これからの機能(2026-12-31)](#これからの機能2026-12-31)
+- [ライセンス・出典](#ライセンス出典)
+
 ## 特徴
 
 - 🔎 **日本語で検索** — 名前・説明(日本語/英語)で検索し、カテゴリ・認証方式・HTTPS・CORS で絞り込めます
 - 🔄 **毎日更新** — 元の [public-apis](https://github.com/public-apis/public-apis) の更新を、毎日取り込んで翻訳します
 - 📦 **JSON で取得可能** — キー登録なし、CORS 対応。ブラウザからも、そのまま呼べます
+
+## 技術スタック
+
+| 分類 | 使っているもの |
+|---|---|
+| 言語 | TypeScript(サイト) / JavaScript(データ生成スクリプト) |
+| フロントエンド | React 19 / Tailwind CSS 4 |
+| ビルド | Vite 8 |
+| データ生成 | Node.js / Azure Translator |
+| CI/CD | GitHub Actions(データの毎日更新、サイトの自動公開) |
+| ホスティング | GitHub Pages(サイト) / GitHub の raw 配信(JSON) |
+
+設計で工夫した点:
+
+- **サーバーを持たない構成** — データは JSON ファイルとして置き、画面とは別に配信します。データが更新されても、サイトの再ビルドは要りません
+- **差分だけ翻訳** — 翻訳済みの文はキャッシュして、新しい文だけを Azure Translator に送ります
+- **訳の訂正は PR で** — `data/overrides/` のファイルが main に入ると、データを自動で作り直します
 
 ## API として使う
 
@@ -123,6 +149,34 @@ src/                サイト(React)
 data/               公開しているデータ(apis.ja.json)と、翻訳の保管庫
 scripts/            データを作るスクリプト
 .github/workflows/  毎日のデータ更新と、サイトの公開
+```
+
+## これからの機能(2026-12-31)
+
+### お気に入り(Supabase)
+
+- [ ] ログインしたユーザーが、API に ★ を付けてお気に入りに登録できる
+- [ ] お気に入り一覧で見返せる。掲載が終了した API も「掲載終了」として残す
+- [ ] GitHub ログイン(Supabase Auth)。一覧と検索は、これまで通りログイン不要
+- [ ] お気に入りは本人だけが読み書きできる(PostgreSQL の RLS)
+
+### AI に質問して API を探す(Cloudflare Workers AI)
+
+- [ ] やりたいことを文章で質問すると、合いそうな API とおすすめの理由を答える
+- [ ] 意味の近さで探す(埋め込み `bge-m3` + pgvector の RAG 構成)
+- [ ] API キーを画面側に置かないよう、VPS(RackNerd)の中継 API を経由する(Node.js + TypeScript / Docker)
+- [ ] 中継 API で、ログインの確認・入力チェック・回数制限・CORS の制限を行う
+
+### 予定している構成
+
+```
+ ブラウザ (GitHub Pages)
+    │
+    ├──→ Supabase (Auth / PostgreSQL + pgvector)   お気に入り
+    │
+    └──→ 中継 API (RackNerd VPS)                    AI への質問
+              ├──→ Supabase (近い API を検索)
+              └──→ Cloudflare Workers AI (埋め込み・回答の生成)
 ```
 
 ## ライセンス・出典
