@@ -1078,6 +1078,16 @@
       "descJa": "芸術"
     },
     {
+      "name": "Horrd",
+      "url": "https://horrd.com/developers/",
+      "desc": "Search 3D models and PBR textures by provider and retrieve previews, licenses and file URLs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Art & Design",
+      "descJa": "プロバイダー別に3DモデルやPBRテクスチャを検索し、プレビュー、ライセンス、ファイルURLを取得します"
+    },
+    {
       "name": "Icon Horse",
       "url": "https://icon.horse",
       "desc": "Favicons for any website, with fallbacks",
@@ -1656,6 +1666,16 @@
       "cors": "No",
       "cat": "Books",
       "descJa": "複数の聖書のバージョンを管理することは心配しないでください"
+    },
+    {
+      "name": "Akıl Kuran",
+      "url": "https://github.com/alitura1/akilkuran-api",
+      "desc": "Quran text, Turkish translations, word analysis, Arabic roots and classical dictionaries",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Books",
+      "descJa": "クルアーンテキスト、トルコ語訳、語彙分析、アラビア語の語源、そして古典辞書"
     },
     {
       "name": "Al Montaka",
@@ -4326,6 +4346,16 @@
       "cors": "Unknown",
       "cat": "Cryptocurrency",
       "descJa": "暗号通貨取引プラットフォーム"
+    },
+    {
+      "name": "LASIIMOV Rug Check",
+      "url": "https://lasiimov.com/developers",
+      "desc": "Rug-pull warning signs of any memecoin, badge image and daily crash data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Cryptocurrency",
+      "descJa": "ミームコインのラグ引きの警告サイン、バッジ画像、日々のクラッシュデータ"
     },
     {
       "name": "Leverage Ceiling",
@@ -7318,6 +7348,16 @@
       "descJa": "URL から SVG、PNG または EPS のスタイリング QR コードをグラデーション、フレーム、ロゴ付きで表示"
     },
     {
+      "name": "QRHold",
+      "url": "https://qrhold.com/qr-code-api",
+      "desc": "Free QR code images as PNG or SVG from a GET request, with custom size, colors, margin and ECC",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Development",
+      "descJa": "GETリクエストからのPNGまたはSVG形式の無料QRコード画像(カスタムサイズ、色、余白、ECC対応)"
+    },
+    {
       "name": "QRlanza",
       "url": "https://qrlanza.com/free-qr-code-api",
       "desc": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
@@ -7346,6 +7386,16 @@
       "cors": "No",
       "cat": "Development",
       "descJa": "量子乱数生成器からのランダムバイト、整数、浮動浮動数"
+    },
+    {
+      "name": "Querit",
+      "url": "https://www.querit.ai/en/docs/reference/post",
+      "desc": "Search the web with site, language and date filters and extract page contents",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "cat": "Development",
+      "descJa": "サイト、言語、日付フィルターでウェブを検索し、ページの内容を抽出します"
     },
     {
       "name": "QuickChart",
@@ -7789,7 +7839,7 @@
     },
     {
       "name": "SolidPing",
-      "url": "https://docs.solidping.io/docs/api",
+      "url": "https://docs.solidping.io/api",
       "desc": "Create and run uptime checks, read results and incidents, manage status pages, with a free tier",
       "auth": "apiKey",
       "https": "Yes",
@@ -9828,6 +9878,16 @@
       "descJa": "名前、説明、画像付き35,000+の不条理なAI生成製品コンセプト"
     },
     {
+      "name": "Blablagues",
+      "url": "https://www.blablagues.net/api.html",
+      "desc": "Random jokes, funny pictures, videos and odd news in French",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Entertainment",
+      "descJa": "フランス語で、ランダムジョーク、面白い写真、動画、そして奇妙なニュース"
+    },
+    {
       "name": "Bucketlist Dream of the Day",
       "url": "https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag",
       "desc": "Daily travel and life-experience inspiration with canonical links and images",
@@ -10178,6 +10238,16 @@
       "descJa": "世界中のリアルタイム山火事検知、水爆弾の追跡、オープンファイアアーカイブ"
     },
     {
+      "name": "Landfill Near Me",
+      "url": "https://landfill-near-me.com/data/api/",
+      "desc": "US landfills, transfer stations and drop-off sites by coordinates or ZIP",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Environment",
+      "descJa": "米国の埋立地、転送ステーション、投下地点(座標またはZIPによる)"
+    },
+    {
       "name": "Luchtmeetnet",
       "url": "https://api-docs.luchtmeetnet.nl/",
       "desc": "Predicted and actual air quality components for The Netherlands (RIVM)",
@@ -10466,6 +10536,16 @@
       "cors": "Yes",
       "cat": "Events",
       "descJa": "町や日付ごとのアメリカのローカルイベント(トリビア、ライブ音楽、カラオケ)は、それぞれの出典で確認されています。"
+    },
+    {
+      "name": "The Local Swell",
+      "url": "https://thelocalswell.com/about",
+      "desc": "Live verified local events across 42 US & Gulf metros via JSON, OpenAPI 3.1, RSS and MCP",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Events",
+      "descJa": "JSON、OpenAPI 3.1、RSS、MCPを通じて、米国および湾岸地域の42都市圏でライブ検証済みのローカルイベントを実施"
     },
     {
       "name": "Things To Do",
@@ -10908,6 +10988,16 @@
       "descJa": "米国財務省データ"
     },
     {
+      "name": "Feel",
+      "url": "https://feel.cash/agents",
+      "desc": "Buy and sell quotes for tokenized US stocks, compared across issuers and chains",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "発行体やチェーン間で比較されたトークン化された米国株の売買価格"
+    },
+    {
       "name": "Filingrail",
       "url": "https://rapidapi.com/hudson-enterprises-llc-hudson-enterprises-llc-default/api/filingrail",
       "desc": "SEC EDGAR filings, XBRL financials, Form 4 insider trades, 8-K events and 13F holdings",
@@ -11148,6 +11238,16 @@
       "descJa": "スプレッドベッティングとCFD市場データ"
     },
     {
+      "name": "Index One",
+      "url": "https://indexone.io/docs/start/quickstart",
+      "desc": "Build, backtest and run rules-based stock and ETF indices, with values, holdings and weights",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "価値、保有株、ウェイトを含むルールベースの株価指数を構築、バックテスト、実行"
+    },
+    {
       "name": "India GST HSN & SAC",
       "url": "https://gst-hsn-sac-api.vercel.app/docs",
       "desc": "Indian GST HSN and SAC classification code lookup and search",
@@ -11246,6 +11346,16 @@
       "cors": "Unknown",
       "cat": "Finance",
       "descJa": "EDGARによる最新のSECフォーム4インサイダー取引提出書類(ティッカー別または市場全体別)"
+    },
+    {
+      "name": "LoanGlass",
+      "url": "https://www.loanglass.com/developers/api/",
+      "desc": "Today's US mortgage offers from 1,000+ lenders, lender track records and a daily rate index",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Finance",
+      "descJa": "今日の米国住宅ローンのオファーは1,000+の貸し手によるもの、貸し手の実績、そして日々の金利指数です"
     },
     {
       "name": "matchwire.win",
@@ -11656,6 +11766,16 @@
       "cors": "No",
       "cat": "Finance",
       "descJa": "モンゴルの財務事実(価格、申告、所有、統計)および出典および観察時間付き"
+    },
+    {
+      "name": "Tariff Changes",
+      "url": "https://tariffchanges.com/api/",
+      "desc": "US import duty rates and landed cost estimates by product code and origin country",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Finance",
+      "descJa": "米国の輸入関税率および製品コードおよび原産国別の陸揚げ原価見積もり"
     },
     {
       "name": "Tax Data",
@@ -16938,6 +17058,16 @@
       "descJa": "遺伝的状態、遺伝子、染色体およびmtDNAデータ"
     },
     {
+      "name": "MedTourism",
+      "url": "https://medtourism.guide/api/",
+      "desc": "Prices that clinics abroad publish, each with its source URL and check date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Health",
+      "descJa": "海外クリニックが公表している価格(それぞれの出典URLとチェック日付き)"
+    },
+    {
       "name": "Meducate",
       "url": "https://meducateapi.com/docs",
       "desc": "Structured MedlinePlus health topics with ICD-11 codes",
@@ -18968,6 +19098,16 @@
       "descJa": "アメリカ議会図書館から、歴史的なアメリカの新聞の数百万ページへのアクセスを提供します。"
     },
     {
+      "name": "CLSTR",
+      "url": "https://clstr.news/developers",
+      "desc": "News coverage grouped into events and ongoing stories, with outlet counts and dated timelines",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "News",
+      "descJa": "ニュース報道はイベントと進行中の記事にまとめられ、出会い数や日付のタイムラインも含まれています"
+    },
+    {
       "name": "Currents",
       "url": "https://currentsapi.services/",
       "desc": "Real-time and historical global news with multilingual support",
@@ -20058,6 +20198,16 @@
       "descJa": "ロシアにおけるインターネットおよびサービスの中断状況"
     },
     {
+      "name": "Proxmint Blocked Sites",
+      "url": "https://proxmint.com/free-proxies/blocked-sites",
+      "desc": "Which of the top 1,000 sites refuse datacenter IPs but open for residential ones, as JSON or CSV",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "トップ1,000サイトのうち、データセンターIPは拒否し、住宅用IPはJSONやCSVなど開放しているサイトはどこですか"
+    },
+    {
       "name": "PublicDataHub",
       "url": "https://publicdatahub.org/api",
       "desc": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
@@ -20126,6 +20276,16 @@
       "cors": "Yes",
       "cat": "Open Data",
       "descJa": "EU EPRELの電話、ノートパソコン、家電の修理可能クラス、更新年数、予備部品"
+    },
+    {
+      "name": "Robotics Rankings",
+      "url": "https://roboticsrankings.com/methodology/#data",
+      "desc": "Robot specs and robotics companies as static JSON/CSV, every value with its source URL, CC BY 4.0",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Open Data",
+      "descJa": "ロボットのスペックやロボティクス企業は静的なJSON/CSV、すべての値とそのソースURL、CCは4.0で表示されています。"
     },
     {
       "name": "Scoop.it",
@@ -22618,6 +22778,16 @@
       "descJa": "業界初のハッカーAPI により、創造的なバグバウンティハンティングの生産性向上を支援しました"
     },
     {
+      "name": "HARD Agent Check",
+      "url": "https://api.hard.fyi/openapi.json",
+      "desc": "Check a company's agent card for lookalike domains and other risks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Security",
+      "descJa": "会社のエージェントカードで類似ドメインやその他のリスクを確認する"
+    },
+    {
       "name": "Hashable",
       "url": "https://hashable.space/pages/api/",
       "desc": "A REST API to access high level cryptographic functions and methods",
@@ -24828,6 +24998,16 @@
       "descJa": "ライブおよび試合前のBetradarオッズ(生のノービッグ確率、REST、SSEを含む)"
     },
     {
+      "name": "OddsSocket",
+      "url": "https://oddssocket.com/docs/",
+      "desc": "Sports odds from 760+ bookmakers in 54 countries over REST and WebSocket, with a free plan",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Sports & Fitness",
+      "descJa": "RESTとWebSocketで54か国の760+ブックメーカーのスポーツオッズ、無料プランで提供"
+    },
+    {
       "name": "OpenF1",
       "url": "https://openf1.org/",
       "desc": "Real-time and historical Formula 1 data including laps, car telemetry and positions",
@@ -25096,6 +25276,16 @@
       "cors": "No",
       "cat": "Sports & Fitness",
       "descJa": "チーム、選手、試合、スコア、統計を含むスポーツデータを検索する"
+    },
+    {
+      "name": "Tabularium",
+      "url": "https://tabularium.markets/docs",
+      "desc": "UFC odds since 2007, Kalshi and Polymarket trades, and official results since 1993",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "cat": "Sports & Fitness",
+      "descJa": "2007年以降のUFCオッズ、カルシとポリマーケットのトレード、そして1993年以降の公式結果"
     },
     {
       "name": "TheRundown",
@@ -25798,6 +25988,16 @@
       "descJa": "雑な投稿でX(Twitter)投稿を獲得:エンゲージメント誘餌と埋め草。1日50件の電話、鍵なし"
     },
     {
+      "name": "Tafqeet",
+      "url": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/",
+      "desc": "Numbers and money amounts to Arabic and English words for invoices and cheques, 20 currencies",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Text Analysis",
+      "descJa": "数字とお金は、請求書や小切手のアラビア語と英語の単語に相当し、20通貨に相当します。"
+    },
+    {
       "name": "Tisane",
       "url": "https://tisane.ai/",
       "desc": "Text Analytics with focus on detection of abusive content and law enforcement applications",
@@ -26238,6 +26438,16 @@
       "descJa": "CTS リアルタイムAPI"
     },
     {
+      "name": "FlightByte",
+      "url": "https://flightbyte.dev/docs",
+      "desc": "Flight status by number and date, with signed webhooks for delays, gates and cancellations",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "フライト状況を番号と日付で表示し、遅延、ゲート、キャンセル用の署名付きウェブフック付き"
+    },
+    {
       "name": "FlyItalyADSB",
       "url": "https://flyitalyadsb.com/en/data/api/docs/",
       "desc": "Live and historical ADS-B and MLAT aircraft positions worldwide, from a community receiver network",
@@ -26376,6 +26586,16 @@
       "cors": "No",
       "cat": "Transportation",
       "descJa": "地下鉄路線の遅延"
+    },
+    {
+      "name": "MileArc",
+      "url": "https://flightmilecalculator.com/api/",
+      "desc": "WGS-84 airport flight distance, duration, CO2 proxy, EU261 band and 4,080 airports",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "WGS-84空港の飛行距離、所要時間、CO2プロキシ、EU261バンドおよび4,080空港"
     },
     {
       "name": "Navitia",
@@ -27086,6 +27306,16 @@
       "cors": "Yes",
       "cat": "Transportation",
       "descJa": "北米向けの走行時間・距離行列、方位、等時線;ORS対応"
+    },
+    {
+      "name": "Whentofly",
+      "url": "https://whentofly.io/free-flight-api",
+      "desc": "Cheapest flight fares by month, weekend or trip length, with booking links",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "cat": "Transportation",
+      "descJa": "月、週末、または旅行期間ごとの最安航空券運賃(予約リンク付き)"
     },
     {
       "name": "Windsock",
