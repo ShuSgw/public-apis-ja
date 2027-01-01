@@ -173,6 +173,35 @@ scripts/            データを作るスクリプト
   <img src="docs/architecture.png" alt="予定している構成図" width="840">
 </p>
 
+### テーブル構成(お気に入り)
+
+```mermaid
+erDiagram
+    users ||--o{ favorites : "登録する"
+    apis ||--o{ favorites : "登録される"
+
+    users {
+        uuid id PK "Supabase Auth (auth.users)"
+    }
+    favorites {
+        uuid user_id PK, FK
+        bigint api_id PK, FK
+        timestamptz created_at
+    }
+    apis {
+        bigint id PK
+        text name UK "url, name, cat の組で一意"
+        text url UK
+        text cat UK
+        text description
+        text description_ja
+        text auth
+        text https
+        text cors
+        timestamptz removed_at "掲載終了の日時"
+    }
+```
+
 ## ライセンス・出典
 
 データの元は [public-apis/public-apis](https://github.com/public-apis/public-apis)(MIT License, Copyright (c) 2022 public-apis)です。全文は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) にあります。
