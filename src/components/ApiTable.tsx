@@ -2,6 +2,7 @@ import { memo } from 'react';
 import type { ApiEntry } from '../types';
 import { EditLink } from './EditLink';
 import { EnglishBadge } from './EnglishBadge';
+import { StarButton } from './StarButton';
 
 type Props = {
   apis: ApiEntry[];
@@ -62,6 +63,7 @@ const ApiRow = memo(function ApiRow({ api, categoryName, showEnglish }: RowProps
   return (
     <tr className="block px-4 py-3 hover:bg-slate-50 md:table-row md:p-0 md:align-top">
       <td className={`${CELL} font-medium`}>
+        <StarButton api={api} />
         <a href={api.url} target="_blank" rel="noopener noreferrer" className="text-base md:text-sm">
           {api.name}
         </a>

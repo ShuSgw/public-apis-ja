@@ -25,7 +25,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build data
         run: node scripts/build-data.mjs
@@ -44,3 +44,17 @@ jobs:
           git add data
           git commit -m "Update data"
           git push
+
+      # お気に入り用の apis テーブルに反映する。Secrets が未設定なら、何もしない。
+      # データのコミット後に実行するので、ここで失敗しても、JSON の更新は止まらない
+      - name: Sync to Supabase
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "Supabase の Secrets が未設定のため、スキップ"
+            exit 0
+          fi
+          npm ci --omit=dev
+          npm run sync
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}

@@ -1,4 +1,6 @@
 import { REPO_URL } from '../config';
+import { useFavorites } from '../favorites';
+import { AuthControls } from './AuthControls';
 
 type Props = {
   /** 今のページのパス(ナビの強調表示に使う) */
@@ -14,6 +16,9 @@ const NAV_ITEMS = [
 
 /** 全ページ共通のヘッダー: ロゴ・ナビ・GitHub へのリンク */
 export function Header({ path }: Props) {
+  const { user } = useFavorites();
+  const items = user ? [...NAV_ITEMS, { path: '/favorites', label: 'お気に入り' }] : NAV_ITEMS;
+
   return (
     <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
@@ -23,7 +28,7 @@ export function Header({ path }: Props) {
         </a>
 
         <nav className="flex gap-1 text-sm">
-          {NAV_ITEMS.map((item) => (
+          {items.map((item) => (
             <a
               key={item.path}
               href={`#${item.path}`}
@@ -36,11 +41,15 @@ export function Header({ path }: Props) {
           ))}
         </nav>
 
+        <div className="ml-auto flex items-center gap-2">
+          <AuthControls />
+        </div>
+
         <a
           href={REPO_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="ml-auto flex items-center gap-2 rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium text-white! no-underline! hover:bg-slate-700"
+          className="flex items-center gap-2 rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium text-white! no-underline! hover:bg-slate-700"
         >
           <GitHubIcon />
           GitHub

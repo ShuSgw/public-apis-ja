@@ -1,5 +1,8 @@
 .env
+.env*.local
 node_modules/
 .playwright-mcp/
 dist/
+test-results/
+playwright-report/
 *.private.md

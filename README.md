@@ -40,18 +40,47 @@
 
 ## 技術スタック
 
-| 分類 | 使っているもの |
-|---|---|
-| 言語 | TypeScript(サイト) / JavaScript(データ生成スクリプト) |
-| フロントエンド | React 19 / Tailwind CSS 4 |
-| ビルド | Vite 8 |
-| データ生成 | Node.js / Azure Translator |
-| CI/CD | GitHub Actions(データの毎日更新、サイトの自動公開) |
-| ホスティング | GitHub Pages(サイト) / GitHub の raw 配信(JSON) |
+### フロントエンド
+
+| 分類     | 技術                                                                                                                       | 用途                         |
+| -------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| 言語     | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)          | 画面の実装                   |
+| UI       | ![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)                  | 一覧・検索・お気に入りの画面 |
+| スタイル | ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) | 表とカードのレスポンシブ表示 |
+| ビルド   | ![Vite 8](https://img.shields.io/badge/Vite_8-646CFF?style=for-the-badge&logo=vite&logoColor=white)                        | 開発サーバーと本番ビルド     |
+
+### バックエンド
+
+| 分類         | 技術                                                                                                              | 用途                  |
+| ------------ | ----------------------------------------------------------------------------------------------------------------- | --------------------- |
+| BaaS         | ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E)      | 認証(Auth)と REST API |
+| データベース | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | テーブル設計と RLS    |
+
+### データ生成
+
+| 分類     | 技術                                                                                                                                                                                                                         | 用途                         |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| 実行環境 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) | 取得・整形・同期のスクリプト |
+| 翻訳     | ![Azure Translator](https://img.shields.io/badge/Azure_Translator-0078D4?style=for-the-badge)                                                                                                                                | 説明文の日本語化             |
+
+### テスト・開発環境
+
+| 分類       | 技術                                                                                                  | 用途                                      |
+| ---------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| E2E テスト | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)                     | ブラウザ操作の自動テスト                  |
+| コンテナ   | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | Supabase CLI によるローカルスタックの構築 |
+
+### インフラ・運用
+
+| 分類         | 技術                                                                                                                         | 用途                                     |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| CI/CD        | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) | データの日次更新、サイトの自動デプロイ       |
+| ホスティング | ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)       | サイトの配信(JSON は GitHub の raw 配信) |
 
 設計で工夫した点:
 
-- **サーバーを持たない構成** — データは JSON ファイルとして置き、画面とは別に配信します。データが更新されても、サイトの再ビルドは要りません
+- **一覧と検索はサーバーレス** — API の一覧は JSON ファイルとして画面とは別に配信するので、一覧が更新されてもサイトの再ビルドは要りません。お気に入りの保存には Supabase を使います
+- **お気に入りは、ログインしたユーザーだけ** — API の一覧(JSON)を Supabase のデータベースに同期し、お気に入りはその行に紐づけて保存します。読み書きできるのは本人だけです
 - **差分だけ翻訳** — 翻訳済みの文はキャッシュして、新しい文だけを Azure Translator に送ります
 - **訳の訂正は PR で** — `data/overrides/` のファイルが main に入ると、データを自動で作り直します
 
@@ -73,11 +102,13 @@ GET https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.js
 **JavaScript**
 
 ```js
-const res = await fetch('https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.json');
+const res = await fetch(
+  "https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.ja.json",
+);
 const data = await res.json();
 
 // 認証不要で、CORS に対応している API だけを取り出す
-const apis = data.apis.filter((api) => api.auth === 'No' && api.cors === 'Yes');
+const apis = data.apis.filter((api) => api.auth === "No" && api.cors === "Yes");
 console.log(apis[0].name, apis[0].descJa);
 ```
 
@@ -93,9 +124,7 @@ curl -s https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.j
 ```json
 {
   "source": "https://github.com/public-apis/public-apis",
-  "categories": [
-    { "en": "Animals", "ja": "動物" }
-  ],
+  "categories": [{ "en": "Animals", "ja": "動物" }],
   "apis": [
     {
       "name": "Axolotl",
@@ -111,16 +140,16 @@ curl -s https://raw.githubusercontent.com/ShuSgw/public-apis-ja/main/data/apis.j
 }
 ```
 
-| 項目 (`apis` の中) | 内容 |
-|---|---|
-| `name` | API の名前 |
-| `url` | API のドキュメントの URL |
-| `desc` | 説明(英語の原文) |
-| `descJa` | 説明(日本語訳)。翻訳前は `null` |
-| `auth` | 認証方式。`No` / `apiKey` / `OAuth` / `X-Mashape-Key` / `User-Agent` |
-| `https` | HTTPS に対応しているか。`Yes` / `No` |
-| `cors` | CORS に対応しているか。`Yes` / `No` / `Unknown` |
-| `cat` | カテゴリ名(英語)。日本語名は `categories` で引けます |
+| 項目 (`apis` の中) | 内容                                                                 |
+| ------------------ | -------------------------------------------------------------------- |
+| `name`             | API の名前                                                           |
+| `url`              | API のドキュメントの URL                                             |
+| `desc`             | 説明(英語の原文)                                                     |
+| `descJa`           | 説明(日本語訳)。翻訳前は `null`                                      |
+| `auth`             | 認証方式。`No` / `apiKey` / `OAuth` / `X-Mashape-Key` / `User-Agent` |
+| `https`            | HTTPS に対応しているか。`Yes` / `No`                                 |
+| `cors`             | CORS に対応しているか。`Yes` / `No` / `Unknown`                      |
+| `cat`              | カテゴリ名(英語)。日本語名は `categories` で引けます                 |
 
 ### 注意点
 
@@ -167,11 +196,49 @@ scripts/            データを作るスクリプト
 - [ ] API キーを画面側に置かないよう、VPS(RackNerd)の中継 API を経由する(Node.js + TypeScript / Docker)
 - [ ] 中継 API で、ログインの確認・入力チェック・回数制限・CORS の制限を行う
 
+#### 使う予定のインフラ
+
+| 分類         | 技術                                                                                                                                                                                                                                                                                                                                    | 用途                                                |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| VPS          | ![RackNerd](https://img.shields.io/badge/RackNerd-333333?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDNoMTh2OEgzem0zIDN2MmgyVjZ6bS0zIDdoMTh2OEgzem0zIDN2Mmgydi0yeiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B) | 中継 API を動かすサーバー                           |
+| 中継 API     | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)      | ログインの確認、入力チェック、回数制限、CORS の制限 |
+| AI           | ![Cloudflare Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)                                                                                                                                                                                                 | 埋め込みと、おすすめ理由の生成                      |
+| ベクトル検索 | ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)                                                                                                                                                                                                                           | 意味の近い API を探す(Supabase の PostgreSQL)       |
+
 ### 予定している構成
 
 <p align="center">
   <img src="docs/architecture.png" alt="予定している構成図" width="840">
 </p>
+
+### テーブル構成(お気に入り)
+
+```mermaid
+erDiagram
+    users ||--o{ favorites : "持つ"
+    apis ||--o{ favorites : "対象になる"
+
+    users {
+        uuid id PK "ユーザーID (Supabase Auth)"
+    }
+    favorites {
+        uuid user_id PK, FK "誰が"
+        bigint api_id PK, FK "どの API を"
+        timestamptz created_at "登録した日時"
+    }
+    apis {
+        bigint id PK "API の番号"
+        text name "名前"
+        text url "ドキュメントの URL"
+        text cat "カテゴリ"
+        text description "説明(英語)"
+        text description_ja "説明(日本語)"
+        text auth "認証方式"
+        text https "HTTPS 対応"
+        text cors "CORS 対応"
+        timestamptz removed_at "掲載終了の日時"
+    }
+```
 
 ## ライセンス・出典
 
