@@ -29,7 +29,8 @@ export function AuthControls() {
 
   return (
     <div className="flex items-center gap-2">
-      {testEmails.map((email) => (
+      {/* DEV の条件を付けて、本番ビルドからは、この部分のコードごと取り除く */}
+      {import.meta.env.DEV && testEmails.map((email) => (
         <button
           key={email}
           type="button"
