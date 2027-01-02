@@ -240,8 +240,6 @@ erDiagram
     }
 ```
 
-PK は行を特定する列、FK は別のテーブルを指す列です。`favorites` は「誰が・どの API を」の組で 1 行になり、`apis` は `url`・`name`・`cat` の組が重複しません。
-
 ## ライセンス・出典
 
 データの元は [public-apis/public-apis](https://github.com/public-apis/public-apis)(MIT License, Copyright (c) 2022 public-apis)です。全文は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) にあります。
