@@ -219,26 +219,28 @@ erDiagram
     apis ||--o{ favorites : "登録される"
 
     users {
-        uuid id PK "Supabase Auth (auth.users)"
+        uuid id PK "ユーザーID (Supabase Auth)"
     }
     favorites {
-        uuid user_id PK, FK
-        bigint api_id PK, FK
-        timestamptz created_at
+        uuid user_id PK, FK "誰が"
+        bigint api_id PK, FK "どの API を"
+        timestamptz created_at "登録した日時"
     }
     apis {
-        bigint id PK
-        text name UK "url, name, cat の組で一意"
-        text url UK
-        text cat UK
-        text description
-        text description_ja
-        text auth
-        text https
-        text cors
+        bigint id PK "API の番号"
+        text name "名前"
+        text url "ドキュメントの URL"
+        text cat "カテゴリ"
+        text description "説明(英語)"
+        text description_ja "説明(日本語)"
+        text auth "認証方式"
+        text https "HTTPS 対応"
+        text cors "CORS 対応"
         timestamptz removed_at "掲載終了の日時"
     }
 ```
+
+PK は行を特定する列、FK は別のテーブルを指す列です。`favorites` は「誰が・どの API を」の組で 1 行になり、`apis` は `url`・`name`・`cat` の組が重複しません。
 
 ## ライセンス・出典
 
