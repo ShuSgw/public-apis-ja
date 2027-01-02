@@ -2,6 +2,7 @@ import { useDeferredValue, useMemo, useState } from 'react';
 import { ApiTable } from '../components/ApiTable';
 import { Filters } from '../components/Filters';
 import { SOURCE_REPO_URL } from '../config';
+import { favoriteKey, useFavorites } from '../favorites';
 import { filterApis } from '../filterApis';
 import type { FilterState } from '../types';
 import { useApiData } from '../useApiData';
@@ -21,12 +22,21 @@ export function HomePage() {
   // 英語の原文を表示するか。絞り込みではなく、表示の切り替えなので、条件(filters)とは別に持つ
   const [showEnglish, setShowEnglish] = useState(false);
 
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
+  const { user, favorites } = useFavorites();
+  // ログアウトしたら、チェックが残っていても絞り込まない
+  const onlyFavorites = favoritesOnly && user !== null;
+
   // 入力欄の反応は先に返し、重い一覧の再計算は少し後回しにする(入力が引っかからないように)
   const deferredFilters = useDeferredValue(filters);
 
   const data = loadState.status === 'ready' ? loadState.data : null;
 
-  const shownApis = useMemo(() => (data ? filterApis(data.apis, deferredFilters) : []), [data, deferredFilters]);
+  const filteredApis = useMemo(() => (data ? filterApis(data.apis, deferredFilters) : []), [data, deferredFilters]);
+  const shownApis = useMemo(
+    () => (onlyFavorites ? filteredApis.filter((api) => favorites.has(favoriteKey(api))) : filteredApis),
+    [filteredApis, onlyFavorites, favorites],
+  );
   const categoryNames = useMemo(() => new Map((data?.categories ?? []).map((c) => [c.en, c.ja ?? c.en])), [data]);
   const authTypes = useMemo(() => [...new Set((data?.apis ?? []).map((a) => a.auth))].sort(), [data]);
 
@@ -54,6 +64,8 @@ export function HomePage() {
             onChange={setFilters}
             showEnglish={showEnglish}
             onShowEnglishChange={setShowEnglish}
+            favoritesOnly={favoritesOnly}
+            onFavoritesOnlyChange={setFavoritesOnly}
             categories={loadState.data.categories}
             authTypes={authTypes}
             shownCount={shownApis.length}

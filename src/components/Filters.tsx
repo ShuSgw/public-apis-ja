@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { useFavorites } from '../favorites';
 import type { Category, FilterState } from '../types';
 import { EditLink } from './EditLink';
 import { EnglishBadge } from './EnglishBadge';
@@ -9,6 +10,9 @@ type Props = {
   /** 英語の原文も表示するか(絞り込みではなく、表示の切り替え) */
   showEnglish: boolean;
   onShowEnglishChange: (showEnglish: boolean) => void;
+  /** お気に入りだけに絞るか(ログインしているときだけ、切り替えを出す) */
+  favoritesOnly: boolean;
+  onFavoritesOnlyChange: (favoritesOnly: boolean) => void;
   categories: Category[];
   /** データに実際に出てくる認証方式の一覧 */
   authTypes: string[];
@@ -37,7 +41,9 @@ function Field({ label, children }: { label: string; children: ReactNode }) {
 }
 
 /** 検索ボックスと絞り込みの部品。画面が広いときは、左(検索・チェック)と右(カテゴリ・認証)の2列に並べる */
-export function Filters({ filters, onChange, showEnglish, onShowEnglishChange, categories, authTypes, shownCount, totalCount }: Props) {
+export function Filters({ filters, onChange, showEnglish, onShowEnglishChange, favoritesOnly, onFavoritesOnlyChange, categories, authTypes, shownCount, totalCount }: Props) {
+  const { user } = useFavorites();
+
   // 変更した項目だけ上書きして、親に渡す
   const update = (changes: Partial<FilterState>) => onChange({ ...filters, ...changes });
 
@@ -66,6 +72,12 @@ export function Filters({ filters, onChange, showEnglish, onShowEnglishChange, c
             <input type="checkbox" checked={filters.corsOnly} onChange={(e) => update({ corsOnly: e.target.checked })} />
             CORS対応
           </label>
+          {user && (
+            <label className="flex items-center gap-1.5 text-sm">
+              <input type="checkbox" checked={favoritesOnly} onChange={(e) => onFavoritesOnlyChange(e.target.checked)} />
+              ★お気に入りのみ
+            </label>
+          )}
           {/* 訳を直すときによく使うので、ボタンのように目立たせる。オンのときは、濃い色にする */}
           <label className="flex cursor-pointer items-center gap-1.5 rounded-full border border-indigo-300 bg-indigo-50 px-3 py-1 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 has-checked:border-indigo-600 has-checked:bg-indigo-600 has-checked:text-white">
             <input
