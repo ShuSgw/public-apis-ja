@@ -38,6 +38,10 @@ jobs:
 
       - name: Build
         run: npm run build
+        # どちらもブラウザに配る公開の値。アクセス制御は、DB 側の RLS で行う。未設定ならログインも★も出ない
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
 
       # dist/ の中身だけを gh-pages ブランチとして丸ごと上書きする(履歴は残さない)
       - name: Publish to gh-pages
