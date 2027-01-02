@@ -215,8 +215,8 @@ scripts/            データを作るスクリプト
 
 ```mermaid
 erDiagram
-    users ||--o{ favorites : "登録する"
-    apis ||--o{ favorites : "登録される"
+    users ||--o{ favorites : "持つ"
+    apis ||--o{ favorites : "対象になる"
 
     users {
         uuid id PK "ユーザーID (Supabase Auth)"
