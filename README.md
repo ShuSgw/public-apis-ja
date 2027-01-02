@@ -74,7 +74,7 @@
 
 | 分類         | 技術                                                                                                                         | 用途                                     |
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| CI/CD        | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) | データの毎日更新、サイトの自動公開       |
+| CI/CD        | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) | データの日次更新、サイトの自動デプロイ       |
 | ホスティング | ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)       | サイトの配信(JSON は GitHub の raw 配信) |
 
 設計で工夫した点:
@@ -198,12 +198,12 @@ scripts/            データを作るスクリプト
 
 #### 使う予定のインフラ
 
-| 分類 | 技術 | 用途 |
-|---|---|---|
-| VPS | ![RackNerd](https://img.shields.io/badge/RackNerd-333333?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDNoMTh2OEgzem0zIDN2MmgyVjZ6bS0zIDdoMTh2OEgzem0zIDN2Mmgydi0yeiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B) | 中継 API を動かすサーバー |
-| 中継 API | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | ログインの確認、入力チェック、回数制限、CORS の制限 |
-| AI | ![Cloudflare Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) | 埋め込みと、おすすめ理由の生成 |
-| ベクトル検索 | ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | 意味の近い API を探す(Supabase の PostgreSQL) |
+| 分類         | 技術                                                                                                                                                                                                                                                                                                                                    | 用途                                                |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| VPS          | ![RackNerd](https://img.shields.io/badge/RackNerd-333333?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDNoMTh2OEgzem0zIDN2MmgyVjZ6bS0zIDdoMTh2OEgzem0zIDN2Mmgydi0yeiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B) | 中継 API を動かすサーバー                           |
+| 中継 API     | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)      | ログインの確認、入力チェック、回数制限、CORS の制限 |
+| AI           | ![Cloudflare Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)                                                                                                                                                                                                 | 埋め込みと、おすすめ理由の生成                      |
+| ベクトル検索 | ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)                                                                                                                                                                                                                           | 意味の近い API を探す(Supabase の PostgreSQL)       |
 
 ### 予定している構成
 
